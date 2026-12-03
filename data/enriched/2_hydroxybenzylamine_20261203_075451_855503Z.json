@@ -1,0 +1,1387 @@
+{
+  "molecule": "2-hydroxybenzylamine",
+  "retrieved_at": "2026-12-03T07:54:51.835836+00:00",
+  "modality": "unknown",
+  "chemistry": {
+    "pubchem": {
+      "source": "PubChem",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T07:54:08.815022+00:00",
+      "data": {
+        "pubchem_cid": 70267,
+        "formula": "C7H9NO",
+        "molecular_weight": "123.15",
+        "inchikey": "KPRZOPQOBJRYSW-UHFFFAOYSA-N",
+        "smiles": "C1=CC=C(C(=C1)CN)O",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/70267"
+      },
+      "error": null
+    },
+    "chembl": {
+      "source": "ChEMBL",
+      "status": "error",
+      "retrieved_at": "2026-12-03T07:54:18.282745+00:00",
+      "data": null,
+      "error": "500 Server Error: Internal Server Error for url: https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=2-hydroxybenzylamine&limit=20"
+    }
+  },
+  "regulatory": {
+    "fda": {
+      "source": "Drugs@FDA",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T07:54:21.039997+00:00",
+      "data": [],
+      "error": null
+    }
+  },
+  "literature": {
+    "pubmed": {
+      "source": "PubMed",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T07:54:26.094339+00:00",
+      "data": [
+        {
+          "pmid": "36493697",
+          "doi": "10.1016/j.biopha.2022.114092",
+          "pmcid": "PMC9879697",
+          "title": "The nutraceutical electrophile scavenger 2-hydroxybenzylamine (2-HOBA) attenuates gastric cancer development caused by Helicobacter pylori.",
+          "abstract": "Stomach cancer is a leading cause of cancer death. Helicobacter pylori is a bacterial gastric pathogen that is the primary risk factor for carcinogenesis, associated with its induction of inflammation and DNA damage. Dicarbonyl electrophiles are generated from lipid peroxidation during the inflammatory response and form covalent adducts with amine-containing macromolecules. 2-hydroxybenzylamine (2-HOBA) is a natural compound derived from buckwheat seeds and acts as a potent scavenger of reactive aldehydes. Our goal was to investigate the effect of 2-HOBA on the pathogenesis of H. pylori infection. We used transgenic FVB/N insulin-gastrin (INS-GAS) mice as a model of gastric cancer. First, we found that 2-HOBA is bioavailable in the gastric tissues of these mice after supplementation in the drinking water. Moreover, 2-HOBA reduced the development of gastritis in H. pylori-infected INS-GAS mice without affecting the bacterial colonization level in the stomach. Further, we show that the development of gastric dysplasia and carcinoma was significantly reduced by 2-HOBA. Concomitantly, DNA damage were also inhibited by 2-HOBA treatment in H. pylori-infected mice. In parallel, DNA damage was inhibited by 2-HOBA in H. pylori-infected gastric epithelial cells in vitro. In conclusion, 2-HOBA, which has been shown to be safe in human clinical trials, represents a promising nutritional compound for the chemoprevention of the more severe effects of H. pylori infection.",
+          "has_abstract": true,
+          "publication_date": "2023 Feb",
+          "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36493697/"
+        },
+        {
+          "pmid": "36935449",
+          "doi": "10.1007/s10753-023-01801-w",
+          "pmcid": "PMC10025056",
+          "title": "Inflammation Biomarker Response to Oral 2-Hydroxybenzylamine (2-HOBA) Acetate in Healthy Humans.",
+          "abstract": "Inflammation is associated with the formation of reactive oxygen species (ROS) and the formation of lipid-derived compounds, such as isolevuglandins (IsoLGs), malondialdehyde, 4-hydroxy-nonenal, and 4-oxo-nonenal. The most reactive of these are the IsoLGs, which form covalent adducts with lysine residues and other cellular primary amines leading to changes in protein function, immunogenicity, and epigenetic alterations and have been shown to contribute to a number of inflammatory diseases. 2-Hydroxybenzylamine (2-HOBA) is a natural compound found in buckwheat seeds and reacts with all IsoLG adducts preventing adduct formation with proteins and DNA. Therefore, 2-HOBA is well positioned as an agent for the prevention of inflammatory-prone diseases. In this study, we examined the potential beneficial effects of 2-HOBA on oxidative stress and inflammatory biomarkers in two cohorts of healthy younger and older adults. We utilized the Olink® targeted inflammation panel before and after an oral 15-day treatment regimen with 2-HOBA. We found significant relative changes in the plasma concentration of 15 immune proteins that may reflect the in vivo immune targets of 2-HOBA. Treatment of 2-HOBA resulted in significant increased levels of CCL19, IL-12β, IL-20Rα, and TNFβ, whereas levels of TWEAK significantly decreased. Ingenuity Pathway Analysis identified canonical pathways regulated by the differentially secreted cytokines, chemokines, and growth factors upon 2-HOBA treatment and further points to biofunctions related to the recruitment, attraction, and movement of different immune cell types. In conclusion, 2-HOBA significantly altered the protein biomarkers CCL19, IL-12β, IL-20Rα, TNFβ, and TWEAK, and these may be responsible for the protective effects of 2-HOBA against reactive electrophiles, such as IsoLGs, commonly expressed in conditions of excessive oxidative stress. 2-HOBA has a role as a IsoLG scavenger to proactively improve immune health in a variety of conditions.",
+          "has_abstract": true,
+          "publication_date": "2023 Aug",
+          "journal": "Inflammation",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36935449/"
+        },
+        {
+          "pmid": "33189701",
+          "doi": "10.1053/j.gastro.2020.11.006",
+          "pmcid": "PMC7956217",
+          "title": "Dicarbonyl Electrophiles Mediate Inflammation-Induced Gastrointestinal Carcinogenesis.",
+          "abstract": "BACKGROUND & AIMS: Inflammation in the gastrointestinal tract may lead to the development of cancer. Dicarbonyl electrophiles, such as isolevuglandins (isoLGs), are generated from lipid peroxidation during the inflammatory response and form covalent adducts with amine-containing macromolecules. Thus, we sought to determine the role of dicarbonyl electrophiles in inflammation-associated carcinogenesis.\n\nMETHODS: The formation of isoLG adducts was analyzed in the gastric tissues of patients infected with Helicobacter pylori from gastritis to precancerous intestinal metaplasia, in human gastric organoids, and in patients with colitis and colitis-associated carcinoma (CAC). The effect on cancer development of a potent scavenger of dicarbonyl electrophiles, 5-ethyl-2-hydroxybenzylamine (EtHOBA), was determined in transgenic FVB/N insulin-gastrin (INS-GAS) mice and Mongolian gerbils as models of H pylori-induced carcinogenesis and in C57BL/6 mice treated with azoxymethane-dextran sulfate sodium as a model of CAC. The effect of EtHOBA on mutations in gastric epithelial cells of H pylori-infected INS-GAS mice was assessed by whole-exome sequencing.\n\nRESULTS: We show increased isoLG adducts in gastric epithelial cell nuclei in patients with gastritis and intestinal metaplasia and in human gastric organoids infected with H pylori. EtHOBA inhibited gastric carcinoma in infected INS-GAS mice and gerbils and attenuated isoLG adducts, DNA damage, and somatic mutation frequency. Additionally, isoLG adducts were elevated in tissues from patients with colitis, colitis-associated dysplasia, and CAC as well as in dysplastic tumors of C57BL/6 mice treated with azoxymethane-dextran sulfate sodium. In this model, EtHOBA significantly reduced adduct formation, tumorigenesis, and dysplasia severity.\n\nCONCLUSIONS: Dicarbonyl electrophiles represent a link between inflammation and somatic genomic alterations and are thus key targets for cancer chemoprevention.",
+          "has_abstract": true,
+          "publication_date": "2021 Mar",
+          "journal": "Gastroenterology",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189701/"
+        },
+        {
+          "pmid": "37037901",
+          "doi": "10.1038/s41388-023-02691-w",
+          "pmcid": "PMC10182918",
+          "title": "Electrophilic reactive aldehydes as a therapeutic target in colorectal cancer prevention and treatment.",
+          "abstract": "Colorectal cancer (CRC) is a major health problem worldwide. Dicarbonyl electrophiles, such as isolevuglandins (isoLGs), are generated from lipid peroxidation and form covalent adducts with amine-containing macromolecules. We have shown high levels of adducts of isoLGs in colonic epithelial cells of patients with CRC. We thus investigated the role of these reactive aldehydes in colorectal cancer development. We found that 2-hydroxybenzylamine (2-HOBA), a natural compound derived from buckwheat seeds that acts as a potent scavenger of electrophiles, is bioavailable in the colon of mice after supplementation in the drinking water and does not affect the colonic microbiome. 2-HOBA reduced the level of isoLG adducts to lysine as well as tumorigenesis in models of colitis-associated carcinogenesis and of sporadic CRC driven by specific deletion of the adenomatous polyposis coli gene in colonic epithelial cells. In parallel, we found that oncogenic NRF2 activation and signaling were decreased in the colon of 2-HOBA-treated mice. Additionally, the growth of xenografted human HCT116 CRC cells in nude mice was significantly attenuated by 2-HOBA supplementation. In conclusion, 2-HOBA represents a promising natural compound for the prevention and treatment of CRC.",
+          "has_abstract": true,
+          "publication_date": "2023 May",
+          "journal": "Oncogene",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/37037901/"
+        },
+        {
+          "pmid": "40709466",
+          "doi": "10.1161/CIRCEP.124.013378",
+          "pmcid": "PMC12812325",
+          "title": "2-Hydroxybenzylamine for Treatment of Atrial Fibrillation: A First-in-Human Clinical Pilot Trial.",
+          "abstract": "BACKGROUND: Inflammation is a common mechanism for atrial fibrillation (AF). 2-Hydroxybenzylamine (2-HOBA) is a novel therapeutic that scavenges isolevuglandins-a downstream mediator of inflammation and oxidative stress. 2-HOBA is safe and reduces AF in mice, prompting a first-in-human pilot clinical trial.\n\nMETHODS: Participants were enrolled and randomized 1:1 to placebo or 2-HOBA (750 mg p.o. TID) 3 days before a planned AF ablation. Participants were monitored for 28 days after their ablation for recurrence of AF as detected by smartwatch single-lead ECG recordings. Blood was collected at the time of ablation for measurement of isolevuglandin levels. The study drug was stopped at 28 days. A 12-month extended follow-up period was used to monitor for any residual effect of the study drug on AF recurrence.\n\nRESULTS: 2-HOBA increased the risk of AF recurrence in the postablation population (odds ratio, 3.65 [95% CI, 1.31-10.16]; P=0.013) after prespecified adjustment for potential confounders. This increased risk of recurrence remained despite post hoc adjustment for other clinical risk factors. There was no difference in isolevuglandin levels between the 2-HOBA and placebo groups. After the study drug was stopped, there was no difference in AF recurrence between the 2-HOBA and placebo groups during the 12-month extended follow-up.\n\nCONCLUSIONS: 2-HOBA was associated with a higher risk of AF recurrence when tested early after AF ablation. This result was unexpected based on preclinical data, but paradoxical associations with AF have been previously reported for other drugs that target inflammation and oxidative stress pathways, such as omega-3 fatty acids. The mechanisms for AF immediately following ablation may be different from AF that occurs under other conditions, and the generalizability of these results to all forms of AF remains unknown.",
+          "has_abstract": true,
+          "publication_date": "2025 Aug",
+          "journal": "Circulation. Arrhythmia and electrophysiology",
+          "publication_types": [
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40709466/"
+        },
+        {
+          "pmid": "32997599",
+          "doi": "10.1146/annurev-pharmtox-031620-035348",
+          "pmcid": null,
+          "title": "Scavenging Reactive Lipids to Prevent Oxidative Injury.",
+          "abstract": "Oxidative injury due to elevated levels of reactive oxygen species is implicated in cardiovascular diseases, Alzheimer's disease, lung and liver diseases, and many cancers. Antioxidant therapies have generally been ineffective at treating these diseases, potentially due to ineffective doses but also due to interference with critical host defense and signaling processes. Therefore, alternative strategies to prevent oxidative injury are needed. Elevated levels of reactive oxygen species induce lipid peroxidation, generating reactive lipid dicarbonyls. These lipid oxidation products may be the most salient mediators of oxidative injury, as they cause cellular and organ dysfunction by adducting to proteins, lipids, and DNA. Small-molecule compounds have been developed in the past decade to selectively and effectively scavenge these reactive lipid dicarbonyls. This review outlines evidence supporting the role of lipid dicarbonyls in disease pathogenesis, as well as preclinical data supporting the efficacy of novel dicarbonyl scavengers in treating or preventing disease.",
+          "has_abstract": true,
+          "publication_date": "2021 Jan 06",
+          "journal": "Annual review of pharmacology and toxicology",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32997599/"
+        },
+        {
+          "pmid": "38534327",
+          "doi": "10.3390/cells13060483",
+          "pmcid": "PMC10969716",
+          "title": "Isolevuglandins Promote Mitochondrial Dysfunction and Electrophysiologic Abnormalities in Atrial Cardiomyocytes.",
+          "abstract": "Atrial fibrillation (AF) is the most common sustained cardiac arrhythmia, yet the cellular and molecular mechanisms underlying the AF substrate remain unclear. Isolevuglandins (IsoLGs) are highly reactive lipid dicarbonyl products that mediate oxidative stress-related injury. In murine hypertension, the lipid dicarbonyl scavenger 2-hydroxybenzylamine (2-HOBA) reduced IsoLGs and AF susceptibility. We hypothesized that IsoLGs mediate detrimental pathophysiologic effects in atrial cardiomyocytes that promote the AF substrate. Using Seahorse XFp extracellular flux analysis and a luminescence assay, IsoLG exposure suppressed intracellular ATP production in atrial HL-1 cardiomyocytes. IsoLGs caused mitochondrial dysfunction, with reduced mitochondrial membrane potential, increased mitochondrial reactive oxygen species (ROS) with protein carbonylation, and mitochondrial DNA damage. Moreover, they generated cytosolic preamyloid oligomers previously shown to cause similar detrimental effects in atrial cells. In mouse atrial and HL-1 cells, patch clamp experiments demonstrated that IsoLGs rapidly altered action potentials (AP), implying a direct effect independent of oligomer formation by reducing the maximum Phase 0 upstroke slope and shortening AP duration due to ionic current modifications. IsoLG-mediated mitochondrial and electrophysiologic abnormalities were blunted or totally prevented by 2-HOBA. These findings identify IsoLGs as novel mediators of oxidative stress-dependent atrial pathophysiology and support the investigation of dicarbonyl scavengers as a novel therapeutic approach to prevent AF.",
+          "has_abstract": true,
+          "publication_date": "2024 Mar 09",
+          "journal": "Cells",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38534327/"
+        },
+        {
+          "pmid": "34875374",
+          "doi": "10.1016/j.ejps.2021.106091",
+          "pmcid": null,
+          "title": "Salts of 2-hydroxybenzylamine with improvements on solubility and stability: Virtual and experimental screening.",
+          "abstract": "2-Hydroxybenzylamine (2-HOBA) is a drug used to effectively treat oxidative stress. To improve its aqueous solubility and thermal stability, salt screening and synthesis was carried out. The conductor-like screening model for the real solvents model (COSMO-RS) was applied to virtual screening of coformers among 200 commonly used candidates for salification of 2-HOBA. As a result, 40 hit compounds were subjected to experimental liquid-assisted grinding (LAG) with 2-HOBA, then 21 systems were characterized as new solid phases by PXRD. Nine multicomponent single crystals of 2-HOBA with succinic acid, p-aminobenzoic acid, p-nitrobenzoic acid, o-nitrobenzoic acid, p-toluic acid, 2,3-dihydroxybenzoic acid, 3,4-dihydroxybenzoic acid, p-nitrophenol, and 5-hydroxyisophthalic acid were obtained and characterized by single-crystal X-ray diffraction, powder X-ray diffraction, differential scanning calorimetry, and thermogravimetric analysis. All of them were salts and exhibited higher decomposition temperatures compared with pure 2-HOBA. The apparent aqueous solubility of three new salts, i.e., those with succinic acid, p-aminobenzoic acid, and p-nitrophenol were higher than the equilibrium solubility of 2-HOBA. The accelerated stability test indicated that all salts show excellent stability under conditions (40 °C and 75% RH) for 4 weeks. Overall, this work introduced a protocol that combined the virtual screening tool based on the COSMO-RS model and the experimental LAG method to screen new salts for a target compound. The feasibility of this protocol was confirmed in the case of 2-HOBA whose new salts were successfully obtained and represented an improvement for aqueous solubility and thermal stability.",
+          "has_abstract": true,
+          "publication_date": "2022 Feb 01",
+          "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/34875374/"
+        },
+        {
+          "pmid": "40004939",
+          "doi": "10.3390/nu17040610",
+          "pmcid": "PMC11858443",
+          "title": "Reactive Dicarbonyl Scavenging with 2-Hydroxybenzylamine Improves MASH.",
+          "abstract": "Background: Products of lipid peroxidation include a number of reactive lipid aldehydes including reactive dicarbonyl electrophiles (DEs) and contribute to disease processes. DEs play a significant role in the development and progression of metabolic-associated steatotic liver disease (MASLD) by contributing to oxidative stress, inflammation, protein dysfunction, and mitochondrial impairment. Reducing DE stress may be a potential strategy for managing MASLD. We hypothesized that the DE scavenger 2-hydroxybenzylamine (2-HOBA) would reduce liver injury by reducing liver protein adduct formation by DE in mouse models of MASLD. Methods: Protein adducts were measured in human livers by immunohistochemistry and immunoblot. The effects of 2-HOBA were assessed in two different mouse models of MASLD. Results: Isolevuglandin (IsoLG) protein adducts were increased in MASH-staged human livers relative to histologically normal controls. Diet-Induced Animal Model of Nonalcoholic Fatty Liver Disease (DIAMOND) mice treated with 2-HOBA exhibited significantly lower fibrosis scores (* p = 0.012) and reduced liver transaminases (AST, p = 0.03) and ALT, p = 0.012) by over 40%. In STAM (Stelic Animal Model) mice, 2-HOBA improved NAFLD activity scores (p = 0.03, NAS), hyperglycemia, and inflammatory cytokines and reduced serum F2-isoprostanes (IsoPs) by 30%, p = 0.05. These improvements were absent mRNA changes in hepatic antioxidant enzymes (Cat, Gpx1, or Sod2) or ROS-generating proteins (p22PHOX, p47PHOX, NOX4 or COX1). Conclusions: DE scavenging with 2-HOBA may be a promising therapeutic strategy for managing MASLD. While findings are currently limited to male mice, a nutraceutical that reduces liver fibrosis could significantly improve the management of MASH by offering a non-invasive treatment option to potentially slow or reverse liver scarring, delay progression to cirrhosis, and improve patient outcomes, while also providing a potential treatment option for patients who may not be suitable for other interventions like liver transplantation.",
+          "has_abstract": true,
+          "publication_date": "2025 Feb 07",
+          "journal": "Nutrients",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40004939/"
+        },
+        {
+          "pmid": "38410870",
+          "doi": "10.1152/ajplung.00239.2023",
+          "pmcid": "PMC11380962",
+          "title": "Repetitive sulfur dioxide exposure in mice models post-deployment respiratory syndrome.",
+          "abstract": "Soldiers deployed to Iraq and Afghanistan have a higher prevalence of respiratory symptoms than nondeployed military personnel and some have been shown to have a constellation of findings on lung biopsy termed post-deployment respiratory syndrome (PDRS). Since many of the subjects in this cohort reported exposure to sulfur dioxide (SO2), we developed a model of repetitive exposure to SO2 in mice that phenocopies many aspects of PDRS, including adaptive immune activation, airway wall remodeling, and pulmonary vascular (PV) disease. Although abnormalities in small airways were not sufficient to alter lung mechanics, PV remodeling resulted in the development of pulmonary hypertension and reduced exercise tolerance in SO2-exposed mice. SO2 exposure led to increased formation of isolevuglandins (isoLGs) adducts and superoxide dismutase 2 (SOD2) acetylation in endothelial cells, which were attenuated by treatment with the isoLG scavenger 2-hydroxybenzylamine acetate (2-HOBA). In addition, 2-HOBA treatment or Siruin-3 overexpression in a transgenic mouse model prevented vascular remodeling following SO2 exposure. In summary, our results indicate that repetitive SO2 exposure recapitulates many aspects of PDRS and that oxidative stress appears to mediate PV remodeling in this model. Together, these findings provide new insights regarding the critical mechanisms underlying PDRS.NEW & NOTEWORTHY We developed a mice model of \"post-deployment respiratory syndrome\" (PDRS), a condition in Veterans with unexplained exertional dyspnea. Our model successfully recapitulates many of the pathological and physiological features of the syndrome, revealing involvement of the ROS-isoLGs-Sirt3-SOD2 pathway in pulmonary vasculature pathology. Our study provides additional knowledge about effects and long-term consequences of sulfur dioxide exposure on the respiratory system, serving as a valuable tool for future PDRS research.",
+          "has_abstract": true,
+          "publication_date": "2024 May 01",
+          "journal": "American journal of physiology. Lung cellular and molecular physiology",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38410870/"
+        },
+        {
+          "pmid": "32613146",
+          "doi": "10.1016/j.jacbts.2020.04.004",
+          "pmcid": "PMC7315188",
+          "title": "Highly Reactive Isolevuglandins Promote Atrial Fibrillation Caused by Hypertension.",
+          "abstract": "Oxidative damage is implicated in atrial fibrillation (AF), but antioxidants are ineffective therapeutically. The authors tested the hypothesis that highly reactive lipid dicarbonyl metabolites, or isolevuglandins (IsoLGs), are principal drivers of AF during hypertension. In a hypertensive murine model and stretched atriomyocytes, the dicarbonyl scavenger 2-hydroxybenzylamine (2-HOBA) prevented IsoLG adducts and preamyloid oligomers (PAOs), and AF susceptibility, whereas the ineffective analog 4-hydroxybenzylamine (4-HOBA) had minimal effect. Natriuretic peptides generated cytotoxic oligomers, a process accelerated by IsoLGs, contributing to atrial PAO formation. These findings support the concept of pre-emptively scavenging reactive downstream oxidative stress mediators as a potential therapeutic approach to prevent AF.",
+          "has_abstract": true,
+          "publication_date": "2020 Jun",
+          "journal": "JACC. Basic to translational science",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32613146/"
+        },
+        {
+          "pmid": "38377486",
+          "doi": "10.1093/cvr/cvae036",
+          "pmcid": "PMC11218690",
+          "title": "LNK/SH2B3 loss of function increases susceptibility to murine and human atrial fibrillation.",
+          "abstract": "AIMS: The lymphocyte adaptor protein (LNK) is a negative regulator of cytokine and growth factor signalling. The rs3184504 variant in SH2B3 reduces LNK function and is linked to cardiovascular, inflammatory, and haematologic disorders, including stroke. In mice, deletion of Lnk causes inflammation and oxidative stress. We hypothesized that Lnk-/- mice are susceptible to atrial fibrillation (AF) and that rs3184504 is associated with AF and AF-related stroke in humans. During inflammation, reactive lipid dicarbonyls are the major components of oxidative injury, and we further hypothesized that these mediators are critical drivers of the AF substrate in Lnk-/- mice.\n\nMETHODS AND RESULTS: Lnk-/- or wild-type (WT) mice were treated with vehicle or 2-hydroxybenzylamine (2-HOBA), a dicarbonyl scavenger, for 3 months. Compared with WT, Lnk-/- mice displayed increased AF duration that was prevented by 2-HOBA. In the Lnk-/- atria, action potentials were prolonged with reduced transient outward K+ current, increased late Na+ current, and reduced peak Na+ current, pro-arrhythmic effects that were inhibited by 2-HOBA. Mitochondrial dysfunction, especially for Complex I, was evident in Lnk-/- atria, while scavenging lipid dicarbonyls prevented this abnormality. Tumour necrosis factor-α (TNF-α) and interleukin-1 beta (IL-1β) were elevated in Lnk-/- plasma and atrial tissue, respectively, both of which caused electrical and bioenergetic remodelling in vitro. Inhibition of soluble TNF-α prevented electrical remodelling and AF susceptibility, while IL-1β inhibition improved mitochondrial respiration but had no effect on AF susceptibility. In a large database of genotyped patients, rs3184504 was associated with AF, as well as AF-related stroke.\n\nCONCLUSION: These findings identify a novel role for LNK in the pathophysiology of AF in both experimental mice and humans. Moreover, reactive lipid dicarbonyls are critical to the inflammatory AF substrate in Lnk-/- mice and mediate the pro-arrhythmic effects of pro-inflammatory cytokines, primarily through electrical remodelling.",
+          "has_abstract": true,
+          "publication_date": "2024 Jul 02",
+          "journal": "Cardiovascular research",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38377486/"
+        },
+        {
+          "pmid": "39523394",
+          "doi": "10.1038/s41388-024-03218-7",
+          "pmcid": "PMC11779639",
+          "title": "Spermine oxidase promotes Helicobacter pylori-mediated gastric carcinogenesis through acrolein production.",
+          "abstract": "Helicobacter pylori is the primary cause of gastric cancer, and there is a need to discover new molecular targets for therapeutic intervention in H. pylori disease progression. We have previously shown that spermine oxidase (SMOX), the enzyme that catabolizes the back-conversion of the polyamine spermine to spermidine, is upregulated during infection and is associated with increased cancer risk in humans. We sought to determine the direct role of SMOX in gastric carcinogenesis during H. pylori infection. In this study, we demonstrate that transgenic FVB/N insulin-gastrin (INS-GAS) mice that develop gastric carcinoma with H. pylori infection were protected from cancer development with Smox deletion. RNA sequencing revealed that genes associated with the immune system and cancer were downregulated in the infected Smox-/- mice. Furthermore, there was a decrease in cell proliferation and DNA damage in infected Smox-/- animals. There was significant generation of adducts of the highly reactive electrophile acrolein, a byproduct of SMOX activity, in gastric tissues from H. pylori-infected humans and wild-type, but not Smox-/- mice. Genetic deletion of Smox in murine organoids or chemical inhibition of SMOX in human gastric epithelial cells significantly reduced generation of acrolein induced by H. pylori. Additionally, acrolein-induced DNA damage in gastric epithelial cells was ablated with the electrophile scavenger 2-hydroxybenzylamine (2-HOBA). Gastric acrolein adduct levels were attenuated in infected INS-GAS mice treated with 2-HOBA, which exhibit reduced gastric carcinoma. These findings implicate SMOX and acrolein in H. pylori-induced carcinogenesis, thus indicating their potential as therapeutic targets.",
+          "has_abstract": true,
+          "publication_date": "2025 Feb",
+          "journal": "Oncogene",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39523394/"
+        },
+        {
+          "pmid": "35608913",
+          "doi": "10.1172/jci.insight.136678",
+          "pmcid": "PMC9310530",
+          "title": "Isolevuglandins disrupt PU.1-mediated C1q expression and promote autoimmunity and hypertension in systemic lupus erythematosus.",
+          "abstract": "We describe a mechanism responsible for systemic lupus erythematosus (SLE). In humans with SLE and in 2 SLE murine models, there was marked enrichment of isolevuglandin-adducted proteins (isoLG adducts) in monocytes and dendritic cells. We found that antibodies formed against isoLG adducts in both SLE-prone mice and humans with SLE. In addition, isoLG ligation of the transcription factor PU.1 at a critical DNA binding site markedly reduced transcription of all C1q subunits. Treatment of SLE-prone mice with the specific isoLG scavenger 2-hydroxybenzylamine (2-HOBA) ameliorated parameters of autoimmunity, including plasma cell expansion, circulating IgG levels, and anti-dsDNA antibody titers. 2-HOBA also lowered blood pressure, attenuated renal injury, and reduced inflammatory gene expression uniquely in C1q-expressing dendritic cells. Thus, isoLG adducts play an essential role in the genesis and maintenance of systemic autoimmunity and hypertension in SLE.",
+          "has_abstract": true,
+          "publication_date": "2022 Jul 08",
+          "journal": "JCI insight",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35608913/"
+        },
+        {
+          "pmid": "34304133",
+          "doi": "10.1016/j.bmc.2021.116311",
+          "pmcid": "PMC8405574",
+          "title": "Novel hydroxybenzylamine-deoxyvasicinone hybrids as anticholinesterase therapeutics for Alzheimer's disease.",
+          "abstract": "A series of novel 2-hydroxybenzylamine-deoxyvasicinone hybrid analogs (8a-8n) have been synthesized and evaluated as inhibitors of acetylcholinesterase (AChE) and butyrylcholinesterase (BuChE), and as inhibitors of amyloid peptide (Aβ1-42) aggregation, for treatment of Alzheimer's disease (AD). These dual acting compounds exhibited good AChE inhibitory activities ranging from 0.34 to 6.35 µM. Analogs8g and 8n were found to be the most potent AChE inhibitors in the series with IC50values of 0.38 µM and 0.34 µM, respectively. All the analogs (8a-8n) exhibited weak BuChE inhibitory activities ranging from 14.60 to 21.65 µM. Analogs8g and 8n exhibited BuChE with IC50values of 15.38 µM and 14.60 µM, respectively, demonstrating that these analogs were greater than 40-fold more selective for inhibition of AChE over BuChE. Additionally, compounds8g and 8n were also found to be the best inhibitors of self-induced Aβ1-42 peptide aggregation with IC50values of 3.91 µM and 3.22 µM, respectively; 8g and 8n also inhibited AChE-induced Aβ1-42 peptide aggregation by 68.7% and 72.6%, respectively. Kinetic analysis and molecular docking studies indicate that analogs 8g and 8n bind to a new allosteric pocket (site B) on AChE. In addition, the observed inhibition of AChE-induced Aβ1-42 peptide aggregation by 8n is likely due to allosteric inhibition of the binding of this peptide at the CAS site on AChE. Overall, these results indicate that 8g and 8n are examples of dual-acting lead compounds for the development of highly effective anti-AD drugs.",
+          "has_abstract": true,
+          "publication_date": "2021 Sep 01",
+          "journal": "Bioorganic & medicinal chemistry",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/34304133/"
+        },
+        {
+          "pmid": "31254620",
+          "doi": "10.1016/j.freeradbiomed.2019.06.029",
+          "pmcid": null,
+          "title": "Isolevuglandin scavenger attenuates pressure overload-induced cardiac oxidative stress, cardiac hypertrophy, heart failure and lung remodeling.",
+          "abstract": "Increased levels of reactive isolevuglandins (IsoLGs) are associated with vascular inflammation and hypertension, two important factors affect heart failure (HF) development. The role of IsoLGs in HF development is unknown. Here we studied the role of IsoLG scavenger 2-hydroxybenzylamine (2-HOBA) in transverse aortic constriction (TAC) induced heart failure. We observed that TAC caused a significant increase of IsoLG protein adducts in cardiac and lung tissues in mice. Both IsoLG scavenger 2-hydroxybenzylamine (2-HOBA) and its less reactive isomer 4-hydroxybenzylamine (4-HOBA) significantly attenuated the left ventricular (LV) and lung IsoLGs in mice after TAC. 2-HOBA and 4-HOBA attenuated TAC-induced LV hypertrophy, heart failure, and the increase of lung weight in mice, and also improved TAC-induced LV dysfunction. Moreover, both 2-HOBA and 4-HOBA effectively attenuated LV cardiomyocyte hypertrophy, lung inflammation, lung fibrosis. These findings suggest that methods to reduce IsoLGs may be useful for HF therapy.",
+          "has_abstract": true,
+          "publication_date": "2019 Sep",
+          "journal": "Free radical biology & medicine",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31254620/"
+        },
+        {
+          "pmid": "32796843",
+          "doi": "10.1038/s41467-020-17915-w",
+          "pmcid": "PMC7429830",
+          "title": "Scavenging of reactive dicarbonyls with 2-hydroxybenzylamine reduces atherosclerosis in hypercholesterolemic Ldlr-/- mice.",
+          "abstract": "Lipid peroxidation generates reactive dicarbonyls including isolevuglandins (IsoLGs) and malondialdehyde (MDA) that covalently modify proteins. Humans with familial hypercholesterolemia (FH) have increased lipoprotein dicarbonyl adducts and dysfunctional HDL. We investigate the impact of the dicarbonyl scavenger, 2-hydroxybenzylamine (2-HOBA) on HDL function and atherosclerosis in Ldlr-/- mice, a model of FH. Compared to hypercholesterolemic Ldlr-/- mice treated with vehicle or 4-HOBA, a nonreactive analogue, 2-HOBA decreases atherosclerosis by 60% in en face aortas, without changing plasma cholesterol. Ldlr-/- mice treated with 2-HOBA have reduced MDA-LDL and MDA-HDL levels, and their HDL display increased capacity to reduce macrophage cholesterol. Importantly, 2-HOBA reduces the MDA- and IsoLG-lysyl content in atherosclerotic aortas versus 4-HOBA. Furthermore, 2-HOBA reduces inflammation and plaque apoptotic cells and promotes efferocytosis and features of stable plaques. Dicarbonyl scavenging with 2-HOBA has multiple atheroprotective effects in a murine FH model, supporting its potential as a therapeutic approach for atherosclerotic cardiovascular disease.",
+          "has_abstract": true,
+          "publication_date": "2020 Aug 14",
+          "journal": "Nature communications",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32796843/"
+        },
+        {
+          "pmid": "31437812",
+          "doi": "10.1016/j.redox.2019.101300",
+          "pmcid": "PMC6831880",
+          "title": "Targeting of reactive isolevuglandins in mitochondrial dysfunction and inflammation.",
+          "abstract": "Inflammation is a major cause of morbidity and mortality in Western societies. Despite use of multiple drugs, both chronic and acute inflammation still represent major health burdens. Inflammation produces highly reactive dicarbonyl lipid peroxidation products such as isolevuglandins which covalently modify and cross-link proteins via lysine residues. Mitochondrial dysfunction has been associated with inflammation; however, its molecular mechanisms and pathophysiological role are still obscure. We hypothesized that inflammation-induced isolevuglandins contribute to mitochondrial dysfunction and mortality. To test this hypothesis, we have (a) investigated the mitochondrial dysfunction in response to synthetic 15-E2-isolevuglandin (IsoLG) and its adducts; (b) developed a new mitochondria-targeted scavenger of isolevuglandins by conjugating 2-hydroxybenzylamine to the lipophilic cation triphenylphosphonium, (4-(4-aminomethyl)-3-hydroxyphenoxy)butyl)-triphenylphosphonium (mito2HOBA); (c) tested if mito2HOBA protects from mitochondrial dysfunction and mortality using a lipopolysaccharide model of inflammation. Acute exposure to either IsoLG or IsoLG adducts with lysine, ethanolamine or phosphatidylethanolamine inhibits mitochondrial respiration and attenuates Complex I activity. Complex II function was much more resistant to IsoLG. We confirmed that mito2HOBA markedly accumulates in isolated mitochondria and it is highly reactive with IsoLGs. To test the role of mitochondrial IsoLGs, we studied the therapeutic potential of mito2HOBA in lipopolysaccharide mouse model of sepsis. Mito2HOBA supplementation in drinking water (0.1 g/L) to lipopolysaccharide treated mice increased survival by 3-fold, improved complex I-mediated respiration, and histopathological analyses supported mito2HOBA-mediated protection of renal cortex from cell injury. These data support the role of mitochondrial IsoLG in mitochondrial dysfunction and inflammation. We conclude that reducing mitochondrial IsoLGs may be a promising therapeutic target in inflammation and conditions associated with mitochondrial oxidative stress and dysfunction.",
+          "has_abstract": true,
+          "publication_date": "2019 Sep",
+          "journal": "Redox biology",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31437812/"
+        },
+        {
+          "pmid": "35686559",
+          "doi": "10.1161/HYPERTENSIONAHA.122.19305",
+          "pmcid": "PMC9308685",
+          "title": "IsoLGs (Isolevuglandins) Drive Neutrophil Migration in Hypertension and Are Essential for the Formation of Neutrophil Extracellular Traps.",
+          "abstract": "BACKGROUND: IsoLGs (isolevuglandins) are electrophilic products of lipid peroxidation formed in the presence of reactive oxygen species. IsoLGs contribute to hypertension by an unknown mechanism. Studies have shown that reactive oxygen species production drives the formation of neutrophil extracellular traps (NETs) and that NETs accumulate within the aorta and kidneys of patients with hypertension. The purpose of this study was to determine the role of isoLGs in neutrophil migration and NET formation (NETosis) in hypertension.\n\nMETHODS: Mice were treated with Ang II (angiotensin II) and the specific isoLG scavenger 2-hydroxybenzylamine and examined for tissue neutrophil and NET accumulation by single-cell sequencing and flow cytometry. Isolated human neutrophils were studied to determine the role of isoLGs in NETosis and neutrophil chromatin expansion by immunofluorescence and live cell confocal microscopy.\n\nRESULTS: Single-cell sequencing performed on sham, Ang II, and Ang II+2-hydroxybenzylamine treated mice revealed neutrophils as a primary target of 2-hydroxybenzylamine. Peripheral neutrophil migration, aortic NET accumulation, and renal NET accumulation is blocked with 2-hydroxybenzylamine treatment. In isolated human neutrophils, isoLGs accumulate during NETosis and scavenging of isoLGs prevents NETosis. IsoLGs drive neutrophil chromatin expansion during NETosis and disrupt nucleosome structure.\n\nCONCLUSIONS: These observations identified a critical role of isoLGs in neutrophil migration and NETosis in hypertension and provide a potential therapy for NET-associated diseases including hypertension and associated end organ damage.",
+          "has_abstract": true,
+          "publication_date": "2022 Aug",
+          "journal": "Hypertension (Dallas, Tex. : 1979)",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, U.S. Gov't, Non-P.H.S."
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35686559/"
+        },
+        {
+          "pmid": "30359704",
+          "doi": "10.1016/j.yrtph.2018.10.017",
+          "pmcid": null,
+          "title": "Subchronic (90-day) repeated dose oral toxicity study of 2-hydroxybenzylamine acetate in rabbit.",
+          "abstract": "2-hydroxybenzylamine (2-HOBA), a naturally occurring compound found in buckwheat, has potential for use as a nutrition supplement due to its ability to protect against the damaging effects of oxidative stress. In a series of rodent toxicity studies, 2-HOBA acetate was well-tolerated and did not produce any toxic effects over 28 or 90 days of repeated oral administration. However, it remained necessary to test the potential toxicity of 2-HOBA acetate in a non-rodent species. In this investigation, 2-HOBA acetate was orally administered to male and female New Zealand White Rabbits for 90 days at doses of 100, 500, and 1000 mg·kg BW-1·day-1 (n = 5 per sex/group). As previously observed in rodents, 2-HOBA acetate administration was well tolerated. No toxic effects of 2-HOBA acetate were detected in body weight, feed consumption, hematology, blood chemistry, urine chemistry, organ weights, gross pathology or histopathology. Based on these findings, the no-observed-adverse-effect-level of 2-HOBA acetate in rabbits was determined to be 1000 mg·kg BW-1·day-1, which was the highest dose tested. These results provide further support for the safety of 2-HOBA acetate administration.",
+          "has_abstract": true,
+          "publication_date": "2018 Dec",
+          "journal": "Regulatory toxicology and pharmacology : RTP",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30359704/"
+        },
+        {
+          "pmid": "31629006",
+          "doi": "10.1016/j.pharmthera.2019.107418",
+          "pmcid": "PMC7495735",
+          "title": "Isolevuglandins as mediators of disease and the development of dicarbonyl scavengers as pharmaceutical interventions.",
+          "abstract": "Products of lipid peroxidation include a number of reactive lipid aldehydes such as malondialdehyde, 4-hydroxy-nonenal, 4-oxo-nonenal, and isolevuglandins (IsoLGs). Although these all contribute to disease processes, the most reactive are the IsoLGs, which rapidly adduct to lysine and other cellular primary amines, leading to changes in protein function, cross-linking and immunogenicity. Their rapid reactivity means that only IsoLG adducts, and not the unreacted aldehyde, can be readily measured. This high reactivity also makes it challenging for standard cellular defense mechanisms such as aldehyde reductases and oxidases to dispose of them before they react with proteins and other cellular amines. This led us to seek small molecule primary amines that might trap and inactivate IsoLGs before they could modify cellular proteins or other endogenous cellular amines such as phosphatidylethanolamines to cause disease. Our studies identified 2-aminomethylphenols including 2-hydroxybenzylamine as IsoLG scavengers. Subsequent studies showed that they also trap other lipid dicarbonyls that react with primary amines such as 4-oxo-nonenal and malondialdehyde, but not hydroxyalkenals like 4-hydroxy-nonenal that preferentially react with soft nucleophiles. This review describes the use of these 2-aminomethylphenols as dicarbonyl scavengers to assess the contribution of IsoLGs and other amine-reactive lipid dicarbonyls to disease and as therapeutic agents.",
+          "has_abstract": true,
+          "publication_date": "2020 Jan",
+          "journal": "Pharmacology & therapeutics",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31629006/"
+        },
+        {
+          "pmid": "30266239",
+          "doi": "10.1016/j.yrtph.2018.09.025",
+          "pmcid": null,
+          "title": "Subchronic (90-day) repeated dose toxicity study of 2-hydroxybenzylamine acetate in rats.",
+          "abstract": "2-Hydroxybenzylamine (2-HOBA), a naturally occurring compound found in buckwheat, can protect cells and tissues from oxidative stress. In this study, 2-HOBA acetate was orally administered to male and female rats for 90 consecutive days at doses of 100, 500, and 1000 mg·kg BW-1·d-1 (n = 20 per sex/group). Subchronic administration of 2-HOBA was well tolerated at all dose levels. 2-HOBA-treated male rats were slightly heavier in the last weeks of the study, but this difference was very small (<5%), did not show a dose-response relationship, and was not observed in female rats. Similarly, some statistically significant changes in serum biochemistry and hematology parameters were noted, but these were not considered to be of biological or toxicological significance. Sporadic differences in organ weights were observed between groups, but all were small (<10%) and unlikely to indicate toxicity. The incidence of histopathological lesions was similar between treated and control groups across all organs. Based upon these findings, the no-observed-adverse-effect level was determined to be ≥ 1000 mg·kg BW-1·d-1, which was the highest dose tested. These results further support no toxicity associated with oral consumption of 2-HOBA acetate in rats and the continued development of 2-HOBA as a dietary supplement or functional food.",
+          "has_abstract": true,
+          "publication_date": "2018 Nov",
+          "journal": "Regulatory toxicology and pharmacology : RTP",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30266239/"
+        },
+        {
+          "pmid": "40196286",
+          "doi": "10.1101/2025.03.26.25324730",
+          "pmcid": "PMC11974939",
+          "title": "Dysfunctional HDL Promotes Platelet Apoptosis and Thrombosis in Familial Hypercholesterolemia.",
+          "abstract": "BACKGROUND: In familial hypercholesterolemia (FH), high-density lipoprotein (HDL) often becomes dysfunctional and enriched with lipid peroxidation products, potentially contributing to increased thrombotic risk. However, its specific effects on platelet function and thrombosis remain unclear. Whether targeting HDL oxidation can restore its protective role has yet to be determined.\n\nMETHODS: Platelet function in healthy and FH subjects was assessed via flow cytometry, TEM, western blotting, and transcriptome analysis. The effects of HDL from healthy and FH subjects and lipid peroxidation-modified HDL on oxidized low-density lipoprotein (oxLDL)-induced platelet activation and apoptosis were evaluated. In vivo thrombosis was assessed in LDL-receptor-deficient ( Ldlr -/- ) mice fed a Western-style diet and treated with 2-hydroxybenzylamine (2-HOBA), a lipid peroxidation scavenger. The roles of SR-B1 and CD36 in platelet activation were examined using inhibitors.\n\nRESULTS: Platelet activity was elevated in FH subjects compared to healthy controls, with FH platelets showing increased apoptosis, higher pro-apoptotic and reduced anti-apoptotic proteins. HDL from healthy subjects attenuated oxLDL-induced platelet activation and apoptosis, whereas FH-HDL exacerbated these effects. Western blot and immunofluorescence confirmed that control HDL prevented platelet activation, while FH-HDL promoted apoptosis in oxLDL-stimulated platelets. FH-HDL was enriched with peroxidation products, and lipid peroxidation-modified HDL from healthy volunteers exhibited similar pro-apoptotic effects. Treatment with 2-HOBA mitigated dysfunctional HDL-induced apoptosis, improved thrombosis outcomes, and enhanced blood flow in Ldlr -/- mice. Blocking SR-B1 abolished the protective effects of healthy HDL but had no impact on FH-HDL, whereas inhibiting CD36 prevented the pro-apoptotic effects of FH-HDL.\n\nCONCLUSION: Our research shows that while HDL normally protects against platelet apoptosis, in familial hypercholesterolemia it turns prothrombotic, enhancing platelet dysfunction and thrombosis. Treatment with 2-HOBA effectively counters these adverse effects, highlighting a potential therapeutic strategy for managing cardiovascular risks in FH patients.",
+          "has_abstract": true,
+          "publication_date": "2025 Mar 28",
+          "journal": "medRxiv : the preprint server for health sciences",
+          "publication_types": [
+            "Journal Article",
+            "Preprint"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40196286/"
+        },
+        {
+          "pmid": "30253245",
+          "doi": "10.1016/j.fct.2018.09.047",
+          "pmcid": "PMC6220894",
+          "title": "In vitro safety pharmacology evaluation of 2-hydroxybenzylamine acetate.",
+          "abstract": "2-hydroxybenzylamine (2-HOBA), a compound found in buckwheat, is a potent scavenger of reactive γ-ketoaldehydes, which are increased in diseases associated with inflammation and oxidative stress. While the potential of 2-HOBA is promising, studies were needed to characterize the safety of the compound before clinical trials. In a series of experiments, the risks of 2-HOBA-mediated mutagenicity and cardio-toxicity were assessed in vitro. The effects of 2-HOBA on the mRNA expression of select cytochrome P450 (CYP) enzymes were also assessed in cryopreserved human hepatocytes. Further, the distribution and metabolism of 2-HOBA in blood were determined. Our results indicate that 2-HOBA is not cytotoxic or mutagenic in vitro and does not induce the expression of CYP1A2, CYP2B6, or CYP3A4 in human hepatocytes. The results of the hERG testing showed a low risk of cardiac QT wave prolongation. Plasma protein binding and red blood cell distribution characteristics indicate low protein binding and no preferential distribution into erythrocytes. The major metabolites identified were salicylic acid and the glycoside conjugate of 2-HOBA. Together, these findings support development of 2-HOBA as a nutritional supplement and provide important information for the design of further preclinical safety studies in animals as well as for human clinical trials with 2-HOBA.",
+          "has_abstract": true,
+          "publication_date": "2018 Nov",
+          "journal": "Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30253245/"
+        },
+        {
+          "pmid": "35356291",
+          "doi": "10.3389/fcell.2022.836035",
+          "pmcid": "PMC8959416",
+          "title": "Isolevuglandins Scavenger Ameliorates Myocardial Ischemic Injury by Suppressing Oxidative Stress, Apoptosis, and Inflammation.",
+          "abstract": "Augmented levels of reactive isolevuglandins (IsoLGs) are responsible for cardiovascular diseases. The role of IsoLGs in myocardial infarction (MI) remains elusive. Here we explored the effect of IsoLGs scavenger 2-hydroxybenzylamine (2-HOBA) in post-infarction cardiac repair. We observed that infarcted cardiac tissues expressed high IsoLGs in mice. Following MI injury, 2-HOBA treated mice displayed decreased infarction area and improved heart function compared with the saline-treated group. Moreover, 2-HOBA effectively attenuated MI-induced cardiac remodeling, oxidative stress, apoptosis, and inflammation. 4-hydroxybenzylamine (4-HOBA), a less reactive isomer of 2-HOBA, barely antagonized the MI-induced injury. These findings suggest that IsoLGs elimination may be helpful in MI therapy.",
+          "has_abstract": true,
+          "publication_date": "2022",
+          "journal": "Frontiers in cell and developmental biology",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35356291/"
+        },
+        {
+          "pmid": "30611293",
+          "doi": "10.1186/s40360-018-0281-7",
+          "pmcid": "PMC6321651",
+          "title": "First-in-human study assessing safety, tolerability, and pharmacokinetics of 2-hydroxybenzylamine acetate, a selective dicarbonyl electrophile scavenger, in healthy volunteers.",
+          "abstract": "BACKGROUND: 2-Hydroxybenzylamine (2-HOBA) is a selective scavenger of dicarbonyl electrophiles that protects proteins and lipids from being modified by these electrophiles. It is currently being developed for use as a nutritional supplement to help maintain good health and protect against the development of conditions associated with dicarbonyl electrophile formation, such as the cognitive decline associated with Mild Cognitive Impairment and Alzheimer's disease.\n\nMETHODS: In this first-in-human study, the safety, tolerability, and pharmacokinetics of six ascending single oral doses of 2-HOBA acetate were tested in eighteen healthy human volunteers.\n\nRESULTS: Reported adverse events were mild and considered unlikely to be related to 2-HOBA. There were no clinically significant changes in vital signs, ECG recordings, or clinical laboratory parameters. 2-HOBA was fairly rapidly absorbed, with a tmax of 1-2 h, and eliminated, with a t1/2 of approximately 2 h. Both tmax and t1/2 were independent of dose level, while Cmax and AUC increased proportionally with dose level.\n\nCONCLUSIONS: 2-HOBA acetate was safe and well-tolerated at doses up to 825 mg in healthy human volunteers, positioning it as a good candidate for continued development as a nutritional supplement.\n\nTRIAL REGISTRATION: This study is registered at ClinicalTrials.gov (NCT03176940).",
+          "has_abstract": true,
+          "publication_date": "2019 Jan 05",
+          "journal": "BMC pharmacology & toxicology",
+          "publication_types": [
+            "Clinical Trial",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30611293/"
+        },
+        {
+          "pmid": "34454591",
+          "doi": "10.1186/s13063-021-05553-6",
+          "pmcid": "PMC8403349",
+          "title": "2-Hydroxybenzylamine (2-HOBA) to prevent early recurrence of atrial fibrillation after catheter ablation: protocol for a randomized controlled trial including detection of AF using a wearable device.",
+          "abstract": "BACKGROUND: Although catheter ablation is an effective therapy for atrial fibrillation (AF), the most common cardiac arrhythmia encountered in clinical practice, AF ablation generates inflammation and oxidative stress in the early postoperative period predisposing to recurrence of AF. Isolevuglandins (IsoLGs) are reactive lipid mediators of oxidative stress injury that rapidly react with endogenous biomolecules to compromise their function. 2-Hydroxybenzylamine (2-HOBA), a potent small molecule scavenger of IsoLGs, sequesters the reactive species as inert adducts. This mechanism, coupled with reported safety in humans, supports the investigation of 2-HOBA as a novel therapeutic to reduce AF caused by oxidative stress, such as that which occurs after catheter ablation. Accordingly, we seek to test the hypothesis that treatment with 2-HOBA will decrease early recurrence of AF and other atrial arrhythmias following AF ablation by decreasing IsoLG adducts with native biomolecules.\n\nMETHODS: The proposed trial will randomly assign 162 participants undergoing cryo- or radiofrequency catheter ablation for AF to 2-HOBA (N = 81) or placebo (N = 81). Individuals will begin the study drug 3 days prior to ablation and continue for 28 days. Participants will be given a wearable smartwatch capable of detecting and recording atrial arrhythmias. They will be instructed to record ECGs daily with additional ECGs if they experience symptoms of AF or when alerted by the smartwatch AF detection alarm. The primary clinical endpoint will be an episode of AF, atrial tachycardia, or atrial flutter lasting 30 s or more within 28 days post-AF ablation. Secondary measures will be the change in IsoLG adduct levels from blood samples collected immediately pre-ablation and post-ablation and reduction in AF burden as calculated from the smartwatch.\n\nDISCUSSION: The proposed trial will test the hypothesis that 2-HOBA reduces post-ablation atrial arrhythmias through sequestration of reactive IsoLG species. The results of this study may improve the understanding of the role of IsoLGs and oxidative stress in AF pathogenesis and provide evidence to advance 2-HOBA and related compounds as a new therapeutic strategy to treat AF.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT04433091 . Registered on June 3, 2020.",
+          "has_abstract": true,
+          "publication_date": "2021 Aug 28",
+          "journal": "Trials",
+          "publication_types": [
+            "Clinical Trial Protocol",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/34454591/"
+        },
+        {
+          "pmid": "31907026",
+          "doi": "10.1186/s40360-020-0382-y",
+          "pmcid": "PMC6945443",
+          "title": "Safety, tolerability, and pharmacokinetics of repeated oral doses of 2-hydroxybenzylamine acetate in healthy volunteers: a double-blind, randomized, placebo-controlled clinical trial.",
+          "abstract": "BACKGROUND: 2-Hydroxybenzylamine (2-HOBA) is a selective dicarbonyl electrophile scavenger being developed as a nutritional supplement to help protect against the development of conditions associated with dicarbonyl electrophile formation, such as the cognitive decline observed with Mild Cognitive Impairment or Alzheimer's disease.\n\nMETHODS: This study evaluated the safety, tolerability, and pharmacokinetics of repeated oral doses of 2-HOBA acetate (500 or 750 mg) administered to healthy volunteers every eight hours for two weeks. The effects of 2-HOBA on cyclooxygenase function and cerebrospinal fluid penetrance of 2-HOBA were also investigated.\n\nRESULTS: Repeated oral administration of 2-HOBA was found to be safe and well-tolerated up to 750 mg TID for 15 days. 2-HOBA was absorbed within 2 h of administration, had a half-life of 2.10-3.27 h, and an accumulation ratio of 1.38-1.52. 2-HOBA did not interfere with cyclooxygenase function and was found to be present in cerebrospinal fluid 90 min after dosing.\n\nCONCLUSIONS: Repeated oral administration of 2-HOBA was found to be safe and well-tolerated. These results support continued development of 2-HOBA as a nutritional supplement.\n\nTRIAL REGISTRATION: Studies are registered at ClinicalTrials.gov (NCT03555682 Registered 13 June 2018, NCT03554096 Registered 12 June 18).",
+          "has_abstract": true,
+          "publication_date": "2020 Jan 06",
+          "journal": "BMC pharmacology & toxicology",
+          "publication_types": [
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31907026/"
+        },
+        {
+          "pmid": "28993795",
+          "doi": "10.1007/s40495-017-0081-6",
+          "pmcid": "PMC5630168",
+          "title": "Reactive Carbonyl Species Scavengers-Novel Therapeutic Approaches for Chronic Diseases.",
+          "abstract": "PURPOSE OF THE REVIEW: To summarize recent evidence supporting the use of reactive carbonyl species scavengers in the prevention and treatment of disease.\n\nRECENT FINDINGS: The newly developed 2-aminomethylphenol class of scavengers shows great promise in preclinical trials for a number of diverse conditions including neurodegenerative diseases and cardiovascular disease. In addition, new studies with the thiol-based and imidazole-based scavengers have found new applications outside of adjunctive therapy for chemotherapeutics.\n\nSUMMARY: Reactive oxygen species (ROS) generated by cells and tissues act as signaling molecules and as cytotoxic agents to defend against pathogens, but ROS also cause collateral damage to vital cellular components. The polyunsaturated fatty acyl chains of phospholipids in the cell membranes are particularly vulnerable to damaging peroxidation by ROS. Evidence suggests that the breakdown of these peroxidized lipids to reactive carbonyls species plays a critical role in many chronic diseases. Antioxidants that abrogate ROS-induced formation of reactive carbonyl species also abrogate normal ROS signaling and thus exert both beneficial and adverse functional effects. The use of scavengers of reactive dicarbonyl species represent an alternative therapeutic strategy to potentially mitigate the adverse effects of ROS without abrogating normal signaling by ROS. In this review, we focus on three classes of reactive carbonyl species scavengers: thiol-based scavengers (2-mercaptoethanesulfonate and amifostine), imidazole-based scavengers (carnosine and its analogs), and 2-aminomethylphenols-based scavengers (pyridoxamine, 2-hydroxybenzylamine, and 5'-O-pentyl-pyridoxamine) that are either undergoing pre-clinical studies, advancing to clinical trials, or are already in clinical use.",
+          "has_abstract": true,
+          "publication_date": "2017 Apr",
+          "journal": "Current pharmacology reports",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/28993795/"
+        },
+        {
+          "pmid": "30075181",
+          "doi": "10.1016/j.yrtph.2018.07.026",
+          "pmcid": null,
+          "title": "Acute and 28-day repeated dose toxicity evaluations of 2-hydroxybenzylamine acetate in mice and rats.",
+          "abstract": "2-hydroxybenzylamine (2-HOBA), a compound naturally found in buckwheat, has been shown to protect cells and tissues from the damaging effects of oxidative stress. The purpose of this report was to evaluate 2-HOBA in preclinical oral rodent toxicity studies. This report includes the results from three oral toxicity studies in rodents: a preliminary 28-day feeding study in mice, a 14-day acute oral toxicity study in rats, and a 28-day repeated dose oral toxicity study in rats. The preliminary mouse feeding study showed no adverse effects of 2-HOBA at concentrations up to 0.456% by weight in feed, but decreased food intake and weight loss were observed at 1.56% 2-HOBA in the diet, likely due to poor palatability. In the acute dosing study, 2000 mg/kg BW 2-HOBA resulted in mortality in one of the six tested female rats, indicating a median lethal dose of 2500 mg/kg BW. In the 28-day repeated oral dose study, small differences were observed between 2-HOBA treated and control group rats, but none of these differences were determined to be of toxicological significance. Together, these studies support the lack of toxicity of oral administration of 2-HOBA acetate at doses up to 1000 mg/kg BW d-1 in rodents.",
+          "has_abstract": true,
+          "publication_date": "2018 Oct",
+          "journal": "Regulatory toxicology and pharmacology : RTP",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30075181/"
+        }
+      ],
+      "error": null
+    },
+    "europepmc": {
+      "source": "Europe PMC",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T07:54:51.835777+00:00",
+      "data": [
+        {
+          "article_id": "42864138",
+          "pmid": "42864138",
+          "pmcid": "PMC13662074",
+          "doi": "10.1136/bmjopen-2026-119962",
+          "title": "Effects of β-hydroxy-β-methylbutyrate (HMB) and/or 2-hydroxybenzylamine (2-HOBA) on markers of healthspan in older adults (H2AGE trial): study protocol of a randomised controlled trial at the Canadian Translational Geroscience Network.",
+          "abstract": null,
+          "journal": null,
+          "publication_date": "2026-10-12",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/42864138"
+        },
+        {
+          "article_id": "41852193",
+          "pmid": "41852193",
+          "pmcid": "PMC13093630",
+          "doi": "10.1002/acr2.90015",
+          "title": "Scavenging of Isolevuglandins Attenuates Neutrophil Migration and Neutrophil Extracellular Trap Formation in Systemic Lupus Erythematosus.",
+          "abstract": "<h4>Objective</h4>Systemic lupus erythematosus (SLE) is an autoimmune disease that affects numerous organs. Neutrophil extracellular traps (NETs) contribute to sterile inflammation and autoantibody generation in SLE. Isolevuglandins (isoLGs) are reactive oxygen species that are formed during NETosis and contribute to chromatin expansion. Scavenging of isoLGs attenuates SLE disease activity and hypertension in murine models of SLE. We hypothesized that isoLGs drive NETosis in SLE.<h4>Methods</h4>Neutrophils were isolated from patients with SLE (n = 6), treated with the isoLG scavenger ethyl-2-hydroxybenzylamine (Et-2-HOBA), and evaluated for NETosis by immunofluorescence. Single-cell sequencing was performed on lymphoid tissue from SLE-prone B6.SLE123 mice treated with the isoLG scavenger 2-hydroxybenzylamine (2-HOBA). Flow cytometry was performed to quantify neutrophils and NETs in B6.SLE123 mice (n = 11-15).<h4>Results</h4>In neutrophils isolated from patients with SLE, Et-2-HOBA prevented NETosis (P < 0.05). In SLE-prone mice, 2-HOBA reduced neutrophil counts, inflammatory gene expression, circulating neutrophil counts (P < 0.0001), and aortic NETosis (P < 0.05).<h4>Conclusion</h4>These findings suggest that isoLGs contribute to systemic autoimmunity and vascular inflammation by driving neutrophil migration and NETosis in SLE.",
+          "journal": null,
+          "publication_date": "2026-03-01",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/41852193"
+        },
+        {
+          "article_id": "40709466",
+          "pmid": "40709466",
+          "pmcid": "PMC12812325",
+          "doi": "10.1161/circep.124.013378",
+          "title": "2-Hydroxybenzylamine for Treatment of Atrial Fibrillation: A First-in-Human Clinical Pilot Trial.",
+          "abstract": "<h4>Background</h4>Inflammation is a common mechanism for atrial fibrillation (AF). 2-Hydroxybenzylamine (2-HOBA) is a novel therapeutic that scavenges isolevuglandins-a downstream mediator of inflammation and oxidative stress. 2-HOBA is safe and reduces AF in mice, prompting a first-in-human pilot clinical trial.<h4>Methods</h4>Participants were enrolled and randomized 1:1 to placebo or 2-HOBA (750 mg p.o. TID) 3 days before a planned AF ablation. Participants were monitored for 28 days after their ablation for recurrence of AF as detected by smartwatch single-lead ECG recordings. Blood was collected at the time of ablation for measurement of isolevuglandin levels. The study drug was stopped at 28 days. A 12-month extended follow-up period was used to monitor for any residual effect of the study drug on AF recurrence.<h4>Results</h4>2-HOBA increased the risk of AF recurrence in the postablation population (odds ratio, 3.65 [95% CI, 1.31-10.16]; <i>P</i>=0.013) after prespecified adjustment for potential confounders. This increased risk of recurrence remained despite post hoc adjustment for other clinical risk factors. There was no difference in isolevuglandin levels between the 2-HOBA and placebo groups. After the study drug was stopped, there was no difference in AF recurrence between the 2-HOBA and placebo groups during the 12-month extended follow-up.<h4>Conclusions</h4>2-HOBA was associated with a higher risk of AF recurrence when tested early after AF ablation. This result was unexpected based on preclinical data, but paradoxical associations with AF have been previously reported for other drugs that target inflammation and oxidative stress pathways, such as omega-3 fatty acids. The mechanisms for AF immediately following ablation may be different from AF that occurs under other conditions, and the generalizability of these results to all forms of AF remains unknown.",
+          "journal": null,
+          "publication_date": "2025-07-25",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/40709466"
+        },
+        {
+          "article_id": "43004325",
+          "pmid": "43004325",
+          "pmcid": "PMC13749806",
+          "doi": "10.1186/s12967-026-08716-8",
+          "title": "Reducing reactive lipids improves cardiac metabolic and diastolic function in pulmonary hypertension models.",
+          "abstract": "<h4>Background</h4>Reactive oxygen species are increased across most pulmonary hypertension (PH) etiologies, resulting in increased reactive lipid dicarbonyls, which form protein adducts and impair mitochondrial function. We hypothesized that reducing reactive lipids would reduce right ventricular systolic pressure (RVSP) and improve cardiac function by eliminating protein-lipid damage feedback loops.<h4>Methods</h4>We used 2-hydroxybenzylamine (2-HOBA) to scavenge reactive lipids in three complimentary mouse models of PH: AKR-high fat diet (HFD, metabolic stress), LNAME-HFD (cardiometabolic syndrome), and pulmonary artery banding (PAB, load stress). Cardiac function was measured by echocardiography and catheterization. RV energy metabolism was determined by oxygraphy. Mass spectrometry analyzed lipids and ceramides; O-link and RNA-Seq evaluated proteomic and gene expression in lungs, RV, and LV.<h4>Results</h4>Reducing reactive lipids with 2-HOBA resulted in a ~ 10% reduction in RVSP, reduced diastolic dysfunction, reduced plasma lipids and ceramides, and normalized RV fatty acid oxidation that was severely impaired in the AKR-HFD and PAB models. Proteomic and RNA changes in the lungs, RV, and LV suggested reduced oxidative damage and inflammatory signaling and altered developmental and actin organization signaling; these changes are plausibly associated with the improved adaptation. Some changes were sex specific, including a 4x higher cardiac fatty acid content in males than females.<h4>Conclusions</h4>Reactive lipid scavenging improves cardiac metabolic and diastolic function and right ventricular systolic pressure through restoration of mitochondrial function and reduced oxidative protein damage. The magnitude of hemodynamic improvement combined with substantial diastolic function improvement suggests clinical potential, particularly for PH patients with metabolic comorbidities.",
+          "journal": null,
+          "publication_date": "2026-08-12",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/43004325"
+        },
+        {
+          "article_id": "39989351",
+          "pmid": "39989351",
+          "pmcid": "PMC11919554",
+          "doi": "10.1161/circep.124.013199",
+          "title": "Oxidative Stress Causes Mitochondrial and Electrophysiologic Dysfunction to Promote Atrial Fibrillation in &lt;i&gt;Pitx2&lt;sup&gt;+/-&lt;/sup&gt;&lt;/i&gt; Mice.",
+          "abstract": "<h4>Background</h4>The strongest genetic risk factors for atrial fibrillation (AF) are DNA variants on chromosome 4q25 near the transcription factor gene <i>PITX2</i> (Pitx2:Paired-like homeodomain transcription factor 2). Mice deficient in <i>Pitx2</i> (<i>Pitx2</i><sup><i>+/-</i></sup>) have increased AF susceptibility, although the molecular mechanism(s) remains controversial. <i>Pitx2</i> encodes a transcription factor that activates an antioxidant response to promote cardiac repair. Increased reactive oxygen species causing oxidation of polyunsaturated fatty acids generates reactive lipid dicarbonyl moieties that adduct to proteins and other macromolecules to promote cellular injury. We tested the hypothesis that oxidative stress, and specifically isolevuglandins, the most reactive lipid dicarbonyls identified, are increased in the setting of <i>Pitx2</i> deficiency to promote proarrhythmic remodeling and AF.<h4>Methods</h4><i>Pitx2</i><sup><i>+/-</i></sup> and <i>Pitx2</i><sup><i>+/+</i></sup> wild-type littermate control mice were treated orally with vehicle, the lipid dicarbonyl scavenger 2-hydroxybenzylamine, or an inactive control compound at weaning, until study at age 16 to 18 weeks.<h4>Results</h4><i>Pitx2</i><sup><i>+/-</i></sup> mice demonstrated increased P wave duration indicative of slowed atrial conduction, as well as increased inducible AF burden and sustained AF, compared with wild type, and these abnormalities were prevented by 2-hydroxybenzylamine. Both reactive oxygen species and isolevuglandin protein adducts were elevated in <i>Pitx2</i><sup><i>+/-</i></sup> atria with reduced expression of reactive oxygen species-protective genes. High-resolution respirometry demonstrated impaired mitochondrial function in <i>Pitx2</i><sup><i>+/-</i></sup> atria, with disruption of mitochondrial integrity and cell-cell junctions with connexin lateralization, as well as decreased mitochondrial biogenesis gene expression. Proarrhythmic ionic current remodeling in <i>Pitx2</i><sup><i>+/-</i></sup> atrial myocytes included elevated resting membrane potential, abbreviated action potential duration, and reduced maximum phase 0 upstroke velocity compared with wild type. Most of these abnormalities were ameliorated or prevented by 2-hydroxybenzylamine.<h4>Conclusions</h4>These results demonstrate a critical role for lipid dicarbonyl mediators of oxidative stress in the proarrhythmic remodeling and AF susceptibility that occurs with <i>Pitx2</i> deficiency, implying the possibility of genotype-specific therapy to prevent AF.",
+          "journal": null,
+          "publication_date": "2025-02-24",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/39989351"
+        },
+        {
+          "article_id": "40004939",
+          "pmid": "40004939",
+          "pmcid": "PMC11858443",
+          "doi": "10.3390/nu17040610",
+          "title": "Reactive Dicarbonyl Scavenging with 2-Hydroxybenzylamine Improves MASH.",
+          "abstract": "<b>Background:</b> Products of lipid peroxidation include a number of reactive lipid aldehydes including reactive dicarbonyl electrophiles (DEs) and contribute to disease processes. DEs play a significant role in the development and progression of metabolic-associated steatotic liver disease (MASLD) by contributing to oxidative stress, inflammation, protein dysfunction, and mitochondrial impairment. Reducing DE stress may be a potential strategy for managing MASLD. We hypothesized that the DE scavenger 2-hydroxybenzylamine (2-HOBA) would reduce liver injury by reducing liver protein adduct formation by DE in mouse models of MASLD. <b>Methods:</b> Protein adducts were measured in human livers by immunohistochemistry and immunoblot. The effects of 2-HOBA were assessed in two different mouse models of MASLD. <b>Results:</b> Isolevuglandin (IsoLG) protein adducts were increased in MASH-staged human livers relative to histologically normal controls. Diet-Induced Animal Model of Nonalcoholic Fatty Liver Disease (DIAMOND) mice treated with 2-HOBA exhibited significantly lower fibrosis scores (* <i>p</i> = 0.012) and reduced liver transaminases (AST, <i>p</i> = 0.03) and ALT, <i>p</i> = 0.012) by over 40%. In STAM (Stelic Animal Model) mice, 2-HOBA improved NAFLD activity scores (<i>p</i> = 0.03, NAS), hyperglycemia, and inflammatory cytokines and reduced serum F2-isoprostanes (IsoPs) by 30%, <i>p</i> = 0.05. These improvements were absent mRNA changes in hepatic antioxidant enzymes (<i>Cat</i>, <i>Gpx1</i>, or <i>Sod2</i>) or ROS-generating proteins (p22PHOX, p47PHOX, NOX4 or COX1). <b>Conclusions</b>: DE scavenging with 2-HOBA may be a promising therapeutic strategy for managing MASLD. While findings are currently limited to male mice, a nutraceutical that reduces liver fibrosis could significantly improve the management of MASH by offering a non-invasive treatment option to potentially slow or reverse liver scarring, delay progression to cirrhosis, and improve patient outcomes, while also providing a potential treatment option for patients who may not be suitable for other interventions like liver transplantation.",
+          "journal": null,
+          "publication_date": "2025-02-07",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/40004939"
+        },
+        {
+          "article_id": "40858240",
+          "pmid": "40858240",
+          "pmcid": "PMC12696740",
+          "doi": "10.1016/j.canlet.2025.218002",
+          "title": "Protective role of epithelial deoxyhypusine synthase in colorectal carcinogenesis caused by deletion of the adenomatous polyposis coli gene.",
+          "abstract": "Mutations in the adenomatous polyposis coli (APC) gene lead to the formation of adenomatous polyps in the colon that can evolve into carcinoma. We have reported that deoxyhypusine synthase (DHPS), the rate-limiting enzyme for the synthesis of the amino acid hypusine on the eukaryotic translation initiation factor 5A, plays a major role in intestinal homoeostasis. Here, we investigated the role of hypusination in sporadic colorectal cancer (CRC). GEO database analyses revealed increases in polyamine metabolism genes, including DHPS, in human CRC. Tumors exhibited increased immunostaining for DHPS compared non-tumor tissues. Then, we generated mice with tamoxifen-inducible disruption of both Apc and Dhps in intestinal epithelial cells. Compared to animals with deletion of Apc only, survival and body weight loss were worsened in mice with specific deletion of both Apc and Dhps. Moreover, these animals had increased tumor number, tumor burden, and adenomas with low-grade or high-grade dysplasia. Differential label-free quantitative proteomic analysis on colonic epithelial cells demonstrated that DHPS activity in the tumors supported the translation of enzymes implicated in detoxification of deleterious electrophiles. Thus, tumors from mice with Apc and Dhps deletion exhibited increased malondialdehyde-dilysyl crosslinks. Further, the exacerbated tumorigenesis in mice with deletion of Apc and Dhps was significantly reduced by treatment with a scavenger of electrophiles, 2-hydroxybenzylamine. Thus, epithelial hypusination is essential to dampen the initiation of adenoma formation, notably by reducing the deleterious effects of reactive aldehydes. Strategies to enhance hypusination, such as by spermidine supplementation, may have potential for chemoprevention of CRC.",
+          "journal": null,
+          "publication_date": "2025-08-24",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/40858240"
+        },
+        {
+          "article_id": "PPR1100149",
+          "pmid": null,
+          "pmcid": null,
+          "doi": "10.1101/2025.10.10.681763",
+          "title": "Reducing Reactive Lipids Improves Cardiac Metabolic and Diastolic Function in Pulmonary Hypertension Models",
+          "abstract": "<h4>Background</h4>  Reactive oxygen species are increased across most pulmonary hypertension (PH) etiologies, resulting in increased reactive lipid dicarbonyls, which form protein adducts and impair mitochondrial function. We hypothesized that reducing reactive lipids would reduce right ventricular systolic pressure (RVSP) and improve cardiac function by eliminating protein-lipid damage feedback loops. <h4>Methods</h4>  We used 2-hydroxybenzylamine (2-HOBA) to scavenge reactive lipids in three complimentary mouse models of PH: AKR-high fat diet (HFD, metabolic stress), LNAME-HFD (cardiometabolic syndrome), and pulmonary artery banding (PAB, load stress). Cardiac function was measured by echocardiography and catheterization. RV energy metabolism was determined by oxygraphy. Mass spectrometry analyzed lipids and ceramides; O-link and RNA-Seq evaluated proteomic and gene expression in lungs, RV, and LV. <h4>Results</h4>  Reducing reactive lipids with 2-HOBA resulted in a ∼10% reduction in RVSP, reduced diastolic dysfunction, reduced plasma lipids and ceramides, and normalized RV fatty acid oxidation that was severely impaired in the AKR-HFD and PAB models. Proteomic and RNA changes in the lungs, RV, and LV suggested reduced oxidative damage and inflammatory signaling and altered developmental and actin organization signaling; these changes are plausibly associated with the improved adaptation. Some changes were sex specific, including a 4x higher cardiac fatty acid content in males than females. <h4>Conclusions</h4>  Reactive lipid scavenging improves cardiac metabolic and diastolic function and pulmonary vascular resistance through restoration of mitochondrial function and reduced oxidative protein damage. The magnitude of hemodynamic improvement combined with substantial diastolic function improvement suggests clinical potential, particularly for PH patients with metabolic comorbidities.",
+          "journal": null,
+          "publication_date": "2025-10-11",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/PPR/PPR1100149"
+        },
+        {
+          "article_id": "35686559",
+          "pmid": "35686559",
+          "pmcid": "PMC9308685",
+          "doi": "10.1161/hypertensionaha.122.19305",
+          "title": "IsoLGs (Isolevuglandins) Drive Neutrophil Migration in Hypertension and Are Essential for the Formation of Neutrophil Extracellular Traps.",
+          "abstract": "<h4>Background</h4>IsoLGs (isolevuglandins) are electrophilic products of lipid peroxidation formed in the presence of reactive oxygen species. IsoLGs contribute to hypertension by an unknown mechanism. Studies have shown that reactive oxygen species production drives the formation of neutrophil extracellular traps (NETs) and that NETs accumulate within the aorta and kidneys of patients with hypertension. The purpose of this study was to determine the role of isoLGs in neutrophil migration and NET formation (NETosis) in hypertension.<h4>Methods</h4>Mice were treated with Ang II (angiotensin II) and the specific isoLG scavenger 2-hydroxybenzylamine and examined for tissue neutrophil and NET accumulation by single-cell sequencing and flow cytometry. Isolated human neutrophils were studied to determine the role of isoLGs in NETosis and neutrophil chromatin expansion by immunofluorescence and live cell confocal microscopy.<h4>Results</h4>Single-cell sequencing performed on sham, Ang II, and Ang II+2-hydroxybenzylamine treated mice revealed neutrophils as a primary target of 2-hydroxybenzylamine. Peripheral neutrophil migration, aortic NET accumulation, and renal NET accumulation is blocked with 2-hydroxybenzylamine treatment. In isolated human neutrophils, isoLGs accumulate during NETosis and scavenging of isoLGs prevents NETosis. IsoLGs drive neutrophil chromatin expansion during NETosis and disrupt nucleosome structure.<h4>Conclusions</h4>These observations identified a critical role of isoLGs in neutrophil migration and NETosis in hypertension and provide a potential therapy for NET-associated diseases including hypertension and associated end organ damage.",
+          "journal": null,
+          "publication_date": "2022-06-10",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/35686559"
+        },
+        {
+          "article_id": "36493697",
+          "pmid": "36493697",
+          "pmcid": "PMC9879697",
+          "doi": "10.1016/j.biopha.2022.114092",
+          "title": "The nutraceutical electrophile scavenger 2-hydroxybenzylamine (2-HOBA) attenuates gastric cancer development caused by Helicobacter pylori.",
+          "abstract": "Stomach cancer is a leading cause of cancer death. Helicobacter pylori is a bacterial gastric pathogen that is the primary risk factor for carcinogenesis, associated with its induction of inflammation and DNA damage. Dicarbonyl electrophiles are generated from lipid peroxidation during the inflammatory response and form covalent adducts with amine-containing macromolecules. 2-hydroxybenzylamine (2-HOBA) is a natural compound derived from buckwheat seeds and acts as a potent scavenger of reactive aldehydes. Our goal was to investigate the effect of 2-HOBA on the pathogenesis of H. pylori infection. We used transgenic FVB/N insulin-gastrin (INS-GAS) mice as a model of gastric cancer. First, we found that 2-HOBA is bioavailable in the gastric tissues of these mice after supplementation in the drinking water. Moreover, 2-HOBA reduced the development of gastritis in H. pylori-infected INS-GAS mice without affecting the bacterial colonization level in the stomach. Further, we show that the development of gastric dysplasia and carcinoma was significantly reduced by 2-HOBA. Concomitantly, DNA damage were also inhibited by 2-HOBA treatment in H. pylori-infected mice. In parallel, DNA damage was inhibited by 2-HOBA in H. pylori-infected gastric epithelial cells in vitro. In conclusion, 2-HOBA, which has been shown to be safe in human clinical trials, represents a promising nutritional compound for the chemoprevention of the more severe effects of H. pylori infection.",
+          "journal": null,
+          "publication_date": "2022-12-06",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/36493697"
+        },
+        {
+          "article_id": "PPR610253",
+          "pmid": null,
+          "pmcid": null,
+          "doi": "10.22541/au.167515663.34499902/v1",
+          "title": "The dicarbonyl electrophile scavenger 2-hydroxybenzylamine (2-HOBA) prevents colorectal carcinogenesis and reduces tumor growth",
+          "abstract": "<h4>Background: </h4> and Purpose: Colorectal cancer (CRC) is a major health problem worldwide. Dicarbonyl electrophiles, such as iso-levuglandins (isoLGs), are generated from lipid peroxidation and form covalent adducts with amine-containing macromolecules. We have shown high levels of adducts of isoLGs in colonic epithelial cells from patients with CRC. We thus investigated the role of these reactive aldehydes on colon cancer development. Experimental Approach: We investigated the effect of oral treatment with 2-hydroxybenzylamine (2-HOBA), a natural compound derived from buckwheat seeds that acts as a potent scavenger of electrophiles, on colon carcinogenesis using the azoxymethane-dextran sulfate sodium model of colitis-associated carcinogenesis and mice with epithelial-specific deletion of the adenomatous polyposis coli gene, as a model of sporadic cancer. We also tested 2-HOBA in a murine xenograft of human HCT116 CRC cells implanted into the flank of nude mice. Key Results: 2-HOBA is bioavailable in the colon of mice after supplementation in the drinking water and does affect the colonic microbiome. However, it reduced the level of isoLG adducts to lysine as well as tumorigenesis in both models of CRC. In parallel, we found that NRF2 activation and signaling was decreased in the colon of 2-HOBA-treated mice. Last, the growth of human tumors is significantly attenuated by 2-HOBA supplementation. Conclusion and Implications: 2-HOBA, which has been shown to be safe in humans, reduces colon tumorigenesis and growth of tumor cells in three distinct models of CRC. Thus, 2-HOBA represents a promising natural compound for the prevention and treatment of CRC.",
+          "journal": null,
+          "publication_date": "2023-01-31",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/PPR/PPR610253"
+        },
+        {
+          "article_id": "36935449",
+          "pmid": "36935449",
+          "pmcid": "PMC10025056",
+          "doi": "10.1007/s10753-023-01801-w",
+          "title": "Inflammation Biomarker Response to Oral 2-Hydroxybenzylamine (2-HOBA) Acetate in Healthy Humans.",
+          "abstract": "Inflammation is associated with the formation of reactive oxygen species (ROS) and the formation of lipid-derived compounds, such as isolevuglandins (IsoLGs), malondialdehyde, 4-hydroxy-nonenal, and 4-oxo-nonenal. The most reactive of these are the IsoLGs, which form covalent adducts with lysine residues and other cellular primary amines leading to changes in protein function, immunogenicity, and epigenetic alterations and have been shown to contribute to a number of inflammatory diseases. 2-Hydroxybenzylamine (2-HOBA) is a natural compound found in buckwheat seeds and reacts with all IsoLG adducts preventing adduct formation with proteins and DNA. Therefore, 2-HOBA is well positioned as an agent for the prevention of inflammatory-prone diseases. In this study, we examined the potential beneficial effects of 2-HOBA on oxidative stress and inflammatory biomarkers in two cohorts of healthy younger and older adults. We utilized the Olink<sup>®</sup> targeted inflammation panel before and after an oral 15-day treatment regimen with 2-HOBA. We found significant relative changes in the plasma concentration of 15 immune proteins that may reflect the in vivo immune targets of 2-HOBA. Treatment of 2-HOBA resulted in significant increased levels of CCL19, IL-12β, IL-20Rα, and TNFβ, whereas levels of TWEAK significantly decreased. Ingenuity Pathway Analysis identified canonical pathways regulated by the differentially secreted cytokines, chemokines, and growth factors upon 2-HOBA treatment and further points to biofunctions related to the recruitment, attraction, and movement of different immune cell types. In conclusion, 2-HOBA significantly altered the protein biomarkers CCL19, IL-12β, IL-20Rα, TNFβ, and TWEAK, and these may be responsible for the protective effects of 2-HOBA against reactive electrophiles, such as IsoLGs, commonly expressed in conditions of excessive oxidative stress. 2-HOBA has a role as a IsoLG scavenger to proactively improve immune health in a variety of conditions.",
+          "journal": null,
+          "publication_date": "2023-03-20",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/36935449"
+        },
+        {
+          "article_id": "39523394",
+          "pmid": "39523394",
+          "pmcid": "PMC11779639",
+          "doi": "10.1038/s41388-024-03218-7",
+          "title": "Spermine oxidase promotes Helicobacter pylori-mediated gastric carcinogenesis through acrolein production.",
+          "abstract": "Helicobacter pylori is the primary cause of gastric cancer, and there is a need to discover new molecular targets for therapeutic intervention in H. pylori disease progression. We have previously shown that spermine oxidase (SMOX), the enzyme that catabolizes the back-conversion of the polyamine spermine to spermidine, is upregulated during infection and is associated with increased cancer risk in humans. We sought to determine the direct role of SMOX in gastric carcinogenesis during H. pylori infection. In this study, we demonstrate that transgenic FVB/N insulin-gastrin (INS-GAS) mice that develop gastric carcinoma with H. pylori infection were protected from cancer development with Smox deletion. RNA sequencing revealed that genes associated with the immune system and cancer were downregulated in the infected Smox<sup>-/-</sup> mice. Furthermore, there was a decrease in cell proliferation and DNA damage in infected Smox<sup>-/-</sup> animals. There was significant generation of adducts of the highly reactive electrophile acrolein, a byproduct of SMOX activity, in gastric tissues from H. pylori-infected humans and wild-type, but not Smox<sup>-/-</sup> mice. Genetic deletion of Smox in murine organoids or chemical inhibition of SMOX in human gastric epithelial cells significantly reduced generation of acrolein induced by H. pylori. Additionally, acrolein-induced DNA damage in gastric epithelial cells was ablated with the electrophile scavenger 2-hydroxybenzylamine (2-HOBA). Gastric acrolein adduct levels were attenuated in infected INS-GAS mice treated with 2-HOBA, which exhibit reduced gastric carcinoma. These findings implicate SMOX and acrolein in H. pylori-induced carcinogenesis, thus indicating their potential as therapeutic targets.",
+          "journal": null,
+          "publication_date": "2024-11-10",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/39523394"
+        },
+        {
+          "article_id": "38534327",
+          "pmid": "38534327",
+          "pmcid": "PMC10969716",
+          "doi": "10.3390/cells13060483",
+          "title": "Isolevuglandins Promote Mitochondrial Dysfunction and Electrophysiologic Abnormalities in Atrial Cardiomyocytes.",
+          "abstract": "Atrial fibrillation (AF) is the most common sustained cardiac arrhythmia, yet the cellular and molecular mechanisms underlying the AF substrate remain unclear. Isolevuglandins (IsoLGs) are highly reactive lipid dicarbonyl products that mediate oxidative stress-related injury. In murine hypertension, the lipid dicarbonyl scavenger 2-hydroxybenzylamine (2-HOBA) reduced IsoLGs and AF susceptibility. We hypothesized that IsoLGs mediate detrimental pathophysiologic effects in atrial cardiomyocytes that promote the AF substrate. Using Seahorse XFp extracellular flux analysis and a luminescence assay, IsoLG exposure suppressed intracellular ATP production in atrial HL-1 cardiomyocytes. IsoLGs caused mitochondrial dysfunction, with reduced mitochondrial membrane potential, increased mitochondrial reactive oxygen species (ROS) with protein carbonylation, and mitochondrial DNA damage. Moreover, they generated cytosolic preamyloid oligomers previously shown to cause similar detrimental effects in atrial cells. In mouse atrial and HL-1 cells, patch clamp experiments demonstrated that IsoLGs rapidly altered action potentials (AP), implying a direct effect independent of oligomer formation by reducing the maximum Phase 0 upstroke slope and shortening AP duration due to ionic current modifications. IsoLG-mediated mitochondrial and electrophysiologic abnormalities were blunted or totally prevented by 2-HOBA. These findings identify IsoLGs as novel mediators of oxidative stress-dependent atrial pathophysiology and support the investigation of dicarbonyl scavengers as a novel therapeutic approach to prevent AF.",
+          "journal": null,
+          "publication_date": "2024-03-09",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/38534327"
+        },
+        {
+          "article_id": "PPR996050",
+          "pmid": null,
+          "pmcid": null,
+          "doi": "10.1101/2025.03.26.25324730",
+          "title": "Dysfunctional HDL Promotes Platelet Apoptosis and Thrombosis in Familial Hypercholesterolemia",
+          "abstract": "<h4>Background</h4> In familial hypercholesterolemia (FH), high-density lipoprotein (HDL) often becomes dysfunctional and enriched with lipid peroxidation products, potentially contributing to increased thrombotic risk. However, its specific effects on platelet function and thrombosis remain unclear. Whether targeting HDL oxidation can restore its protective role has yet to be determined. <h4>Methods</h4> Platelet function in healthy and FH subjects was assessed via flow cytometry, TEM, western blotting, and transcriptome analysis. The effects of HDL from healthy and FH subjects and lipid peroxidation-modified HDL on oxidized low-density lipoprotein (oxLDL)-induced platelet activation and apoptosis were evaluated. In vivo thrombosis was assessed in LDL-receptor-deficient ( Ldlr -/- ) mice fed a Western-style diet and treated with 2-hydroxybenzylamine (2-HOBA), a lipid peroxidation scavenger. The roles of SR-B1 and CD36 in platelet activation were examined using inhibitors. <h4>Results</h4> Platelet activity was elevated in FH subjects compared to healthy controls, with FH platelets showing increased apoptosis, higher pro-apoptotic and reduced anti-apoptotic proteins. HDL from healthy subjects attenuated oxLDL-induced platelet activation and apoptosis, whereas FH-HDL exacerbated these effects. Western blot and immunofluorescence confirmed that control HDL prevented platelet activation, while FH-HDL promoted apoptosis in oxLDL-stimulated platelets. FH-HDL was enriched with peroxidation products, and lipid peroxidation-modified HDL from healthy volunteers exhibited similar pro-apoptotic effects. Treatment with 2-HOBA mitigated dysfunctional HDL-induced apoptosis, improved thrombosis outcomes, and enhanced blood flow in Ldlr -/- mice. Blocking SR-B1 abolished the protective effects of healthy HDL but had no impact on FH-HDL, whereas inhibiting CD36 prevented the pro-apoptotic effects of FH-HDL. <h4>Conclusion</h4> Our research shows that while HDL normally protects against platelet apoptosis, in familial hypercholesterolemia it turns prothrombotic, enhancing platelet dysfunction and thrombosis. Treatment with 2-HOBA effectively counters these adverse effects, highlighting a potential therapeutic strategy for managing cardiovascular risks in FH patients.",
+          "journal": null,
+          "publication_date": "2025-03-28",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/PPR/PPR996050"
+        },
+        {
+          "article_id": "32796843",
+          "pmid": "32796843",
+          "pmcid": "PMC7429830",
+          "doi": "10.1038/s41467-020-17915-w",
+          "title": "Scavenging of reactive dicarbonyls with 2-hydroxybenzylamine reduces atherosclerosis in hypercholesterolemic Ldlr<sup>-/-</sup> mice.",
+          "abstract": "Lipid peroxidation generates reactive dicarbonyls including isolevuglandins (IsoLGs) and malondialdehyde (MDA) that covalently modify proteins. Humans with familial hypercholesterolemia (FH) have increased lipoprotein dicarbonyl adducts and dysfunctional HDL. We investigate the impact of the dicarbonyl scavenger, 2-hydroxybenzylamine (2-HOBA) on HDL function and atherosclerosis in Ldlr<sup>-/-</sup> mice, a model of FH. Compared to hypercholesterolemic Ldlr<sup>-/-</sup> mice treated with vehicle or 4-HOBA, a nonreactive analogue, 2-HOBA decreases atherosclerosis by 60% in en face aortas, without changing plasma cholesterol. Ldlr<sup>-/-</sup> mice treated with 2-HOBA have reduced MDA-LDL and MDA-HDL levels, and their HDL display increased capacity to reduce macrophage cholesterol. Importantly, 2-HOBA reduces the MDA- and IsoLG-lysyl content in atherosclerotic aortas versus 4-HOBA. Furthermore, 2-HOBA reduces inflammation and plaque apoptotic cells and promotes efferocytosis and features of stable plaques. Dicarbonyl scavenging with 2-HOBA has multiple atheroprotective effects in a murine FH model, supporting its potential as a therapeutic approach for atherosclerotic cardiovascular disease.",
+          "journal": null,
+          "publication_date": "2020-08-14",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/32796843"
+        },
+        {
+          "article_id": "37037901",
+          "pmid": "37037901",
+          "pmcid": "PMC10182918",
+          "doi": "10.1038/s41388-023-02691-w",
+          "title": "Electrophilic reactive aldehydes as a therapeutic target in colorectal cancer prevention and treatment.",
+          "abstract": "Colorectal cancer (CRC) is a major health problem worldwide. Dicarbonyl electrophiles, such as isolevuglandins (isoLGs), are generated from lipid peroxidation and form covalent adducts with amine-containing macromolecules. We have shown high levels of adducts of isoLGs in colonic epithelial cells of patients with CRC. We thus investigated the role of these reactive aldehydes in colorectal cancer development. We found that 2-hydroxybenzylamine (2-HOBA), a natural compound derived from buckwheat seeds that acts as a potent scavenger of electrophiles, is bioavailable in the colon of mice after supplementation in the drinking water and does not affect the colonic microbiome. 2-HOBA reduced the level of isoLG adducts to lysine as well as tumorigenesis in models of colitis-associated carcinogenesis and of sporadic CRC driven by specific deletion of the adenomatous polyposis coli gene in colonic epithelial cells. In parallel, we found that oncogenic NRF2 activation and signaling were decreased in the colon of 2-HOBA-treated mice. Additionally, the growth of xenografted human HCT116 CRC cells in nude mice was significantly attenuated by 2-HOBA supplementation. In conclusion, 2-HOBA represents a promising natural compound for the prevention and treatment of CRC.",
+          "journal": null,
+          "publication_date": "2023-04-10",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/37037901"
+        },
+        {
+          "article_id": "34875374",
+          "pmid": "34875374",
+          "pmcid": null,
+          "doi": "10.1016/j.ejps.2021.106091",
+          "title": "Salts of 2-hydroxybenzylamine with improvements on solubility and stability: Virtual and experimental screening.",
+          "abstract": "2-Hydroxybenzylamine (2-HOBA) is a drug used to effectively treat oxidative stress. To improve its aqueous solubility and thermal stability, salt screening and synthesis was carried out. The conductor-like screening model for the real solvents model (COSMO-RS) was applied to virtual screening of coformers among 200 commonly used candidates for salification of 2-HOBA. As a result, 40 hit compounds were subjected to experimental liquid-assisted grinding (LAG) with 2-HOBA, then 21 systems were characterized as new solid phases by PXRD. Nine multicomponent single crystals of 2-HOBA with succinic acid, p-aminobenzoic acid, p-nitrobenzoic acid, o-nitrobenzoic acid, p-toluic acid, 2,3-dihydroxybenzoic acid, 3,4-dihydroxybenzoic acid, p-nitrophenol, and 5-hydroxyisophthalic acid were obtained and characterized by single-crystal X-ray diffraction, powder X-ray diffraction, differential scanning calorimetry, and thermogravimetric analysis. All of them were salts and exhibited higher decomposition temperatures compared with pure 2-HOBA. The apparent aqueous solubility of three new salts, i.e., those with succinic acid, p-aminobenzoic acid, and p-nitrophenol were higher than the equilibrium solubility of 2-HOBA. The accelerated stability test indicated that all salts show excellent stability under conditions (40 °C and 75% RH) for 4 weeks. Overall, this work introduced a protocol that combined the virtual screening tool based on the COSMO-RS model and the experimental LAG method to screen new salts for a target compound. The feasibility of this protocol was confirmed in the case of 2-HOBA whose new salts were successfully obtained and represented an improvement for aqueous solubility and thermal stability.",
+          "journal": null,
+          "publication_date": "2021-12-05",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/34875374"
+        },
+        {
+          "article_id": "35356291",
+          "pmid": "35356291",
+          "pmcid": "PMC8959416",
+          "doi": "10.3389/fcell.2022.836035",
+          "title": "Isolevuglandins Scavenger Ameliorates Myocardial Ischemic Injury by Suppressing Oxidative Stress, Apoptosis, and Inflammation.",
+          "abstract": "Augmented levels of reactive isolevuglandins (IsoLGs) are responsible for cardiovascular diseases. The role of IsoLGs in myocardial infarction (MI) remains elusive. Here we explored the effect of IsoLGs scavenger 2-hydroxybenzylamine (2-HOBA) in post-infarction cardiac repair. We observed that infarcted cardiac tissues expressed high IsoLGs in mice. Following MI injury, 2-HOBA treated mice displayed decreased infarction area and improved heart function compared with the saline-treated group. Moreover, 2-HOBA effectively attenuated MI-induced cardiac remodeling, oxidative stress, apoptosis, and inflammation. 4-hydroxybenzylamine (4-HOBA), a less reactive isomer of 2-HOBA, barely antagonized the MI-induced injury. These findings suggest that IsoLGs elimination may be helpful in MI therapy.",
+          "journal": null,
+          "publication_date": "2022-03-09",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/35356291"
+        },
+        {
+          "article_id": "38377486",
+          "pmid": "38377486",
+          "pmcid": "PMC11218690",
+          "doi": "10.1093/cvr/cvae036",
+          "title": "LNK/SH2B3 loss of function increases susceptibility to murine and human atrial fibrillation.",
+          "abstract": "<h4>Aims</h4>The lymphocyte adaptor protein (LNK) is a negative regulator of cytokine and growth factor signalling. The rs3184504 variant in SH2B3 reduces LNK function and is linked to cardiovascular, inflammatory, and haematologic disorders, including stroke. In mice, deletion of Lnk causes inflammation and oxidative stress. We hypothesized that Lnk-/- mice are susceptible to atrial fibrillation (AF) and that rs3184504 is associated with AF and AF-related stroke in humans. During inflammation, reactive lipid dicarbonyls are the major components of oxidative injury, and we further hypothesized that these mediators are critical drivers of the AF substrate in Lnk-/- mice.<h4>Methods and results</h4>Lnk-/- or wild-type (WT) mice were treated with vehicle or 2-hydroxybenzylamine (2-HOBA), a dicarbonyl scavenger, for 3 months. Compared with WT, Lnk-/- mice displayed increased AF duration that was prevented by 2-HOBA. In the Lnk-/- atria, action potentials were prolonged with reduced transient outward K+ current, increased late Na+ current, and reduced peak Na+ current, pro-arrhythmic effects that were inhibited by 2-HOBA. Mitochondrial dysfunction, especially for Complex I, was evident in Lnk-/- atria, while scavenging lipid dicarbonyls prevented this abnormality. Tumour necrosis factor-α (TNF-α) and interleukin-1 beta (IL-1β) were elevated in Lnk-/- plasma and atrial tissue, respectively, both of which caused electrical and bioenergetic remodelling in vitro. Inhibition of soluble TNF-α prevented electrical remodelling and AF susceptibility, while IL-1β inhibition improved mitochondrial respiration but had no effect on AF susceptibility. In a large database of genotyped patients, rs3184504 was associated with AF, as well as AF-related stroke.<h4>Conclusion</h4>These findings identify a novel role for LNK in the pathophysiology of AF in both experimental mice and humans. Moreover, reactive lipid dicarbonyls are critical to the inflammatory AF substrate in Lnk-/- mice and mediate the pro-arrhythmic effects of pro-inflammatory cytokines, primarily through electrical remodelling.",
+          "journal": null,
+          "publication_date": "2024-07-01",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/38377486"
+        }
+      ],
+      "error": null
+    }
+  },
+  "publications": [
+    {
+      "pmid": "36493697",
+      "doi": "10.1016/j.biopha.2022.114092",
+      "pmcid": "PMC9879697",
+      "title": "The nutraceutical electrophile scavenger 2-hydroxybenzylamine (2-HOBA) attenuates gastric cancer development caused by Helicobacter pylori.",
+      "abstract": "Stomach cancer is a leading cause of cancer death. Helicobacter pylori is a bacterial gastric pathogen that is the primary risk factor for carcinogenesis, associated with its induction of inflammation and DNA damage. Dicarbonyl electrophiles are generated from lipid peroxidation during the inflammatory response and form covalent adducts with amine-containing macromolecules. 2-hydroxybenzylamine (2-HOBA) is a natural compound derived from buckwheat seeds and acts as a potent scavenger of reactive aldehydes. Our goal was to investigate the effect of 2-HOBA on the pathogenesis of H. pylori infection. We used transgenic FVB/N insulin-gastrin (INS-GAS) mice as a model of gastric cancer. First, we found that 2-HOBA is bioavailable in the gastric tissues of these mice after supplementation in the drinking water. Moreover, 2-HOBA reduced the development of gastritis in H. pylori-infected INS-GAS mice without affecting the bacterial colonization level in the stomach. Further, we show that the development of gastric dysplasia and carcinoma was significantly reduced by 2-HOBA. Concomitantly, DNA damage were also inhibited by 2-HOBA treatment in H. pylori-infected mice. In parallel, DNA damage was inhibited by 2-HOBA in H. pylori-infected gastric epithelial cells in vitro. In conclusion, 2-HOBA, which has been shown to be safe in human clinical trials, represents a promising nutritional compound for the chemoprevention of the more severe effects of H. pylori infection.",
+      "has_abstract": true,
+      "publication_date": "2023 Feb",
+      "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36493697/",
+      "article_id": "36493697"
+    },
+    {
+      "pmid": "36935449",
+      "doi": "10.1007/s10753-023-01801-w",
+      "pmcid": "PMC10025056",
+      "title": "Inflammation Biomarker Response to Oral 2-Hydroxybenzylamine (2-HOBA) Acetate in Healthy Humans.",
+      "abstract": "Inflammation is associated with the formation of reactive oxygen species (ROS) and the formation of lipid-derived compounds, such as isolevuglandins (IsoLGs), malondialdehyde, 4-hydroxy-nonenal, and 4-oxo-nonenal. The most reactive of these are the IsoLGs, which form covalent adducts with lysine residues and other cellular primary amines leading to changes in protein function, immunogenicity, and epigenetic alterations and have been shown to contribute to a number of inflammatory diseases. 2-Hydroxybenzylamine (2-HOBA) is a natural compound found in buckwheat seeds and reacts with all IsoLG adducts preventing adduct formation with proteins and DNA. Therefore, 2-HOBA is well positioned as an agent for the prevention of inflammatory-prone diseases. In this study, we examined the potential beneficial effects of 2-HOBA on oxidative stress and inflammatory biomarkers in two cohorts of healthy younger and older adults. We utilized the Olink® targeted inflammation panel before and after an oral 15-day treatment regimen with 2-HOBA. We found significant relative changes in the plasma concentration of 15 immune proteins that may reflect the in vivo immune targets of 2-HOBA. Treatment of 2-HOBA resulted in significant increased levels of CCL19, IL-12β, IL-20Rα, and TNFβ, whereas levels of TWEAK significantly decreased. Ingenuity Pathway Analysis identified canonical pathways regulated by the differentially secreted cytokines, chemokines, and growth factors upon 2-HOBA treatment and further points to biofunctions related to the recruitment, attraction, and movement of different immune cell types. In conclusion, 2-HOBA significantly altered the protein biomarkers CCL19, IL-12β, IL-20Rα, TNFβ, and TWEAK, and these may be responsible for the protective effects of 2-HOBA against reactive electrophiles, such as IsoLGs, commonly expressed in conditions of excessive oxidative stress. 2-HOBA has a role as a IsoLG scavenger to proactively improve immune health in a variety of conditions.",
+      "has_abstract": true,
+      "publication_date": "2023 Aug",
+      "journal": "Inflammation",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36935449/",
+      "article_id": "36935449"
+    },
+    {
+      "pmid": "33189701",
+      "doi": "10.1053/j.gastro.2020.11.006",
+      "pmcid": "PMC7956217",
+      "title": "Dicarbonyl Electrophiles Mediate Inflammation-Induced Gastrointestinal Carcinogenesis.",
+      "abstract": "BACKGROUND & AIMS: Inflammation in the gastrointestinal tract may lead to the development of cancer. Dicarbonyl electrophiles, such as isolevuglandins (isoLGs), are generated from lipid peroxidation during the inflammatory response and form covalent adducts with amine-containing macromolecules. Thus, we sought to determine the role of dicarbonyl electrophiles in inflammation-associated carcinogenesis.\n\nMETHODS: The formation of isoLG adducts was analyzed in the gastric tissues of patients infected with Helicobacter pylori from gastritis to precancerous intestinal metaplasia, in human gastric organoids, and in patients with colitis and colitis-associated carcinoma (CAC). The effect on cancer development of a potent scavenger of dicarbonyl electrophiles, 5-ethyl-2-hydroxybenzylamine (EtHOBA), was determined in transgenic FVB/N insulin-gastrin (INS-GAS) mice and Mongolian gerbils as models of H pylori-induced carcinogenesis and in C57BL/6 mice treated with azoxymethane-dextran sulfate sodium as a model of CAC. The effect of EtHOBA on mutations in gastric epithelial cells of H pylori-infected INS-GAS mice was assessed by whole-exome sequencing.\n\nRESULTS: We show increased isoLG adducts in gastric epithelial cell nuclei in patients with gastritis and intestinal metaplasia and in human gastric organoids infected with H pylori. EtHOBA inhibited gastric carcinoma in infected INS-GAS mice and gerbils and attenuated isoLG adducts, DNA damage, and somatic mutation frequency. Additionally, isoLG adducts were elevated in tissues from patients with colitis, colitis-associated dysplasia, and CAC as well as in dysplastic tumors of C57BL/6 mice treated with azoxymethane-dextran sulfate sodium. In this model, EtHOBA significantly reduced adduct formation, tumorigenesis, and dysplasia severity.\n\nCONCLUSIONS: Dicarbonyl electrophiles represent a link between inflammation and somatic genomic alterations and are thus key targets for cancer chemoprevention.",
+      "has_abstract": true,
+      "publication_date": "2021 Mar",
+      "journal": "Gastroenterology",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189701/"
+    },
+    {
+      "pmid": "37037901",
+      "doi": "10.1038/s41388-023-02691-w",
+      "pmcid": "PMC10182918",
+      "title": "Electrophilic reactive aldehydes as a therapeutic target in colorectal cancer prevention and treatment.",
+      "abstract": "Colorectal cancer (CRC) is a major health problem worldwide. Dicarbonyl electrophiles, such as isolevuglandins (isoLGs), are generated from lipid peroxidation and form covalent adducts with amine-containing macromolecules. We have shown high levels of adducts of isoLGs in colonic epithelial cells of patients with CRC. We thus investigated the role of these reactive aldehydes in colorectal cancer development. We found that 2-hydroxybenzylamine (2-HOBA), a natural compound derived from buckwheat seeds that acts as a potent scavenger of electrophiles, is bioavailable in the colon of mice after supplementation in the drinking water and does not affect the colonic microbiome. 2-HOBA reduced the level of isoLG adducts to lysine as well as tumorigenesis in models of colitis-associated carcinogenesis and of sporadic CRC driven by specific deletion of the adenomatous polyposis coli gene in colonic epithelial cells. In parallel, we found that oncogenic NRF2 activation and signaling were decreased in the colon of 2-HOBA-treated mice. Additionally, the growth of xenografted human HCT116 CRC cells in nude mice was significantly attenuated by 2-HOBA supplementation. In conclusion, 2-HOBA represents a promising natural compound for the prevention and treatment of CRC.",
+      "has_abstract": true,
+      "publication_date": "2023 May",
+      "journal": "Oncogene",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37037901/",
+      "article_id": "37037901"
+    },
+    {
+      "pmid": "40709466",
+      "doi": "10.1161/CIRCEP.124.013378",
+      "pmcid": "PMC12812325",
+      "title": "2-Hydroxybenzylamine for Treatment of Atrial Fibrillation: A First-in-Human Clinical Pilot Trial.",
+      "abstract": "BACKGROUND: Inflammation is a common mechanism for atrial fibrillation (AF). 2-Hydroxybenzylamine (2-HOBA) is a novel therapeutic that scavenges isolevuglandins-a downstream mediator of inflammation and oxidative stress. 2-HOBA is safe and reduces AF in mice, prompting a first-in-human pilot clinical trial.\n\nMETHODS: Participants were enrolled and randomized 1:1 to placebo or 2-HOBA (750 mg p.o. TID) 3 days before a planned AF ablation. Participants were monitored for 28 days after their ablation for recurrence of AF as detected by smartwatch single-lead ECG recordings. Blood was collected at the time of ablation for measurement of isolevuglandin levels. The study drug was stopped at 28 days. A 12-month extended follow-up period was used to monitor for any residual effect of the study drug on AF recurrence.\n\nRESULTS: 2-HOBA increased the risk of AF recurrence in the postablation population (odds ratio, 3.65 [95% CI, 1.31-10.16]; P=0.013) after prespecified adjustment for potential confounders. This increased risk of recurrence remained despite post hoc adjustment for other clinical risk factors. There was no difference in isolevuglandin levels between the 2-HOBA and placebo groups. After the study drug was stopped, there was no difference in AF recurrence between the 2-HOBA and placebo groups during the 12-month extended follow-up.\n\nCONCLUSIONS: 2-HOBA was associated with a higher risk of AF recurrence when tested early after AF ablation. This result was unexpected based on preclinical data, but paradoxical associations with AF have been previously reported for other drugs that target inflammation and oxidative stress pathways, such as omega-3 fatty acids. The mechanisms for AF immediately following ablation may be different from AF that occurs under other conditions, and the generalizability of these results to all forms of AF remains unknown.",
+      "has_abstract": true,
+      "publication_date": "2025 Aug",
+      "journal": "Circulation. Arrhythmia and electrophysiology",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40709466/",
+      "article_id": "40709466"
+    },
+    {
+      "pmid": "32997599",
+      "doi": "10.1146/annurev-pharmtox-031620-035348",
+      "pmcid": null,
+      "title": "Scavenging Reactive Lipids to Prevent Oxidative Injury.",
+      "abstract": "Oxidative injury due to elevated levels of reactive oxygen species is implicated in cardiovascular diseases, Alzheimer's disease, lung and liver diseases, and many cancers. Antioxidant therapies have generally been ineffective at treating these diseases, potentially due to ineffective doses but also due to interference with critical host defense and signaling processes. Therefore, alternative strategies to prevent oxidative injury are needed. Elevated levels of reactive oxygen species induce lipid peroxidation, generating reactive lipid dicarbonyls. These lipid oxidation products may be the most salient mediators of oxidative injury, as they cause cellular and organ dysfunction by adducting to proteins, lipids, and DNA. Small-molecule compounds have been developed in the past decade to selectively and effectively scavenge these reactive lipid dicarbonyls. This review outlines evidence supporting the role of lipid dicarbonyls in disease pathogenesis, as well as preclinical data supporting the efficacy of novel dicarbonyl scavengers in treating or preventing disease.",
+      "has_abstract": true,
+      "publication_date": "2021 Jan 06",
+      "journal": "Annual review of pharmacology and toxicology",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32997599/"
+    },
+    {
+      "pmid": "38534327",
+      "doi": "10.3390/cells13060483",
+      "pmcid": "PMC10969716",
+      "title": "Isolevuglandins Promote Mitochondrial Dysfunction and Electrophysiologic Abnormalities in Atrial Cardiomyocytes.",
+      "abstract": "Atrial fibrillation (AF) is the most common sustained cardiac arrhythmia, yet the cellular and molecular mechanisms underlying the AF substrate remain unclear. Isolevuglandins (IsoLGs) are highly reactive lipid dicarbonyl products that mediate oxidative stress-related injury. In murine hypertension, the lipid dicarbonyl scavenger 2-hydroxybenzylamine (2-HOBA) reduced IsoLGs and AF susceptibility. We hypothesized that IsoLGs mediate detrimental pathophysiologic effects in atrial cardiomyocytes that promote the AF substrate. Using Seahorse XFp extracellular flux analysis and a luminescence assay, IsoLG exposure suppressed intracellular ATP production in atrial HL-1 cardiomyocytes. IsoLGs caused mitochondrial dysfunction, with reduced mitochondrial membrane potential, increased mitochondrial reactive oxygen species (ROS) with protein carbonylation, and mitochondrial DNA damage. Moreover, they generated cytosolic preamyloid oligomers previously shown to cause similar detrimental effects in atrial cells. In mouse atrial and HL-1 cells, patch clamp experiments demonstrated that IsoLGs rapidly altered action potentials (AP), implying a direct effect independent of oligomer formation by reducing the maximum Phase 0 upstroke slope and shortening AP duration due to ionic current modifications. IsoLG-mediated mitochondrial and electrophysiologic abnormalities were blunted or totally prevented by 2-HOBA. These findings identify IsoLGs as novel mediators of oxidative stress-dependent atrial pathophysiology and support the investigation of dicarbonyl scavengers as a novel therapeutic approach to prevent AF.",
+      "has_abstract": true,
+      "publication_date": "2024 Mar 09",
+      "journal": "Cells",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38534327/",
+      "article_id": "38534327"
+    },
+    {
+      "pmid": "34875374",
+      "doi": "10.1016/j.ejps.2021.106091",
+      "pmcid": null,
+      "title": "Salts of 2-hydroxybenzylamine with improvements on solubility and stability: Virtual and experimental screening.",
+      "abstract": "2-Hydroxybenzylamine (2-HOBA) is a drug used to effectively treat oxidative stress. To improve its aqueous solubility and thermal stability, salt screening and synthesis was carried out. The conductor-like screening model for the real solvents model (COSMO-RS) was applied to virtual screening of coformers among 200 commonly used candidates for salification of 2-HOBA. As a result, 40 hit compounds were subjected to experimental liquid-assisted grinding (LAG) with 2-HOBA, then 21 systems were characterized as new solid phases by PXRD. Nine multicomponent single crystals of 2-HOBA with succinic acid, p-aminobenzoic acid, p-nitrobenzoic acid, o-nitrobenzoic acid, p-toluic acid, 2,3-dihydroxybenzoic acid, 3,4-dihydroxybenzoic acid, p-nitrophenol, and 5-hydroxyisophthalic acid were obtained and characterized by single-crystal X-ray diffraction, powder X-ray diffraction, differential scanning calorimetry, and thermogravimetric analysis. All of them were salts and exhibited higher decomposition temperatures compared with pure 2-HOBA. The apparent aqueous solubility of three new salts, i.e., those with succinic acid, p-aminobenzoic acid, and p-nitrophenol were higher than the equilibrium solubility of 2-HOBA. The accelerated stability test indicated that all salts show excellent stability under conditions (40 °C and 75% RH) for 4 weeks. Overall, this work introduced a protocol that combined the virtual screening tool based on the COSMO-RS model and the experimental LAG method to screen new salts for a target compound. The feasibility of this protocol was confirmed in the case of 2-HOBA whose new salts were successfully obtained and represented an improvement for aqueous solubility and thermal stability.",
+      "has_abstract": true,
+      "publication_date": "2022 Feb 01",
+      "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34875374/",
+      "article_id": "34875374"
+    },
+    {
+      "pmid": "40004939",
+      "doi": "10.3390/nu17040610",
+      "pmcid": "PMC11858443",
+      "title": "Reactive Dicarbonyl Scavenging with 2-Hydroxybenzylamine Improves MASH.",
+      "abstract": "Background: Products of lipid peroxidation include a number of reactive lipid aldehydes including reactive dicarbonyl electrophiles (DEs) and contribute to disease processes. DEs play a significant role in the development and progression of metabolic-associated steatotic liver disease (MASLD) by contributing to oxidative stress, inflammation, protein dysfunction, and mitochondrial impairment. Reducing DE stress may be a potential strategy for managing MASLD. We hypothesized that the DE scavenger 2-hydroxybenzylamine (2-HOBA) would reduce liver injury by reducing liver protein adduct formation by DE in mouse models of MASLD. Methods: Protein adducts were measured in human livers by immunohistochemistry and immunoblot. The effects of 2-HOBA were assessed in two different mouse models of MASLD. Results: Isolevuglandin (IsoLG) protein adducts were increased in MASH-staged human livers relative to histologically normal controls. Diet-Induced Animal Model of Nonalcoholic Fatty Liver Disease (DIAMOND) mice treated with 2-HOBA exhibited significantly lower fibrosis scores (* p = 0.012) and reduced liver transaminases (AST, p = 0.03) and ALT, p = 0.012) by over 40%. In STAM (Stelic Animal Model) mice, 2-HOBA improved NAFLD activity scores (p = 0.03, NAS), hyperglycemia, and inflammatory cytokines and reduced serum F2-isoprostanes (IsoPs) by 30%, p = 0.05. These improvements were absent mRNA changes in hepatic antioxidant enzymes (Cat, Gpx1, or Sod2) or ROS-generating proteins (p22PHOX, p47PHOX, NOX4 or COX1). Conclusions: DE scavenging with 2-HOBA may be a promising therapeutic strategy for managing MASLD. While findings are currently limited to male mice, a nutraceutical that reduces liver fibrosis could significantly improve the management of MASH by offering a non-invasive treatment option to potentially slow or reverse liver scarring, delay progression to cirrhosis, and improve patient outcomes, while also providing a potential treatment option for patients who may not be suitable for other interventions like liver transplantation.",
+      "has_abstract": true,
+      "publication_date": "2025 Feb 07",
+      "journal": "Nutrients",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40004939/",
+      "article_id": "40004939"
+    },
+    {
+      "pmid": "38410870",
+      "doi": "10.1152/ajplung.00239.2023",
+      "pmcid": "PMC11380962",
+      "title": "Repetitive sulfur dioxide exposure in mice models post-deployment respiratory syndrome.",
+      "abstract": "Soldiers deployed to Iraq and Afghanistan have a higher prevalence of respiratory symptoms than nondeployed military personnel and some have been shown to have a constellation of findings on lung biopsy termed post-deployment respiratory syndrome (PDRS). Since many of the subjects in this cohort reported exposure to sulfur dioxide (SO2), we developed a model of repetitive exposure to SO2 in mice that phenocopies many aspects of PDRS, including adaptive immune activation, airway wall remodeling, and pulmonary vascular (PV) disease. Although abnormalities in small airways were not sufficient to alter lung mechanics, PV remodeling resulted in the development of pulmonary hypertension and reduced exercise tolerance in SO2-exposed mice. SO2 exposure led to increased formation of isolevuglandins (isoLGs) adducts and superoxide dismutase 2 (SOD2) acetylation in endothelial cells, which were attenuated by treatment with the isoLG scavenger 2-hydroxybenzylamine acetate (2-HOBA). In addition, 2-HOBA treatment or Siruin-3 overexpression in a transgenic mouse model prevented vascular remodeling following SO2 exposure. In summary, our results indicate that repetitive SO2 exposure recapitulates many aspects of PDRS and that oxidative stress appears to mediate PV remodeling in this model. Together, these findings provide new insights regarding the critical mechanisms underlying PDRS.NEW & NOTEWORTHY We developed a mice model of \"post-deployment respiratory syndrome\" (PDRS), a condition in Veterans with unexplained exertional dyspnea. Our model successfully recapitulates many of the pathological and physiological features of the syndrome, revealing involvement of the ROS-isoLGs-Sirt3-SOD2 pathway in pulmonary vasculature pathology. Our study provides additional knowledge about effects and long-term consequences of sulfur dioxide exposure on the respiratory system, serving as a valuable tool for future PDRS research.",
+      "has_abstract": true,
+      "publication_date": "2024 May 01",
+      "journal": "American journal of physiology. Lung cellular and molecular physiology",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38410870/"
+    },
+    {
+      "pmid": "32613146",
+      "doi": "10.1016/j.jacbts.2020.04.004",
+      "pmcid": "PMC7315188",
+      "title": "Highly Reactive Isolevuglandins Promote Atrial Fibrillation Caused by Hypertension.",
+      "abstract": "Oxidative damage is implicated in atrial fibrillation (AF), but antioxidants are ineffective therapeutically. The authors tested the hypothesis that highly reactive lipid dicarbonyl metabolites, or isolevuglandins (IsoLGs), are principal drivers of AF during hypertension. In a hypertensive murine model and stretched atriomyocytes, the dicarbonyl scavenger 2-hydroxybenzylamine (2-HOBA) prevented IsoLG adducts and preamyloid oligomers (PAOs), and AF susceptibility, whereas the ineffective analog 4-hydroxybenzylamine (4-HOBA) had minimal effect. Natriuretic peptides generated cytotoxic oligomers, a process accelerated by IsoLGs, contributing to atrial PAO formation. These findings support the concept of pre-emptively scavenging reactive downstream oxidative stress mediators as a potential therapeutic approach to prevent AF.",
+      "has_abstract": true,
+      "publication_date": "2020 Jun",
+      "journal": "JACC. Basic to translational science",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32613146/"
+    },
+    {
+      "pmid": "38377486",
+      "doi": "10.1093/cvr/cvae036",
+      "pmcid": "PMC11218690",
+      "title": "LNK/SH2B3 loss of function increases susceptibility to murine and human atrial fibrillation.",
+      "abstract": "AIMS: The lymphocyte adaptor protein (LNK) is a negative regulator of cytokine and growth factor signalling. The rs3184504 variant in SH2B3 reduces LNK function and is linked to cardiovascular, inflammatory, and haematologic disorders, including stroke. In mice, deletion of Lnk causes inflammation and oxidative stress. We hypothesized that Lnk-/- mice are susceptible to atrial fibrillation (AF) and that rs3184504 is associated with AF and AF-related stroke in humans. During inflammation, reactive lipid dicarbonyls are the major components of oxidative injury, and we further hypothesized that these mediators are critical drivers of the AF substrate in Lnk-/- mice.\n\nMETHODS AND RESULTS: Lnk-/- or wild-type (WT) mice were treated with vehicle or 2-hydroxybenzylamine (2-HOBA), a dicarbonyl scavenger, for 3 months. Compared with WT, Lnk-/- mice displayed increased AF duration that was prevented by 2-HOBA. In the Lnk-/- atria, action potentials were prolonged with reduced transient outward K+ current, increased late Na+ current, and reduced peak Na+ current, pro-arrhythmic effects that were inhibited by 2-HOBA. Mitochondrial dysfunction, especially for Complex I, was evident in Lnk-/- atria, while scavenging lipid dicarbonyls prevented this abnormality. Tumour necrosis factor-α (TNF-α) and interleukin-1 beta (IL-1β) were elevated in Lnk-/- plasma and atrial tissue, respectively, both of which caused electrical and bioenergetic remodelling in vitro. Inhibition of soluble TNF-α prevented electrical remodelling and AF susceptibility, while IL-1β inhibition improved mitochondrial respiration but had no effect on AF susceptibility. In a large database of genotyped patients, rs3184504 was associated with AF, as well as AF-related stroke.\n\nCONCLUSION: These findings identify a novel role for LNK in the pathophysiology of AF in both experimental mice and humans. Moreover, reactive lipid dicarbonyls are critical to the inflammatory AF substrate in Lnk-/- mice and mediate the pro-arrhythmic effects of pro-inflammatory cytokines, primarily through electrical remodelling.",
+      "has_abstract": true,
+      "publication_date": "2024 Jul 02",
+      "journal": "Cardiovascular research",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38377486/",
+      "article_id": "38377486"
+    },
+    {
+      "pmid": "39523394",
+      "doi": "10.1038/s41388-024-03218-7",
+      "pmcid": "PMC11779639",
+      "title": "Spermine oxidase promotes Helicobacter pylori-mediated gastric carcinogenesis through acrolein production.",
+      "abstract": "Helicobacter pylori is the primary cause of gastric cancer, and there is a need to discover new molecular targets for therapeutic intervention in H. pylori disease progression. We have previously shown that spermine oxidase (SMOX), the enzyme that catabolizes the back-conversion of the polyamine spermine to spermidine, is upregulated during infection and is associated with increased cancer risk in humans. We sought to determine the direct role of SMOX in gastric carcinogenesis during H. pylori infection. In this study, we demonstrate that transgenic FVB/N insulin-gastrin (INS-GAS) mice that develop gastric carcinoma with H. pylori infection were protected from cancer development with Smox deletion. RNA sequencing revealed that genes associated with the immune system and cancer were downregulated in the infected Smox-/- mice. Furthermore, there was a decrease in cell proliferation and DNA damage in infected Smox-/- animals. There was significant generation of adducts of the highly reactive electrophile acrolein, a byproduct of SMOX activity, in gastric tissues from H. pylori-infected humans and wild-type, but not Smox-/- mice. Genetic deletion of Smox in murine organoids or chemical inhibition of SMOX in human gastric epithelial cells significantly reduced generation of acrolein induced by H. pylori. Additionally, acrolein-induced DNA damage in gastric epithelial cells was ablated with the electrophile scavenger 2-hydroxybenzylamine (2-HOBA). Gastric acrolein adduct levels were attenuated in infected INS-GAS mice treated with 2-HOBA, which exhibit reduced gastric carcinoma. These findings implicate SMOX and acrolein in H. pylori-induced carcinogenesis, thus indicating their potential as therapeutic targets.",
+      "has_abstract": true,
+      "publication_date": "2025 Feb",
+      "journal": "Oncogene",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39523394/",
+      "article_id": "39523394"
+    },
+    {
+      "pmid": "35608913",
+      "doi": "10.1172/jci.insight.136678",
+      "pmcid": "PMC9310530",
+      "title": "Isolevuglandins disrupt PU.1-mediated C1q expression and promote autoimmunity and hypertension in systemic lupus erythematosus.",
+      "abstract": "We describe a mechanism responsible for systemic lupus erythematosus (SLE). In humans with SLE and in 2 SLE murine models, there was marked enrichment of isolevuglandin-adducted proteins (isoLG adducts) in monocytes and dendritic cells. We found that antibodies formed against isoLG adducts in both SLE-prone mice and humans with SLE. In addition, isoLG ligation of the transcription factor PU.1 at a critical DNA binding site markedly reduced transcription of all C1q subunits. Treatment of SLE-prone mice with the specific isoLG scavenger 2-hydroxybenzylamine (2-HOBA) ameliorated parameters of autoimmunity, including plasma cell expansion, circulating IgG levels, and anti-dsDNA antibody titers. 2-HOBA also lowered blood pressure, attenuated renal injury, and reduced inflammatory gene expression uniquely in C1q-expressing dendritic cells. Thus, isoLG adducts play an essential role in the genesis and maintenance of systemic autoimmunity and hypertension in SLE.",
+      "has_abstract": true,
+      "publication_date": "2022 Jul 08",
+      "journal": "JCI insight",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35608913/"
+    },
+    {
+      "pmid": "34304133",
+      "doi": "10.1016/j.bmc.2021.116311",
+      "pmcid": "PMC8405574",
+      "title": "Novel hydroxybenzylamine-deoxyvasicinone hybrids as anticholinesterase therapeutics for Alzheimer's disease.",
+      "abstract": "A series of novel 2-hydroxybenzylamine-deoxyvasicinone hybrid analogs (8a-8n) have been synthesized and evaluated as inhibitors of acetylcholinesterase (AChE) and butyrylcholinesterase (BuChE), and as inhibitors of amyloid peptide (Aβ1-42) aggregation, for treatment of Alzheimer's disease (AD). These dual acting compounds exhibited good AChE inhibitory activities ranging from 0.34 to 6.35 µM. Analogs8g and 8n were found to be the most potent AChE inhibitors in the series with IC50values of 0.38 µM and 0.34 µM, respectively. All the analogs (8a-8n) exhibited weak BuChE inhibitory activities ranging from 14.60 to 21.65 µM. Analogs8g and 8n exhibited BuChE with IC50values of 15.38 µM and 14.60 µM, respectively, demonstrating that these analogs were greater than 40-fold more selective for inhibition of AChE over BuChE. Additionally, compounds8g and 8n were also found to be the best inhibitors of self-induced Aβ1-42 peptide aggregation with IC50values of 3.91 µM and 3.22 µM, respectively; 8g and 8n also inhibited AChE-induced Aβ1-42 peptide aggregation by 68.7% and 72.6%, respectively. Kinetic analysis and molecular docking studies indicate that analogs 8g and 8n bind to a new allosteric pocket (site B) on AChE. In addition, the observed inhibition of AChE-induced Aβ1-42 peptide aggregation by 8n is likely due to allosteric inhibition of the binding of this peptide at the CAS site on AChE. Overall, these results indicate that 8g and 8n are examples of dual-acting lead compounds for the development of highly effective anti-AD drugs.",
+      "has_abstract": true,
+      "publication_date": "2021 Sep 01",
+      "journal": "Bioorganic & medicinal chemistry",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34304133/"
+    },
+    {
+      "pmid": "31254620",
+      "doi": "10.1016/j.freeradbiomed.2019.06.029",
+      "pmcid": null,
+      "title": "Isolevuglandin scavenger attenuates pressure overload-induced cardiac oxidative stress, cardiac hypertrophy, heart failure and lung remodeling.",
+      "abstract": "Increased levels of reactive isolevuglandins (IsoLGs) are associated with vascular inflammation and hypertension, two important factors affect heart failure (HF) development. The role of IsoLGs in HF development is unknown. Here we studied the role of IsoLG scavenger 2-hydroxybenzylamine (2-HOBA) in transverse aortic constriction (TAC) induced heart failure. We observed that TAC caused a significant increase of IsoLG protein adducts in cardiac and lung tissues in mice. Both IsoLG scavenger 2-hydroxybenzylamine (2-HOBA) and its less reactive isomer 4-hydroxybenzylamine (4-HOBA) significantly attenuated the left ventricular (LV) and lung IsoLGs in mice after TAC. 2-HOBA and 4-HOBA attenuated TAC-induced LV hypertrophy, heart failure, and the increase of lung weight in mice, and also improved TAC-induced LV dysfunction. Moreover, both 2-HOBA and 4-HOBA effectively attenuated LV cardiomyocyte hypertrophy, lung inflammation, lung fibrosis. These findings suggest that methods to reduce IsoLGs may be useful for HF therapy.",
+      "has_abstract": true,
+      "publication_date": "2019 Sep",
+      "journal": "Free radical biology & medicine",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31254620/"
+    },
+    {
+      "pmid": "32796843",
+      "doi": "10.1038/s41467-020-17915-w",
+      "pmcid": "PMC7429830",
+      "title": "Scavenging of reactive dicarbonyls with 2-hydroxybenzylamine reduces atherosclerosis in hypercholesterolemic Ldlr-/- mice.",
+      "abstract": "Lipid peroxidation generates reactive dicarbonyls including isolevuglandins (IsoLGs) and malondialdehyde (MDA) that covalently modify proteins. Humans with familial hypercholesterolemia (FH) have increased lipoprotein dicarbonyl adducts and dysfunctional HDL. We investigate the impact of the dicarbonyl scavenger, 2-hydroxybenzylamine (2-HOBA) on HDL function and atherosclerosis in Ldlr-/- mice, a model of FH. Compared to hypercholesterolemic Ldlr-/- mice treated with vehicle or 4-HOBA, a nonreactive analogue, 2-HOBA decreases atherosclerosis by 60% in en face aortas, without changing plasma cholesterol. Ldlr-/- mice treated with 2-HOBA have reduced MDA-LDL and MDA-HDL levels, and their HDL display increased capacity to reduce macrophage cholesterol. Importantly, 2-HOBA reduces the MDA- and IsoLG-lysyl content in atherosclerotic aortas versus 4-HOBA. Furthermore, 2-HOBA reduces inflammation and plaque apoptotic cells and promotes efferocytosis and features of stable plaques. Dicarbonyl scavenging with 2-HOBA has multiple atheroprotective effects in a murine FH model, supporting its potential as a therapeutic approach for atherosclerotic cardiovascular disease.",
+      "has_abstract": true,
+      "publication_date": "2020 Aug 14",
+      "journal": "Nature communications",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32796843/",
+      "article_id": "32796843"
+    },
+    {
+      "pmid": "31437812",
+      "doi": "10.1016/j.redox.2019.101300",
+      "pmcid": "PMC6831880",
+      "title": "Targeting of reactive isolevuglandins in mitochondrial dysfunction and inflammation.",
+      "abstract": "Inflammation is a major cause of morbidity and mortality in Western societies. Despite use of multiple drugs, both chronic and acute inflammation still represent major health burdens. Inflammation produces highly reactive dicarbonyl lipid peroxidation products such as isolevuglandins which covalently modify and cross-link proteins via lysine residues. Mitochondrial dysfunction has been associated with inflammation; however, its molecular mechanisms and pathophysiological role are still obscure. We hypothesized that inflammation-induced isolevuglandins contribute to mitochondrial dysfunction and mortality. To test this hypothesis, we have (a) investigated the mitochondrial dysfunction in response to synthetic 15-E2-isolevuglandin (IsoLG) and its adducts; (b) developed a new mitochondria-targeted scavenger of isolevuglandins by conjugating 2-hydroxybenzylamine to the lipophilic cation triphenylphosphonium, (4-(4-aminomethyl)-3-hydroxyphenoxy)butyl)-triphenylphosphonium (mito2HOBA); (c) tested if mito2HOBA protects from mitochondrial dysfunction and mortality using a lipopolysaccharide model of inflammation. Acute exposure to either IsoLG or IsoLG adducts with lysine, ethanolamine or phosphatidylethanolamine inhibits mitochondrial respiration and attenuates Complex I activity. Complex II function was much more resistant to IsoLG. We confirmed that mito2HOBA markedly accumulates in isolated mitochondria and it is highly reactive with IsoLGs. To test the role of mitochondrial IsoLGs, we studied the therapeutic potential of mito2HOBA in lipopolysaccharide mouse model of sepsis. Mito2HOBA supplementation in drinking water (0.1 g/L) to lipopolysaccharide treated mice increased survival by 3-fold, improved complex I-mediated respiration, and histopathological analyses supported mito2HOBA-mediated protection of renal cortex from cell injury. These data support the role of mitochondrial IsoLG in mitochondrial dysfunction and inflammation. We conclude that reducing mitochondrial IsoLGs may be a promising therapeutic target in inflammation and conditions associated with mitochondrial oxidative stress and dysfunction.",
+      "has_abstract": true,
+      "publication_date": "2019 Sep",
+      "journal": "Redox biology",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31437812/"
+    },
+    {
+      "pmid": "35686559",
+      "doi": "10.1161/HYPERTENSIONAHA.122.19305",
+      "pmcid": "PMC9308685",
+      "title": "IsoLGs (Isolevuglandins) Drive Neutrophil Migration in Hypertension and Are Essential for the Formation of Neutrophil Extracellular Traps.",
+      "abstract": "BACKGROUND: IsoLGs (isolevuglandins) are electrophilic products of lipid peroxidation formed in the presence of reactive oxygen species. IsoLGs contribute to hypertension by an unknown mechanism. Studies have shown that reactive oxygen species production drives the formation of neutrophil extracellular traps (NETs) and that NETs accumulate within the aorta and kidneys of patients with hypertension. The purpose of this study was to determine the role of isoLGs in neutrophil migration and NET formation (NETosis) in hypertension.\n\nMETHODS: Mice were treated with Ang II (angiotensin II) and the specific isoLG scavenger 2-hydroxybenzylamine and examined for tissue neutrophil and NET accumulation by single-cell sequencing and flow cytometry. Isolated human neutrophils were studied to determine the role of isoLGs in NETosis and neutrophil chromatin expansion by immunofluorescence and live cell confocal microscopy.\n\nRESULTS: Single-cell sequencing performed on sham, Ang II, and Ang II+2-hydroxybenzylamine treated mice revealed neutrophils as a primary target of 2-hydroxybenzylamine. Peripheral neutrophil migration, aortic NET accumulation, and renal NET accumulation is blocked with 2-hydroxybenzylamine treatment. In isolated human neutrophils, isoLGs accumulate during NETosis and scavenging of isoLGs prevents NETosis. IsoLGs drive neutrophil chromatin expansion during NETosis and disrupt nucleosome structure.\n\nCONCLUSIONS: These observations identified a critical role of isoLGs in neutrophil migration and NETosis in hypertension and provide a potential therapy for NET-associated diseases including hypertension and associated end organ damage.",
+      "has_abstract": true,
+      "publication_date": "2022 Aug",
+      "journal": "Hypertension (Dallas, Tex. : 1979)",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35686559/",
+      "article_id": "35686559"
+    },
+    {
+      "pmid": "30359704",
+      "doi": "10.1016/j.yrtph.2018.10.017",
+      "pmcid": null,
+      "title": "Subchronic (90-day) repeated dose oral toxicity study of 2-hydroxybenzylamine acetate in rabbit.",
+      "abstract": "2-hydroxybenzylamine (2-HOBA), a naturally occurring compound found in buckwheat, has potential for use as a nutrition supplement due to its ability to protect against the damaging effects of oxidative stress. In a series of rodent toxicity studies, 2-HOBA acetate was well-tolerated and did not produce any toxic effects over 28 or 90 days of repeated oral administration. However, it remained necessary to test the potential toxicity of 2-HOBA acetate in a non-rodent species. In this investigation, 2-HOBA acetate was orally administered to male and female New Zealand White Rabbits for 90 days at doses of 100, 500, and 1000 mg·kg BW-1·day-1 (n = 5 per sex/group). As previously observed in rodents, 2-HOBA acetate administration was well tolerated. No toxic effects of 2-HOBA acetate were detected in body weight, feed consumption, hematology, blood chemistry, urine chemistry, organ weights, gross pathology or histopathology. Based on these findings, the no-observed-adverse-effect-level of 2-HOBA acetate in rabbits was determined to be 1000 mg·kg BW-1·day-1, which was the highest dose tested. These results provide further support for the safety of 2-HOBA acetate administration.",
+      "has_abstract": true,
+      "publication_date": "2018 Dec",
+      "journal": "Regulatory toxicology and pharmacology : RTP",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30359704/"
+    },
+    {
+      "pmid": "31629006",
+      "doi": "10.1016/j.pharmthera.2019.107418",
+      "pmcid": "PMC7495735",
+      "title": "Isolevuglandins as mediators of disease and the development of dicarbonyl scavengers as pharmaceutical interventions.",
+      "abstract": "Products of lipid peroxidation include a number of reactive lipid aldehydes such as malondialdehyde, 4-hydroxy-nonenal, 4-oxo-nonenal, and isolevuglandins (IsoLGs). Although these all contribute to disease processes, the most reactive are the IsoLGs, which rapidly adduct to lysine and other cellular primary amines, leading to changes in protein function, cross-linking and immunogenicity. Their rapid reactivity means that only IsoLG adducts, and not the unreacted aldehyde, can be readily measured. This high reactivity also makes it challenging for standard cellular defense mechanisms such as aldehyde reductases and oxidases to dispose of them before they react with proteins and other cellular amines. This led us to seek small molecule primary amines that might trap and inactivate IsoLGs before they could modify cellular proteins or other endogenous cellular amines such as phosphatidylethanolamines to cause disease. Our studies identified 2-aminomethylphenols including 2-hydroxybenzylamine as IsoLG scavengers. Subsequent studies showed that they also trap other lipid dicarbonyls that react with primary amines such as 4-oxo-nonenal and malondialdehyde, but not hydroxyalkenals like 4-hydroxy-nonenal that preferentially react with soft nucleophiles. This review describes the use of these 2-aminomethylphenols as dicarbonyl scavengers to assess the contribution of IsoLGs and other amine-reactive lipid dicarbonyls to disease and as therapeutic agents.",
+      "has_abstract": true,
+      "publication_date": "2020 Jan",
+      "journal": "Pharmacology & therapeutics",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31629006/"
+    },
+    {
+      "pmid": "30266239",
+      "doi": "10.1016/j.yrtph.2018.09.025",
+      "pmcid": null,
+      "title": "Subchronic (90-day) repeated dose toxicity study of 2-hydroxybenzylamine acetate in rats.",
+      "abstract": "2-Hydroxybenzylamine (2-HOBA), a naturally occurring compound found in buckwheat, can protect cells and tissues from oxidative stress. In this study, 2-HOBA acetate was orally administered to male and female rats for 90 consecutive days at doses of 100, 500, and 1000 mg·kg BW-1·d-1 (n = 20 per sex/group). Subchronic administration of 2-HOBA was well tolerated at all dose levels. 2-HOBA-treated male rats were slightly heavier in the last weeks of the study, but this difference was very small (<5%), did not show a dose-response relationship, and was not observed in female rats. Similarly, some statistically significant changes in serum biochemistry and hematology parameters were noted, but these were not considered to be of biological or toxicological significance. Sporadic differences in organ weights were observed between groups, but all were small (<10%) and unlikely to indicate toxicity. The incidence of histopathological lesions was similar between treated and control groups across all organs. Based upon these findings, the no-observed-adverse-effect level was determined to be ≥ 1000 mg·kg BW-1·d-1, which was the highest dose tested. These results further support no toxicity associated with oral consumption of 2-HOBA acetate in rats and the continued development of 2-HOBA as a dietary supplement or functional food.",
+      "has_abstract": true,
+      "publication_date": "2018 Nov",
+      "journal": "Regulatory toxicology and pharmacology : RTP",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30266239/"
+    },
+    {
+      "pmid": "40196286",
+      "doi": "10.1101/2025.03.26.25324730",
+      "pmcid": "PMC11974939",
+      "title": "Dysfunctional HDL Promotes Platelet Apoptosis and Thrombosis in Familial Hypercholesterolemia.",
+      "abstract": "BACKGROUND: In familial hypercholesterolemia (FH), high-density lipoprotein (HDL) often becomes dysfunctional and enriched with lipid peroxidation products, potentially contributing to increased thrombotic risk. However, its specific effects on platelet function and thrombosis remain unclear. Whether targeting HDL oxidation can restore its protective role has yet to be determined.\n\nMETHODS: Platelet function in healthy and FH subjects was assessed via flow cytometry, TEM, western blotting, and transcriptome analysis. The effects of HDL from healthy and FH subjects and lipid peroxidation-modified HDL on oxidized low-density lipoprotein (oxLDL)-induced platelet activation and apoptosis were evaluated. In vivo thrombosis was assessed in LDL-receptor-deficient ( Ldlr -/- ) mice fed a Western-style diet and treated with 2-hydroxybenzylamine (2-HOBA), a lipid peroxidation scavenger. The roles of SR-B1 and CD36 in platelet activation were examined using inhibitors.\n\nRESULTS: Platelet activity was elevated in FH subjects compared to healthy controls, with FH platelets showing increased apoptosis, higher pro-apoptotic and reduced anti-apoptotic proteins. HDL from healthy subjects attenuated oxLDL-induced platelet activation and apoptosis, whereas FH-HDL exacerbated these effects. Western blot and immunofluorescence confirmed that control HDL prevented platelet activation, while FH-HDL promoted apoptosis in oxLDL-stimulated platelets. FH-HDL was enriched with peroxidation products, and lipid peroxidation-modified HDL from healthy volunteers exhibited similar pro-apoptotic effects. Treatment with 2-HOBA mitigated dysfunctional HDL-induced apoptosis, improved thrombosis outcomes, and enhanced blood flow in Ldlr -/- mice. Blocking SR-B1 abolished the protective effects of healthy HDL but had no impact on FH-HDL, whereas inhibiting CD36 prevented the pro-apoptotic effects of FH-HDL.\n\nCONCLUSION: Our research shows that while HDL normally protects against platelet apoptosis, in familial hypercholesterolemia it turns prothrombotic, enhancing platelet dysfunction and thrombosis. Treatment with 2-HOBA effectively counters these adverse effects, highlighting a potential therapeutic strategy for managing cardiovascular risks in FH patients.",
+      "has_abstract": true,
+      "publication_date": "2025 Mar 28",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "publication_types": [
+        "Journal Article",
+        "Preprint"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40196286/"
+    },
+    {
+      "pmid": "30253245",
+      "doi": "10.1016/j.fct.2018.09.047",
+      "pmcid": "PMC6220894",
+      "title": "In vitro safety pharmacology evaluation of 2-hydroxybenzylamine acetate.",
+      "abstract": "2-hydroxybenzylamine (2-HOBA), a compound found in buckwheat, is a potent scavenger of reactive γ-ketoaldehydes, which are increased in diseases associated with inflammation and oxidative stress. While the potential of 2-HOBA is promising, studies were needed to characterize the safety of the compound before clinical trials. In a series of experiments, the risks of 2-HOBA-mediated mutagenicity and cardio-toxicity were assessed in vitro. The effects of 2-HOBA on the mRNA expression of select cytochrome P450 (CYP) enzymes were also assessed in cryopreserved human hepatocytes. Further, the distribution and metabolism of 2-HOBA in blood were determined. Our results indicate that 2-HOBA is not cytotoxic or mutagenic in vitro and does not induce the expression of CYP1A2, CYP2B6, or CYP3A4 in human hepatocytes. The results of the hERG testing showed a low risk of cardiac QT wave prolongation. Plasma protein binding and red blood cell distribution characteristics indicate low protein binding and no preferential distribution into erythrocytes. The major metabolites identified were salicylic acid and the glycoside conjugate of 2-HOBA. Together, these findings support development of 2-HOBA as a nutritional supplement and provide important information for the design of further preclinical safety studies in animals as well as for human clinical trials with 2-HOBA.",
+      "has_abstract": true,
+      "publication_date": "2018 Nov",
+      "journal": "Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30253245/"
+    },
+    {
+      "pmid": "35356291",
+      "doi": "10.3389/fcell.2022.836035",
+      "pmcid": "PMC8959416",
+      "title": "Isolevuglandins Scavenger Ameliorates Myocardial Ischemic Injury by Suppressing Oxidative Stress, Apoptosis, and Inflammation.",
+      "abstract": "Augmented levels of reactive isolevuglandins (IsoLGs) are responsible for cardiovascular diseases. The role of IsoLGs in myocardial infarction (MI) remains elusive. Here we explored the effect of IsoLGs scavenger 2-hydroxybenzylamine (2-HOBA) in post-infarction cardiac repair. We observed that infarcted cardiac tissues expressed high IsoLGs in mice. Following MI injury, 2-HOBA treated mice displayed decreased infarction area and improved heart function compared with the saline-treated group. Moreover, 2-HOBA effectively attenuated MI-induced cardiac remodeling, oxidative stress, apoptosis, and inflammation. 4-hydroxybenzylamine (4-HOBA), a less reactive isomer of 2-HOBA, barely antagonized the MI-induced injury. These findings suggest that IsoLGs elimination may be helpful in MI therapy.",
+      "has_abstract": true,
+      "publication_date": "2022",
+      "journal": "Frontiers in cell and developmental biology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35356291/",
+      "article_id": "35356291"
+    },
+    {
+      "pmid": "30611293",
+      "doi": "10.1186/s40360-018-0281-7",
+      "pmcid": "PMC6321651",
+      "title": "First-in-human study assessing safety, tolerability, and pharmacokinetics of 2-hydroxybenzylamine acetate, a selective dicarbonyl electrophile scavenger, in healthy volunteers.",
+      "abstract": "BACKGROUND: 2-Hydroxybenzylamine (2-HOBA) is a selective scavenger of dicarbonyl electrophiles that protects proteins and lipids from being modified by these electrophiles. It is currently being developed for use as a nutritional supplement to help maintain good health and protect against the development of conditions associated with dicarbonyl electrophile formation, such as the cognitive decline associated with Mild Cognitive Impairment and Alzheimer's disease.\n\nMETHODS: In this first-in-human study, the safety, tolerability, and pharmacokinetics of six ascending single oral doses of 2-HOBA acetate were tested in eighteen healthy human volunteers.\n\nRESULTS: Reported adverse events were mild and considered unlikely to be related to 2-HOBA. There were no clinically significant changes in vital signs, ECG recordings, or clinical laboratory parameters. 2-HOBA was fairly rapidly absorbed, with a tmax of 1-2 h, and eliminated, with a t1/2 of approximately 2 h. Both tmax and t1/2 were independent of dose level, while Cmax and AUC increased proportionally with dose level.\n\nCONCLUSIONS: 2-HOBA acetate was safe and well-tolerated at doses up to 825 mg in healthy human volunteers, positioning it as a good candidate for continued development as a nutritional supplement.\n\nTRIAL REGISTRATION: This study is registered at ClinicalTrials.gov (NCT03176940).",
+      "has_abstract": true,
+      "publication_date": "2019 Jan 05",
+      "journal": "BMC pharmacology & toxicology",
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30611293/"
+    },
+    {
+      "pmid": "34454591",
+      "doi": "10.1186/s13063-021-05553-6",
+      "pmcid": "PMC8403349",
+      "title": "2-Hydroxybenzylamine (2-HOBA) to prevent early recurrence of atrial fibrillation after catheter ablation: protocol for a randomized controlled trial including detection of AF using a wearable device.",
+      "abstract": "BACKGROUND: Although catheter ablation is an effective therapy for atrial fibrillation (AF), the most common cardiac arrhythmia encountered in clinical practice, AF ablation generates inflammation and oxidative stress in the early postoperative period predisposing to recurrence of AF. Isolevuglandins (IsoLGs) are reactive lipid mediators of oxidative stress injury that rapidly react with endogenous biomolecules to compromise their function. 2-Hydroxybenzylamine (2-HOBA), a potent small molecule scavenger of IsoLGs, sequesters the reactive species as inert adducts. This mechanism, coupled with reported safety in humans, supports the investigation of 2-HOBA as a novel therapeutic to reduce AF caused by oxidative stress, such as that which occurs after catheter ablation. Accordingly, we seek to test the hypothesis that treatment with 2-HOBA will decrease early recurrence of AF and other atrial arrhythmias following AF ablation by decreasing IsoLG adducts with native biomolecules.\n\nMETHODS: The proposed trial will randomly assign 162 participants undergoing cryo- or radiofrequency catheter ablation for AF to 2-HOBA (N = 81) or placebo (N = 81). Individuals will begin the study drug 3 days prior to ablation and continue for 28 days. Participants will be given a wearable smartwatch capable of detecting and recording atrial arrhythmias. They will be instructed to record ECGs daily with additional ECGs if they experience symptoms of AF or when alerted by the smartwatch AF detection alarm. The primary clinical endpoint will be an episode of AF, atrial tachycardia, or atrial flutter lasting 30 s or more within 28 days post-AF ablation. Secondary measures will be the change in IsoLG adduct levels from blood samples collected immediately pre-ablation and post-ablation and reduction in AF burden as calculated from the smartwatch.\n\nDISCUSSION: The proposed trial will test the hypothesis that 2-HOBA reduces post-ablation atrial arrhythmias through sequestration of reactive IsoLG species. The results of this study may improve the understanding of the role of IsoLGs and oxidative stress in AF pathogenesis and provide evidence to advance 2-HOBA and related compounds as a new therapeutic strategy to treat AF.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT04433091 . Registered on June 3, 2020.",
+      "has_abstract": true,
+      "publication_date": "2021 Aug 28",
+      "journal": "Trials",
+      "publication_types": [
+        "Clinical Trial Protocol",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34454591/"
+    },
+    {
+      "pmid": "31907026",
+      "doi": "10.1186/s40360-020-0382-y",
+      "pmcid": "PMC6945443",
+      "title": "Safety, tolerability, and pharmacokinetics of repeated oral doses of 2-hydroxybenzylamine acetate in healthy volunteers: a double-blind, randomized, placebo-controlled clinical trial.",
+      "abstract": "BACKGROUND: 2-Hydroxybenzylamine (2-HOBA) is a selective dicarbonyl electrophile scavenger being developed as a nutritional supplement to help protect against the development of conditions associated with dicarbonyl electrophile formation, such as the cognitive decline observed with Mild Cognitive Impairment or Alzheimer's disease.\n\nMETHODS: This study evaluated the safety, tolerability, and pharmacokinetics of repeated oral doses of 2-HOBA acetate (500 or 750 mg) administered to healthy volunteers every eight hours for two weeks. The effects of 2-HOBA on cyclooxygenase function and cerebrospinal fluid penetrance of 2-HOBA were also investigated.\n\nRESULTS: Repeated oral administration of 2-HOBA was found to be safe and well-tolerated up to 750 mg TID for 15 days. 2-HOBA was absorbed within 2 h of administration, had a half-life of 2.10-3.27 h, and an accumulation ratio of 1.38-1.52. 2-HOBA did not interfere with cyclooxygenase function and was found to be present in cerebrospinal fluid 90 min after dosing.\n\nCONCLUSIONS: Repeated oral administration of 2-HOBA was found to be safe and well-tolerated. These results support continued development of 2-HOBA as a nutritional supplement.\n\nTRIAL REGISTRATION: Studies are registered at ClinicalTrials.gov (NCT03555682 Registered 13 June 2018, NCT03554096 Registered 12 June 18).",
+      "has_abstract": true,
+      "publication_date": "2020 Jan 06",
+      "journal": "BMC pharmacology & toxicology",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31907026/"
+    },
+    {
+      "pmid": "28993795",
+      "doi": "10.1007/s40495-017-0081-6",
+      "pmcid": "PMC5630168",
+      "title": "Reactive Carbonyl Species Scavengers-Novel Therapeutic Approaches for Chronic Diseases.",
+      "abstract": "PURPOSE OF THE REVIEW: To summarize recent evidence supporting the use of reactive carbonyl species scavengers in the prevention and treatment of disease.\n\nRECENT FINDINGS: The newly developed 2-aminomethylphenol class of scavengers shows great promise in preclinical trials for a number of diverse conditions including neurodegenerative diseases and cardiovascular disease. In addition, new studies with the thiol-based and imidazole-based scavengers have found new applications outside of adjunctive therapy for chemotherapeutics.\n\nSUMMARY: Reactive oxygen species (ROS) generated by cells and tissues act as signaling molecules and as cytotoxic agents to defend against pathogens, but ROS also cause collateral damage to vital cellular components. The polyunsaturated fatty acyl chains of phospholipids in the cell membranes are particularly vulnerable to damaging peroxidation by ROS. Evidence suggests that the breakdown of these peroxidized lipids to reactive carbonyls species plays a critical role in many chronic diseases. Antioxidants that abrogate ROS-induced formation of reactive carbonyl species also abrogate normal ROS signaling and thus exert both beneficial and adverse functional effects. The use of scavengers of reactive dicarbonyl species represent an alternative therapeutic strategy to potentially mitigate the adverse effects of ROS without abrogating normal signaling by ROS. In this review, we focus on three classes of reactive carbonyl species scavengers: thiol-based scavengers (2-mercaptoethanesulfonate and amifostine), imidazole-based scavengers (carnosine and its analogs), and 2-aminomethylphenols-based scavengers (pyridoxamine, 2-hydroxybenzylamine, and 5'-O-pentyl-pyridoxamine) that are either undergoing pre-clinical studies, advancing to clinical trials, or are already in clinical use.",
+      "has_abstract": true,
+      "publication_date": "2017 Apr",
+      "journal": "Current pharmacology reports",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/28993795/"
+    },
+    {
+      "pmid": "30075181",
+      "doi": "10.1016/j.yrtph.2018.07.026",
+      "pmcid": null,
+      "title": "Acute and 28-day repeated dose toxicity evaluations of 2-hydroxybenzylamine acetate in mice and rats.",
+      "abstract": "2-hydroxybenzylamine (2-HOBA), a compound naturally found in buckwheat, has been shown to protect cells and tissues from the damaging effects of oxidative stress. The purpose of this report was to evaluate 2-HOBA in preclinical oral rodent toxicity studies. This report includes the results from three oral toxicity studies in rodents: a preliminary 28-day feeding study in mice, a 14-day acute oral toxicity study in rats, and a 28-day repeated dose oral toxicity study in rats. The preliminary mouse feeding study showed no adverse effects of 2-HOBA at concentrations up to 0.456% by weight in feed, but decreased food intake and weight loss were observed at 1.56% 2-HOBA in the diet, likely due to poor palatability. In the acute dosing study, 2000 mg/kg BW 2-HOBA resulted in mortality in one of the six tested female rats, indicating a median lethal dose of 2500 mg/kg BW. In the 28-day repeated oral dose study, small differences were observed between 2-HOBA treated and control group rats, but none of these differences were determined to be of toxicological significance. Together, these studies support the lack of toxicity of oral administration of 2-HOBA acetate at doses up to 1000 mg/kg BW d-1 in rodents.",
+      "has_abstract": true,
+      "publication_date": "2018 Oct",
+      "journal": "Regulatory toxicology and pharmacology : RTP",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30075181/"
+    },
+    {
+      "article_id": "42864138",
+      "pmid": "42864138",
+      "pmcid": "PMC13662074",
+      "doi": "10.1136/bmjopen-2026-119962",
+      "title": "Effects of β-hydroxy-β-methylbutyrate (HMB) and/or 2-hydroxybenzylamine (2-HOBA) on markers of healthspan in older adults (H2AGE trial): study protocol of a randomised controlled trial at the Canadian Translational Geroscience Network.",
+      "abstract": null,
+      "journal": null,
+      "publication_date": "2026-10-12",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42864138"
+    },
+    {
+      "article_id": "41852193",
+      "pmid": "41852193",
+      "pmcid": "PMC13093630",
+      "doi": "10.1002/acr2.90015",
+      "title": "Scavenging of Isolevuglandins Attenuates Neutrophil Migration and Neutrophil Extracellular Trap Formation in Systemic Lupus Erythematosus.",
+      "abstract": "<h4>Objective</h4>Systemic lupus erythematosus (SLE) is an autoimmune disease that affects numerous organs. Neutrophil extracellular traps (NETs) contribute to sterile inflammation and autoantibody generation in SLE. Isolevuglandins (isoLGs) are reactive oxygen species that are formed during NETosis and contribute to chromatin expansion. Scavenging of isoLGs attenuates SLE disease activity and hypertension in murine models of SLE. We hypothesized that isoLGs drive NETosis in SLE.<h4>Methods</h4>Neutrophils were isolated from patients with SLE (n = 6), treated with the isoLG scavenger ethyl-2-hydroxybenzylamine (Et-2-HOBA), and evaluated for NETosis by immunofluorescence. Single-cell sequencing was performed on lymphoid tissue from SLE-prone B6.SLE123 mice treated with the isoLG scavenger 2-hydroxybenzylamine (2-HOBA). Flow cytometry was performed to quantify neutrophils and NETs in B6.SLE123 mice (n = 11-15).<h4>Results</h4>In neutrophils isolated from patients with SLE, Et-2-HOBA prevented NETosis (P < 0.05). In SLE-prone mice, 2-HOBA reduced neutrophil counts, inflammatory gene expression, circulating neutrophil counts (P < 0.0001), and aortic NETosis (P < 0.05).<h4>Conclusion</h4>These findings suggest that isoLGs contribute to systemic autoimmunity and vascular inflammation by driving neutrophil migration and NETosis in SLE.",
+      "journal": null,
+      "publication_date": "2026-03-01",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/41852193"
+    },
+    {
+      "article_id": "43004325",
+      "pmid": "43004325",
+      "pmcid": "PMC13749806",
+      "doi": "10.1186/s12967-026-08716-8",
+      "title": "Reducing reactive lipids improves cardiac metabolic and diastolic function in pulmonary hypertension models.",
+      "abstract": "<h4>Background</h4>Reactive oxygen species are increased across most pulmonary hypertension (PH) etiologies, resulting in increased reactive lipid dicarbonyls, which form protein adducts and impair mitochondrial function. We hypothesized that reducing reactive lipids would reduce right ventricular systolic pressure (RVSP) and improve cardiac function by eliminating protein-lipid damage feedback loops.<h4>Methods</h4>We used 2-hydroxybenzylamine (2-HOBA) to scavenge reactive lipids in three complimentary mouse models of PH: AKR-high fat diet (HFD, metabolic stress), LNAME-HFD (cardiometabolic syndrome), and pulmonary artery banding (PAB, load stress). Cardiac function was measured by echocardiography and catheterization. RV energy metabolism was determined by oxygraphy. Mass spectrometry analyzed lipids and ceramides; O-link and RNA-Seq evaluated proteomic and gene expression in lungs, RV, and LV.<h4>Results</h4>Reducing reactive lipids with 2-HOBA resulted in a ~ 10% reduction in RVSP, reduced diastolic dysfunction, reduced plasma lipids and ceramides, and normalized RV fatty acid oxidation that was severely impaired in the AKR-HFD and PAB models. Proteomic and RNA changes in the lungs, RV, and LV suggested reduced oxidative damage and inflammatory signaling and altered developmental and actin organization signaling; these changes are plausibly associated with the improved adaptation. Some changes were sex specific, including a 4x higher cardiac fatty acid content in males than females.<h4>Conclusions</h4>Reactive lipid scavenging improves cardiac metabolic and diastolic function and right ventricular systolic pressure through restoration of mitochondrial function and reduced oxidative protein damage. The magnitude of hemodynamic improvement combined with substantial diastolic function improvement suggests clinical potential, particularly for PH patients with metabolic comorbidities.",
+      "journal": null,
+      "publication_date": "2026-08-12",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/43004325"
+    },
+    {
+      "article_id": "39989351",
+      "pmid": "39989351",
+      "pmcid": "PMC11919554",
+      "doi": "10.1161/circep.124.013199",
+      "title": "Oxidative Stress Causes Mitochondrial and Electrophysiologic Dysfunction to Promote Atrial Fibrillation in &lt;i&gt;Pitx2&lt;sup&gt;+/-&lt;/sup&gt;&lt;/i&gt; Mice.",
+      "abstract": "<h4>Background</h4>The strongest genetic risk factors for atrial fibrillation (AF) are DNA variants on chromosome 4q25 near the transcription factor gene <i>PITX2</i> (Pitx2:Paired-like homeodomain transcription factor 2). Mice deficient in <i>Pitx2</i> (<i>Pitx2</i><sup><i>+/-</i></sup>) have increased AF susceptibility, although the molecular mechanism(s) remains controversial. <i>Pitx2</i> encodes a transcription factor that activates an antioxidant response to promote cardiac repair. Increased reactive oxygen species causing oxidation of polyunsaturated fatty acids generates reactive lipid dicarbonyl moieties that adduct to proteins and other macromolecules to promote cellular injury. We tested the hypothesis that oxidative stress, and specifically isolevuglandins, the most reactive lipid dicarbonyls identified, are increased in the setting of <i>Pitx2</i> deficiency to promote proarrhythmic remodeling and AF.<h4>Methods</h4><i>Pitx2</i><sup><i>+/-</i></sup> and <i>Pitx2</i><sup><i>+/+</i></sup> wild-type littermate control mice were treated orally with vehicle, the lipid dicarbonyl scavenger 2-hydroxybenzylamine, or an inactive control compound at weaning, until study at age 16 to 18 weeks.<h4>Results</h4><i>Pitx2</i><sup><i>+/-</i></sup> mice demonstrated increased P wave duration indicative of slowed atrial conduction, as well as increased inducible AF burden and sustained AF, compared with wild type, and these abnormalities were prevented by 2-hydroxybenzylamine. Both reactive oxygen species and isolevuglandin protein adducts were elevated in <i>Pitx2</i><sup><i>+/-</i></sup> atria with reduced expression of reactive oxygen species-protective genes. High-resolution respirometry demonstrated impaired mitochondrial function in <i>Pitx2</i><sup><i>+/-</i></sup> atria, with disruption of mitochondrial integrity and cell-cell junctions with connexin lateralization, as well as decreased mitochondrial biogenesis gene expression. Proarrhythmic ionic current remodeling in <i>Pitx2</i><sup><i>+/-</i></sup> atrial myocytes included elevated resting membrane potential, abbreviated action potential duration, and reduced maximum phase 0 upstroke velocity compared with wild type. Most of these abnormalities were ameliorated or prevented by 2-hydroxybenzylamine.<h4>Conclusions</h4>These results demonstrate a critical role for lipid dicarbonyl mediators of oxidative stress in the proarrhythmic remodeling and AF susceptibility that occurs with <i>Pitx2</i> deficiency, implying the possibility of genotype-specific therapy to prevent AF.",
+      "journal": null,
+      "publication_date": "2025-02-24",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/39989351"
+    },
+    {
+      "article_id": "40858240",
+      "pmid": "40858240",
+      "pmcid": "PMC12696740",
+      "doi": "10.1016/j.canlet.2025.218002",
+      "title": "Protective role of epithelial deoxyhypusine synthase in colorectal carcinogenesis caused by deletion of the adenomatous polyposis coli gene.",
+      "abstract": "Mutations in the adenomatous polyposis coli (APC) gene lead to the formation of adenomatous polyps in the colon that can evolve into carcinoma. We have reported that deoxyhypusine synthase (DHPS), the rate-limiting enzyme for the synthesis of the amino acid hypusine on the eukaryotic translation initiation factor 5A, plays a major role in intestinal homoeostasis. Here, we investigated the role of hypusination in sporadic colorectal cancer (CRC). GEO database analyses revealed increases in polyamine metabolism genes, including DHPS, in human CRC. Tumors exhibited increased immunostaining for DHPS compared non-tumor tissues. Then, we generated mice with tamoxifen-inducible disruption of both Apc and Dhps in intestinal epithelial cells. Compared to animals with deletion of Apc only, survival and body weight loss were worsened in mice with specific deletion of both Apc and Dhps. Moreover, these animals had increased tumor number, tumor burden, and adenomas with low-grade or high-grade dysplasia. Differential label-free quantitative proteomic analysis on colonic epithelial cells demonstrated that DHPS activity in the tumors supported the translation of enzymes implicated in detoxification of deleterious electrophiles. Thus, tumors from mice with Apc and Dhps deletion exhibited increased malondialdehyde-dilysyl crosslinks. Further, the exacerbated tumorigenesis in mice with deletion of Apc and Dhps was significantly reduced by treatment with a scavenger of electrophiles, 2-hydroxybenzylamine. Thus, epithelial hypusination is essential to dampen the initiation of adenoma formation, notably by reducing the deleterious effects of reactive aldehydes. Strategies to enhance hypusination, such as by spermidine supplementation, may have potential for chemoprevention of CRC.",
+      "journal": null,
+      "publication_date": "2025-08-24",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/40858240"
+    },
+    {
+      "article_id": "PPR1100149",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1101/2025.10.10.681763",
+      "title": "Reducing Reactive Lipids Improves Cardiac Metabolic and Diastolic Function in Pulmonary Hypertension Models",
+      "abstract": "<h4>Background</h4>  Reactive oxygen species are increased across most pulmonary hypertension (PH) etiologies, resulting in increased reactive lipid dicarbonyls, which form protein adducts and impair mitochondrial function. We hypothesized that reducing reactive lipids would reduce right ventricular systolic pressure (RVSP) and improve cardiac function by eliminating protein-lipid damage feedback loops. <h4>Methods</h4>  We used 2-hydroxybenzylamine (2-HOBA) to scavenge reactive lipids in three complimentary mouse models of PH: AKR-high fat diet (HFD, metabolic stress), LNAME-HFD (cardiometabolic syndrome), and pulmonary artery banding (PAB, load stress). Cardiac function was measured by echocardiography and catheterization. RV energy metabolism was determined by oxygraphy. Mass spectrometry analyzed lipids and ceramides; O-link and RNA-Seq evaluated proteomic and gene expression in lungs, RV, and LV. <h4>Results</h4>  Reducing reactive lipids with 2-HOBA resulted in a ∼10% reduction in RVSP, reduced diastolic dysfunction, reduced plasma lipids and ceramides, and normalized RV fatty acid oxidation that was severely impaired in the AKR-HFD and PAB models. Proteomic and RNA changes in the lungs, RV, and LV suggested reduced oxidative damage and inflammatory signaling and altered developmental and actin organization signaling; these changes are plausibly associated with the improved adaptation. Some changes were sex specific, including a 4x higher cardiac fatty acid content in males than females. <h4>Conclusions</h4>  Reactive lipid scavenging improves cardiac metabolic and diastolic function and pulmonary vascular resistance through restoration of mitochondrial function and reduced oxidative protein damage. The magnitude of hemodynamic improvement combined with substantial diastolic function improvement suggests clinical potential, particularly for PH patients with metabolic comorbidities.",
+      "journal": null,
+      "publication_date": "2025-10-11",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/PPR/PPR1100149"
+    },
+    {
+      "article_id": "PPR610253",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.22541/au.167515663.34499902/v1",
+      "title": "The dicarbonyl electrophile scavenger 2-hydroxybenzylamine (2-HOBA) prevents colorectal carcinogenesis and reduces tumor growth",
+      "abstract": "<h4>Background: </h4> and Purpose: Colorectal cancer (CRC) is a major health problem worldwide. Dicarbonyl electrophiles, such as iso-levuglandins (isoLGs), are generated from lipid peroxidation and form covalent adducts with amine-containing macromolecules. We have shown high levels of adducts of isoLGs in colonic epithelial cells from patients with CRC. We thus investigated the role of these reactive aldehydes on colon cancer development. Experimental Approach: We investigated the effect of oral treatment with 2-hydroxybenzylamine (2-HOBA), a natural compound derived from buckwheat seeds that acts as a potent scavenger of electrophiles, on colon carcinogenesis using the azoxymethane-dextran sulfate sodium model of colitis-associated carcinogenesis and mice with epithelial-specific deletion of the adenomatous polyposis coli gene, as a model of sporadic cancer. We also tested 2-HOBA in a murine xenograft of human HCT116 CRC cells implanted into the flank of nude mice. Key Results: 2-HOBA is bioavailable in the colon of mice after supplementation in the drinking water and does affect the colonic microbiome. However, it reduced the level of isoLG adducts to lysine as well as tumorigenesis in both models of CRC. In parallel, we found that NRF2 activation and signaling was decreased in the colon of 2-HOBA-treated mice. Last, the growth of human tumors is significantly attenuated by 2-HOBA supplementation. Conclusion and Implications: 2-HOBA, which has been shown to be safe in humans, reduces colon tumorigenesis and growth of tumor cells in three distinct models of CRC. Thus, 2-HOBA represents a promising natural compound for the prevention and treatment of CRC.",
+      "journal": null,
+      "publication_date": "2023-01-31",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/PPR/PPR610253"
+    },
+    {
+      "article_id": "PPR996050",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1101/2025.03.26.25324730",
+      "title": "Dysfunctional HDL Promotes Platelet Apoptosis and Thrombosis in Familial Hypercholesterolemia",
+      "abstract": "<h4>Background</h4> In familial hypercholesterolemia (FH), high-density lipoprotein (HDL) often becomes dysfunctional and enriched with lipid peroxidation products, potentially contributing to increased thrombotic risk. However, its specific effects on platelet function and thrombosis remain unclear. Whether targeting HDL oxidation can restore its protective role has yet to be determined. <h4>Methods</h4> Platelet function in healthy and FH subjects was assessed via flow cytometry, TEM, western blotting, and transcriptome analysis. The effects of HDL from healthy and FH subjects and lipid peroxidation-modified HDL on oxidized low-density lipoprotein (oxLDL)-induced platelet activation and apoptosis were evaluated. In vivo thrombosis was assessed in LDL-receptor-deficient ( Ldlr -/- ) mice fed a Western-style diet and treated with 2-hydroxybenzylamine (2-HOBA), a lipid peroxidation scavenger. The roles of SR-B1 and CD36 in platelet activation were examined using inhibitors. <h4>Results</h4> Platelet activity was elevated in FH subjects compared to healthy controls, with FH platelets showing increased apoptosis, higher pro-apoptotic and reduced anti-apoptotic proteins. HDL from healthy subjects attenuated oxLDL-induced platelet activation and apoptosis, whereas FH-HDL exacerbated these effects. Western blot and immunofluorescence confirmed that control HDL prevented platelet activation, while FH-HDL promoted apoptosis in oxLDL-stimulated platelets. FH-HDL was enriched with peroxidation products, and lipid peroxidation-modified HDL from healthy volunteers exhibited similar pro-apoptotic effects. Treatment with 2-HOBA mitigated dysfunctional HDL-induced apoptosis, improved thrombosis outcomes, and enhanced blood flow in Ldlr -/- mice. Blocking SR-B1 abolished the protective effects of healthy HDL but had no impact on FH-HDL, whereas inhibiting CD36 prevented the pro-apoptotic effects of FH-HDL. <h4>Conclusion</h4> Our research shows that while HDL normally protects against platelet apoptosis, in familial hypercholesterolemia it turns prothrombotic, enhancing platelet dysfunction and thrombosis. Treatment with 2-HOBA effectively counters these adverse effects, highlighting a potential therapeutic strategy for managing cardiovascular risks in FH patients.",
+      "journal": null,
+      "publication_date": "2025-03-28",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/PPR/PPR996050"
+    }
+  ]
+}

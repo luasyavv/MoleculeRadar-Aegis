@@ -1,0 +1,1973 @@
+{
+  "schema_version": "1.0",
+  "candidate_key": "azd0780",
+  "molecule": "AZD0780",
+  "created_at": "2026-12-03T08:17:04.360234+00:00",
+  "passport": {
+    "modality": "unknown",
+    "countries": [
+      "China",
+      "Hong Kong",
+      "Japan"
+    ],
+    "conditions": [
+      "Dyslipidaemia",
+      "Dyslipidemia",
+      "Familial hypercholesterolemia"
+    ],
+    "phases": [
+      "III",
+      "PHASE2",
+      "PHASE3"
+    ],
+    "registries": [
+      "ClinicalTrials.gov",
+      "jRCT"
+    ]
+  },
+  "registry_records": [
+    {
+      "candidate_key": "azd0780",
+      "molecule": "AZD0780",
+      "registry": "ClinicalTrials.gov",
+      "registry_id": "NCT06834932",
+      "countries": [
+        "China",
+        "Hong Kong"
+      ],
+      "conditions": [
+        "Dyslipidaemia"
+      ],
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "role": "experimental",
+      "verification": "registry_api",
+      "modality": "unknown",
+      "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+      "event_date": "2026-11-13",
+      "event_type": "trial_record_updated",
+      "sponsor": "AstraZeneca",
+      "collection_method": "REST API",
+      "intervention_type": "",
+      "trial_details": {
+        "nct_id": "NCT06834932",
+        "title": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of AZD0780 in Participants With Dyslipidaemia",
+        "status": {
+          "statusVerifiedDate": "2026-11",
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2024-12-06",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-02-22",
+            "type": "ESTIMATED"
+          },
+          "completionDateStruct": {
+            "date": "2027-02-22",
+            "type": "ESTIMATED"
+          },
+          "studyFirstSubmitDate": "2024-12-02",
+          "studyFirstSubmitQcDate": "2025-02-18",
+          "studyFirstPostDateStruct": {
+            "date": "2025-02-19",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2026-11-12",
+          "lastUpdatePostDateStruct": {
+            "date": "2026-11-13",
+            "type": "ACTUAL"
+          }
+        },
+        "description": {
+          "briefSummary": "This is a randomised, double-blind, placebo-controlled, multi-centre, sequential Phase II and Phase III study that will evaluate the efficacy, safety, and PK of AZD0780 administered orally for up to 52 weeks in participants with elevated LDL-C. The study consist of 2 separate parts (Part A and Part B) approximately 60 participants will be randomised in Part A. There will be 2 cohorts in Part B (approximately 220 participants in Cohort 1 and 100 participants in Cohort 2).",
+          "detailedDescription": "The planned study includes 2 parts. Part A will be the Phase II study and aims to evaluate the PK, PD, safety, and tolerability of AZD0780. Part B will be the Phase III study and aims to evaluate the reduction of LDL-C as well as the safety and tolerability after oral administration of AZD0780 on background lipid-lowing therapy including moderate to high-intensity statins.\n\nFor Part A, approximately 60 participants who meet the eligibility criteria will be randomised. Part A will comprise 4 periods totalling up to 80 days.\n\nFor Part B, approximately 220 participants who meet the eligibility criteria will be randomised in Cohort 1, and approximately 100 participants who meet the eligibility criteria will be randomised in Cohort 2.\n\nCohort 1: participants are on a stable dose of LLTs, including moderate to high-intensity statins for≥ 28 days before screening.\n\nCohort 2: participants could be with moderate-intensity or without statins therapy (not due to statin intolerance) in background LLTs or not on any LLTs ."
+        },
+        "design": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "TRIPLE",
+              "whoMasked": [
+                "PARTICIPANT",
+                "CARE_PROVIDER",
+                "INVESTIGATOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 432,
+            "type": "ACTUAL"
+          }
+        },
+        "arms_and_interventions": {
+          "armGroups": [
+            {
+              "label": "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+              "type": "EXPERIMENTAL",
+              "description": "* Participants will receive Rosuvastatin Dose 1 QD for minimum 21 days (up to 28 days)\n* Then receive AZD0780 QD as add on for next 28 days (Part A)",
+              "interventionNames": [
+                "Drug: Rosuvastatin Dose 1",
+                "Drug: AZD0780"
+              ]
+            },
+            {
+              "label": "Placebo +Rosuvastatin Dose 1 (Part A)",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "* Participants will receive Rosuvastatin Dose 1 QD for minimum 21 days (up to 28 days)\n* Then receive Placebo QD as add on for next 28 days (Part A)",
+              "interventionNames": [
+                "Drug: Placebo",
+                "Drug: Rosuvastatin Dose 1"
+              ]
+            },
+            {
+              "label": "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+              "type": "EXPERIMENTAL",
+              "description": "* Participants will receive Rosuvastatin Dose 2 QD for minimum 21 days (up to 28 days)\n* Then receive AZD0780 QD as add on for next for 28 days (Part A)",
+              "interventionNames": [
+                "Drug: Rosuvastatin dose 2",
+                "Drug: AZD0780"
+              ]
+            },
+            {
+              "label": "Placebo + Rosuvastatin Dose 2 (Part A)",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "* Participants will receive Rosuvastatin Dose 2 QD for minimum 21 days (up to 28 days)\n* Then receive Placebo QD as add on for 28 days (Part A)",
+              "interventionNames": [
+                "Drug: Placebo",
+                "Drug: Rosuvastatin dose 2"
+              ]
+            },
+            {
+              "label": "AZD0780 (Part B Cohort 1)",
+              "type": "EXPERIMENTAL",
+              "description": "• Participate will receive AZD0780 QD for 52 weeks (Part B Cohort 1)",
+              "interventionNames": [
+                "Drug: AZD0780"
+              ]
+            },
+            {
+              "label": "Placebo (Part B Cohort 1)",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "• Participate will receive Placebo QD for 52 weeks (Part B Cohort 1)",
+              "interventionNames": [
+                "Drug: Placebo"
+              ]
+            },
+            {
+              "label": "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)",
+              "type": "EXPERIMENTAL",
+              "description": "* Participate receive Rosuvastatin Dose 1 for 28 days.\n* Then receive AZD0780 QD as add on for 12 weeks (Part B Cohort 2)",
+              "interventionNames": [
+                "Drug: Rosuvastatin Dose 1",
+                "Drug: AZD0780"
+              ]
+            },
+            {
+              "label": "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "* Participate receive Rosuvastatin Dose 1 for 28 days.\n* Then receive Placebo QD as add on for 12 weeks (Part B Cohort 2)",
+              "interventionNames": [
+                "Drug: Placebo",
+                "Drug: Rosuvastatin Dose 1"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Administered orally as tablets",
+              "armGroupLabels": [
+                "Placebo (Part B Cohort 1)",
+                "Placebo + Rosuvastatin Dose 2 (Part A)",
+                "Placebo +Rosuvastatin Dose 1 (Part A)",
+                "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Rosuvastatin Dose 1",
+              "description": "Administered orally as tablets",
+              "armGroupLabels": [
+                "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)",
+                "Placebo +Rosuvastatin Dose 1 (Part A)",
+                "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Rosuvastatin dose 2",
+              "description": "Administered orally as tablets",
+              "armGroupLabels": [
+                "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                "Placebo + Rosuvastatin Dose 2 (Part A)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "AZD0780",
+              "description": "Administered orally as tablets",
+              "armGroupLabels": [
+                "AZD0780 (Part B Cohort 1)",
+                "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)"
+              ]
+            }
+          ]
+        },
+        "eligibility": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nPART A\n\n1. Males, and females of non-childbearing potential, 18 to 55 years of age, at the time of signing the informed consent.\n2. Diagnosis of dyslipidaemia: and with fasting LDL-C ≥ 100 mg/dL (2.6 mmol/L) and \\< 190 mg/dL (4.9 mmol/L) at screening (Visit 1).\n3. Fasting triglycerides \\< 400 mg/dL (\\< 4.52 mmol/L) at screening (Visit 1).\n4. Not on any LLTs for ≥ 8 weeks prior to screening (Visit 1), except for a heart-healthy lifestyle.\n5. No planned LLTs using during study participation.\n6. Body mass index ≥ 18 and ≤35 kg/m\\^2 , weigh ≥50 kg and ≤120 kg.\n\nPART B\n\n1. Males, and females, ≥ 18 years of age, at the time of signing the informed consent.\n2. Meets one of the ASCVD status/risk categories and has a corresponding fasted LDL-C value at screening (Visit 1) .\n\n(1) Participants with clinical ASCVD, LDL-C ≥ 55 mg/dl (ultra-high risk) and ≥ 70 mg/dl (very high risk).\n\n(2) Participants without clinical ASCVD, at moderate to high risk for ASCVD at 10 years, LDL-C ≥ 100 mg/dl. ASCVD risk equivalents \\[diabetes mellitus,LDL-C ≥ 4.9 mmol/L or TC ≥ 7.2 mmol/L, HeFH, CKD (stage 3-5)\\] are also eligible.\n\n3\\. Fasting triglycerides \\< 400 mg/dL (\\< 4.52 mmol/L).\n\n4\\. Background LLTs:\n\nFor Cohort 1: on a stable dose of LLTs including medications and supplements ≥ 28 days before screening (Visit 1). , that typically include moderate to high-intensity statins for ≥ 28 days before screening (LLTs include medications \\[eg, statins, ezetimibe, niacin\\] and supplements \\[eg, omega-3 fatty acids\\] that can affect cholesterol levels).\n\n1. Participants intolerant to moderate or high intensity statins per the 2023 Chinese Guideline may be included if treated with a low intensity statin.\n2. Participants not on statins must have documented intolerance to at least two statins (including one at the lowest standard dose) or be on chronic medication contraindicating statin use.\n\nFor Cohort 2: Meet one of the following before screening (Visit 1):\n\n1. On a stable dose of LLTs including moderate statins .\n2. On a stable dose of LLTs without any statins.\n3. Not received treatment with any LLTs.\n\nExclusion Criteria:\n\nPART A\n\n1. Malignancy (except non-melanoma skin cancers, cervical in-situ carcinoma, breast ductal carcinoma in-situ, or Stage 1 prostate carcinoma) within the last 10 years.\n2. Recipient of any major organ transplant, eg, lung, liver, heart, bone marrow, renal.\n3. Homozygous familial hypercholesterolaemia, Know diagnosis of HeFH, LDL apheresis or plasma apheresis within 12 months prior to screening (Visit 1).\n4. QTcF \\> 450 ms; high degree atrioventricular-block grade II-III and sinus node dysfunction with significant sinus pause untreated with pacemaker; and cardiac tachyarrhythmias.\n5. A LDL-C reduction that is \\< 30% post rosuvastatin run-in period (Day -8).\n\nPART B\n\n1. Acute ischaemic ASCVD event within 7 days prior to screening (Visit 1).\n2. Any uncontrolled or serious disease.\n3. eGFR \\< 15 mL/min/1.73m2 using the CKD-EPI 2021 (age, sex) equation at screening (Visit 1).\n4. Uncontrolled type 2 diabetes mellitus, defined as HbA1c ≥ 9.5% at screening (Visit 1).\n5. Heart failure with New York Heart Association Class IV.\n6. Malignancy (except non-melanoma skin cancers, cervical in-situ carcinoma) within 5 years prior to screening (Visit 1).\n7. Severe concomitant non-CVD with risk of life expectancy \\< 2 years.\n8. Recipient of any major organ transplant, eg, lung, liver, heart, bone marrow, renal.\n9. Homozygous familial hypercholesterolaemia, LDL apheresis, or plasma apheresis within 12 months prior to screening or any other underlying known disease or condition that may interfere with interpretation of the clinical study results as judged by the Investigator.\n10. Uncontrolled hypertension defined as average sitting SBP \\> 160 mmHg or DBP \\> 110 mmHg at screening (Visit 1) or randomization despite antihypertensive therapy (based on the mean of the 3 consecutive readings).\n11. Any laboratory values with the following deviations at screening (Visit 1)\n\n    1. Any positive result on screening for hepatitis B or hepatitis C.\n    2. ALT \\> 3 × ULN.\n    3. AST \\> 3 × ULN.\n    4. TBL \\> 2 × ULN (except for participants with Gilberts syndrome, where TBL 3 × ULN is acceptable provided direct bilirubin \\< 1.5 × ULN)\n    5. Creatine kinase \\> 5 × ULN\n    6. Urine albumin-to-creatinine ratio ≥ 500 mg/g\n12. QTcF \\> 470 ms; high degree atrioventricular-block grade II-III and sinus node dysfunction with significant sinus pause untreated with pacemaker; and cardiac tachyarrhythmias.\n13. Current administration of PCSK9 inhibitor, siRNA or mAb (approved or investigational) at screening.\n14. Mipomersen or microsomal triglyceride transfer protein inhibitor (eg, lomitapide) use within 12 months prior to screening or planned ues during the study.\n15. Use of PCSK-9 inhibitors: evolocumab/alirocumab within 12 weeks, inclisiran within 18 months, tafolecimab, ebronucimab, ongericimab, and recaticimab within 3 to 6 months before screening or planned use during the study; or any other PCSK-9 inhibitor within 5 half-lives before screening or planned use during the study.\n16. Use of any lipid-lowing traditional Chinese medicine (expect Xuezhikang) within 8 weeks before screening.\n17. Use of gemfibrozil within one week before screening or planned use during the study.\n18. Receiving, or has received within 14 days of screening, medication with a black box warning for significant QT prolongation.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "outcomes": {
+          "primaryOutcomes": [
+            {
+              "measure": "AZD0780 Concentrations in plasma (PART A)",
+              "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+              "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+            },
+            {
+              "measure": "AZD0780 PK Parameter: AUC0-t (PART A, intensive PK subgroup).",
+              "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+              "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+            },
+            {
+              "measure": "AZD0780 PK parameter: Cmax (PART A, intensive PK subgroup)",
+              "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+              "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+            },
+            {
+              "measure": "AZD0780 PK parameter: AUCtau (PART A, intensive PK sub group)",
+              "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+              "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+            },
+            {
+              "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks (PART B)",
+              "timeFrame": "From baseline to 12 weeks (PART B)"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Relative change from baseline of LDL-C at Week 4 (PART A)",
+              "description": "To evaluate the effect of treatment with AZD0780 versus placebo on LDL-C at Week 4 (PART A)",
+              "timeFrame": "From baseline to Week 4 (PART A)"
+            },
+            {
+              "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B Cohort 2)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks in Cohort 2 (PART B)",
+              "timeFrame": "From baseline to 12 weeks (PART B Cohort 2)"
+            },
+            {
+              "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks in participants on background statin therapy at baseline (PART B)",
+              "timeFrame": "From baseline to 12 weeks (PART B)"
+            },
+            {
+              "measure": "Indicator for LDL-C < 70 mg/dL (< 1.8 mmol/L) at 12 weeks (PART B)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on the probability of LDL-C \\< 70 mg/dL at 12 weeks in participants with baseline LDL-C ≥ 70 mg/dL (PART B)",
+              "timeFrame": "From baseline to 12 weeks (PART B)"
+            },
+            {
+              "measure": "Indicator for LDL-C < 55 mg/dL (< 1.4 mmol/L) at 12 weeks (PART B)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on the probability of LDL-C \\< 55 mg/dL at 12 weeks (PART B)",
+              "timeFrame": "From baseline to 12 weeks (PART B)"
+            },
+            {
+              "measure": "Relative change in LDL-C from baseline to 28 weeks (PART B cohort 1)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 28 weeks in Cohort 1 (PART B cohort 1)",
+              "timeFrame": "From baseline to Week 28 (PART B cohort 1)"
+            },
+            {
+              "measure": "Relative change in LDL-C from baseline to 52 weeks (PART B cohort 1)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 52 weeks in Cohort 1 (PART B cohort 1)",
+              "timeFrame": "From baseline to Week 52 (PART B cohort 1)"
+            },
+            {
+              "measure": "Relative change in lipid panel from baseline to 12 weeks (PART B cohort 2)",
+              "description": "To compare the effect of treatment with AZD0780 versus placebo on lipid panel at 12 weeks (PART B cohort 2)",
+              "timeFrame": "From baseline to Week 12 (PART B cohort 2)"
+            }
+          ],
+          "otherOutcomes": [
+            {
+              "measure": "Number of participants with adverse events (PART A)",
+              "description": "To assess the safety and tolerability of AZD0780 following oral administration of multiple doses (PART A)",
+              "timeFrame": "From baseline up to Day 39 (PART A)"
+            },
+            {
+              "measure": "Number of participants with adverse events (PART B)",
+              "description": "To assess the safety and tolerability of AZD0780 versus placebo (PART B)",
+              "timeFrame": "Cohort 1: From baseline up to Day 375 (PART B) Cohort 2: From baseline up to Day 95 (PART B)"
+            }
+          ]
+        },
+        "has_results": false,
+        "participant_flow": null,
+        "baseline_characteristics": null,
+        "outcome_results": null,
+        "adverse_events": null,
+        "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+        "retrieved_at": "2026-12-03T07:01:48.106006+00:00",
+        "snapshot_file": "clinicaltrials_snapshot_20261203_070148_116001Z.json"
+      },
+      "source_id": "S001"
+    },
+    {
+      "candidate_key": "azd0780",
+      "molecule": "AZD0780",
+      "registry": "jRCT",
+      "registry_id": "jRCT2031250173",
+      "countries": [
+        "Japan"
+      ],
+      "conditions": [
+        "Dyslipidemia"
+      ],
+      "phases": [
+        "III"
+      ],
+      "role": "needs_review",
+      "verification": "indexed_registry",
+      "modality": "small_molecule",
+      "source_url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2031250173",
+      "event_date": "",
+      "event_type": "",
+      "sponsor": "",
+      "collection_method": "manual_import",
+      "intervention_type": "",
+      "source_id": "S002"
+    },
+    {
+      "candidate_key": "azd0780",
+      "molecule": "AZD0780",
+      "registry": "jRCT",
+      "registry_id": "jRCT2031250182",
+      "countries": [
+        "Japan"
+      ],
+      "conditions": [
+        "Familial hypercholesterolemia"
+      ],
+      "phases": [
+        "III"
+      ],
+      "role": "needs_review",
+      "verification": "indexed_registry",
+      "modality": "small_molecule",
+      "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250182",
+      "event_date": "",
+      "event_type": "",
+      "sponsor": "",
+      "collection_method": "manual_import",
+      "intervention_type": "",
+      "source_id": "S003"
+    }
+  ],
+  "chemistry": {
+    "pubchem": {
+      "source": "PubChem",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T08:15:30.960764+00:00",
+      "data": {
+        "pubchem_cid": 154653847,
+        "formula": "C20H20F2N6O2",
+        "molecular_weight": "414.4",
+        "inchikey": "NCHUWRLOTSAFFN-KBPBESRZSA-N",
+        "smiles": "C1C[C@@H](C[C@H]1NC2=NC=C(C=C2)N3C=CC=CC3=O)NC4=NC=C(C=N4)OC(F)F",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/154653847"
+      },
+      "error": null
+    },
+    "chembl": {
+      "source": "ChEMBL",
+      "status": "error",
+      "retrieved_at": "2026-12-03T08:15:36.627539+00:00",
+      "data": null,
+      "error": "500 Server Error: Internal Server Error for url: https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=AZD0780&limit=20"
+    }
+  },
+  "regulatory": {
+    "fda": {
+      "source": "Drugs@FDA",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T08:15:39.186360+00:00",
+      "data": [],
+      "error": null
+    }
+  },
+  "publications": [
+    {
+      "article_id": "42099491",
+      "pmid": "42099491",
+      "pmcid": "PMC13147265",
+      "doi": "10.1093/eurheartjsupp/suag035",
+      "title": "New frontiers in the treatment of hypercholesterolaemia: oral inhibition of PCSK9.",
+      "abstract": "PCSK9 inhibitors represent a cornerstone of lipid-lowering therapy; however, the need for cost containment and simplified routes of administration has stimulated the development of oral small molecules and peptidomimetics capable of modulating or blocking the PCSK9-LDL receptor (LDL-R) interaction, inhibiting PCSK9 mRNA transcription, or preventing lysosomal degradation of the LDL-R. Agents in advanced development include enlicitide (MK-0616) and laroprovstat (AZD0780), while DC371739, NNC0385-0434 (development currently suspended), and CVI-LM001 should also be considered. Enlicitide decanoate, owing to improved intestinal permeability, significantly reduces free PCSK9 (>90%) and LDL-cholesterol (C) (≈60%) in Phase I-II studies, with excellent tolerability. Phase III trials (CORALreef-Lipids and CORALreef-HeFH) have confirmed LDL-C reductions of 55-60%, along with favourable effects on non-HDL-C, apolipoprotein B (apoB), and Lipoprotein(a) Lp(a), comparable to those achieved with monoclonal antibodies. AZD0780 demonstrates dose-dependent reductions in LDL-C (up to 50%) and potential synergism with rosuvastatin, whereas NNC0385-0434-despite documenting significant decreases in LDL-C and Lp(a)-has been discontinued. DC371739 (a dual PCSK9/ANGPTL3 inhibitor) and CVI-LM001 (a transcriptional modulator) may represent additional therapeutic perspectives. Overall, oral PCSK9 inhibitors show consistent efficacy and favourable safety profiles, positioning them as next-generation lipid-lowering therapies, pending cardiovascular outcome data from ongoing studies.",
+      "journal": null,
+      "publication_date": "2026-03-11",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42099491",
+      "source_id": "S005"
+    },
+    {
+      "article_id": "40167413",
+      "pmid": "40167413",
+      "pmcid": null,
+      "doi": "10.1016/j.jacc.2025.03.499",
+      "title": "An Oral PCSK9 Inhibitor for Treatment of Hypercholesterolemia: The PURSUIT Randomized Trial.",
+      "abstract": "<h4>Background</h4>Most patients at high-risk for cardiovascular events do not achieve lipid goals advocated by American College of Cardiology/American Heart Association (ACC/AHA) guidelines despite the wide availability of lipid-lowering therapy. AZD0780 is a novel, oral, small molecule inhibitor of proprotein convertase subtilisin/kexin type 9 (PCSK9) in development as a once-daily treatment for hypercholesterolemia.<h4>Objectives</h4>The phase 2 randomized, double-blind, placebo-controlled, multicenter PURSUIT trial evaluated the efficacy and safety of AZD0780 in patients with hypercholesterolemia already on background moderate-to-high-intensity statin treatment.<h4>Methods</h4>Eligible study patients had a fasting low-density lipoprotein cholesterol (LDL-C) level of ≥70 mg/dL (1.8 mmol/L) and <190 mg/dL (4.9 mmol/L), and triglycerides <400 mg/dL on stable dose of moderate- or high-intensity statins, as defined by ACC/AHA or local guidelines, with or without ezetimibe at baseline. The study randomized patients 1:1:1:1:1 to receive AZD0780 1, 3, 10, or 30 mg, or matching placebo, oral once daily, for 12 weeks. The primary efficacy endpoint was percent change of LDL-C from baseline to week 12. Safety and tolerability evaluations included the number of adverse events, vital signs, electrocardiograms, and laboratory assessments.<h4>Results</h4>In total, the study randomized 428 patients, of whom 426 started treatment. Patients were 52.1% male, with an average age of 62.4 ± 7.6 years. At week 12, compared with baseline, the placebo-corrected difference in least squares mean percent change of LDL-C for AZD0780 1, 3, 10, and 30 mg vs placebo was -35.3% (95% CI: -43.6% to -26.9%), -37.9% (95% CI:-46.3% to -29.5%), -45.2% (95% CI: -53.5% to -36.9%), and -50.7% (95% CI: -59.0% to -42.4%), respectively. Baseline statin use, moderate vs high intensity, did not alter AZD0780 efficacy. The proportion of patients reaching the ACC/AHA guideline LDL-C goal for high-risk patients increased in a dose-proportional manner. Adverse events compared similarly between the total AZD0780 treatment group (38.2%) and placebo (32.6%).<h4>Conclusions</h4>AZD0780 demonstrated robust, dose-dependent reductions in LDL-C with a favorable safety and tolerability profile supporting further development of this once daily, oral treatment. (A Study to Assess the Efficacy, Safety and Tolerability of Different Doses of AZD0780 in Patients With Dyslipidemia [PURSUIT]; NCT06173570).",
+      "journal": null,
+      "publication_date": "2025-03-31",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/40167413",
+      "source_id": "S006"
+    },
+    {
+      "article_id": "42269009",
+      "pmid": "42269009",
+      "pmcid": null,
+      "doi": "10.1097/crd.0000000000001357",
+      "title": "Meta-Analysis of Oral PCSK9 Inhibitors for Hypercholesterolemia in Adults: A Systematic Review and GRADE Assessment.",
+      "abstract": "Oral PCSK9 inhibitors are emerging once-daily therapies intended to simplify PCSK9 pathway inhibition, but trial-level evidence varies across agents, populations, and follow-up. We searched PubMed, Scopus, Web of Science, and Cochrane Central Register of Controlled Trials from inception to February 5, 2026 for double-blind randomized trials comparing oral PCSK9 inhibitors with placebo on background lipid-lowering therapy. Five trials (n = 4232) evaluating AZD0780, NNC0385-0434, MK-0616, and enlicitide were included. Compared with placebo, oral PCSK9 inhibitors significantly reduced low-density lipoprotein cholesterol (mean difference, -52.42 percentage points; 95% confidence interval, -62.84 to -42.00) and ApoB (mean difference, -43.03 percentage points; 95% confidence interval, -52.12 to -33.94), with consistent reductions in nonhigh-density lipoprotein cholesterol and total cholesterol. High-density lipoprotein cholesterol was not significantly changed. No significant differences were observed in discontinuation due to adverse events, any adverse events, serious adverse events, or treatment-related adverse events. Oral PCSK9 inhibitors provide substantial short-term reductions in atherogenic lipoproteins without an apparent excess of short-term adverse events; longer-term cardiovascular outcome trials are needed.",
+      "journal": null,
+      "publication_date": "2026-06-10",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42269009",
+      "source_id": "S007"
+    },
+    {
+      "article_id": "42131889",
+      "pmid": "42131889",
+      "pmcid": null,
+      "doi": "10.1080/13543776.2026.2674748",
+      "title": "PCSK9 inhibitors: an updated patent review 2024-2025.",
+      "abstract": "<h4>Introduction</h4>Proprotein convertase subtilisin/kexin 9 (PCSK9) modulates the circulating levels of low-density lipoprotein cholesterol (LDL-C). Consequently, PCSK9 inhibition, at any level, from the mRNA transcription to the final interaction with LDL-R, through suitable ligands, has been established as a corroborated therapeutic strategy for fighting hypercholesterolemia, preventing the risks of cardiovascular diseases.<h4>Area covered</h4>Patent literature published between 2024 and 2025 in the Espacenet database, an international repository containing more than 150 million documents from over 100 patent‑granting authorities, focusing on disclosures claiming novel compounds designed to bind and inhibit the PCSK9 protein.<h4>Expert opinion</h4>The clinical development of small-molecule PCSK9 inhibitors, such as MK-0616 (enlicitide) and AZD0780 (laroprovstat), demonstrates that PCSK9 is still a drug target of great interest for both academic and pharmaceutical companies. Numerous patents deposited in the last two years cover compounds that are structurally related to previously deposited general structures as well as newly developed scaffolds that include quinolines and isoquinolines, peptides, pyridine, and benzothiazole derivatives. However, with mAbs and siRNAs dominating the market, small molecules are required to prove superior cost-efficiency, combination value, and cardiovascular advantages that extend beyond LDL-C reduction.",
+      "journal": null,
+      "publication_date": "2026-05-21",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42131889",
+      "source_id": "S008"
+    },
+    {
+      "article_id": "43116178",
+      "pmid": "43116178",
+      "pmcid": null,
+      "doi": "10.3389/fphar.2026.1904883",
+      "title": "Updated evidence for oral PCSK9 inhibitors: a drug-specific, GRADE-assessed systematic review and meta-analysis of phase 3 enlicitide trials.",
+      "abstract": "<h4>Introduction</h4>Oral proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors are an emerging class of lipid-lowering therapies that may improve adherence and accessibility compared with injectable agents.<h4>Methods</h4>We systematically searched PubMed, Scopus, and Embase from inception to March 2026 for randomized controlled trials evaluating oral PCSK9 inhibitors (enlicitide, NNC0385-0434, AZD0780) in adults with hypercholesterolaemia. The primary outcome was the percentage change in low-density lipoprotein cholesterol (LDL-C). Secondary outcomes included any adverse events, serious adverse events, and discontinuation due to adverse events. Pooled estimates were calculated using random-effects models. Heterogeneity was assessed with I2 statistics. Certainty of evidence was evaluated using the GRADE framework.<h4>Results</h4>Five trials comprising 4,065 participants were included. Oral PCSK9 inhibitors significantly reduced LDL-C compared with placebo (mean difference -58.37%, 95% CI -59.99 to -56.75; I2 = 0%). In drug-specific subgroup analysis, enlicitide (phase 3) showed a reduction of -58.57% (95% CI -60.30 to -56.84; I2 = 0%), while other agents (phase 2) showed a reduction of -56.88% (95% CI -63.13 to -50.64; I2 = 39.7%). There were no significant differences between treatment and placebo for any adverse events (RR 0.99, 95% CI 0.97-1.02), serious adverse events (RR 0.94, 95% CI 0.63-1.40), or discontinuation due to adverse events (RR 1.05, 95% CI 0.88-1.25). Certainty of evidence was high for LDL-C reduction, any adverse events, and discontinuation due to adverse events, and moderate for serious adverse events.<h4>Discussion</h4>Oral PCSK9 inhibitors provide substantial LDL-C reductions with a safety profile comparable to placebo. These agents represent a promising oral alternative to injectable PCSK9-targeted therapies, though long-term cardiovascular outcome trials are still needed.",
+      "journal": null,
+      "publication_date": "2026-11-16",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/43116178",
+      "source_id": "S009"
+    },
+    {
+      "article_id": "41693400",
+      "pmid": "41693400",
+      "pmcid": null,
+      "doi": "10.1002/jcph.70162",
+      "title": "Pharmacokinetics, Disposition, and Biotransformation of Laroprovstat in Humans: In Vivo and In Vitro Evaluations.",
+      "abstract": "Laroprovstat (AZD0780) is a small-molecule, oral PCSK9 inhibitor being developed for hypercholesterolemia. In vitro experiments and a two-part clinical study were conducted to characterize laroprovstat routes of elimination, metabolism, and absolute oral bioavailability. Laroprovstat was incubated in human hepatic spheroids from two different donors with and without ketoconazole to examine metabolite formation. A clinical study was conducted in eight healthy male participants, whereby in Part 1 each subject received a single oral dose of 60 mg as tablets of laroprovstat with a 100-µg IV infusion of [<sup>14</sup>C]laroprovstat solution to determine absolute oral bioavailability. In Part 2, a single oral dose of 60-mg [<sup>14</sup>C]laroprovstat solution was administered for disposition and biotransformation characterization. Based on in vitro studies, CYP3A are the predominant enzymes involved in the oxidative metabolism of laroprovstat, accounting for approximately 90% of laroprovstat metabolism. From the clinical study, laroprovstat is highly orally bioavailable, 78.4%. Laroprovstat was extensively metabolized with most of the dose excreted as oxidative metabolites with some additional conjugation. Only 15% and 6% of the dose was eliminated as parent in the urine and feces, respectively. No major circulating metabolites were identified that require further safety assessment or in vitro evaluation of DDI potential, aligned with the analysis of metabolites in plasma after repeated administration of laroprovstat from the MAD study. Renal elimination of total radioactivity was 64%, compared to 26% in the feces. Laroprovstat does not undergo significant chiral interconversion. Laroprovstat was well tolerated with no new safety concerns. These studies successfully characterized the ADME properties of laroprovstat.",
+      "journal": null,
+      "publication_date": "2026-02-01",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/41693400",
+      "source_id": "S010"
+    },
+    {
+      "article_id": "40304930",
+      "pmid": "40304930",
+      "pmcid": null,
+      "doi": "10.1007/s11883-025-01299-7",
+      "title": "Oral PCSK9 Inhibitors: Will They Work?",
+      "abstract": "<h4>Purpose of review</h4>Lowering low-density lipoprotein cholesterol (LDL-C) is a crucial step in reducing the risk of atherosclerotic cardiovascular disease. Inhibitors of proprotein convertase subtilisin/kexin type 9 (PCSK9), an important regulator of circulating LDL-C levels, represent a modern approach for the treatment of hypercholesterolaemia. Approved approaches targeting PCSK9 to date include injectable biologics. Here, we provide an overview of the current state of research on the development of oral PCSK9 inhibitors.<h4>Recent findings</h4>Several small molecules have been developed in recent years. Enlicitide decanoate (formerly known as MK-0616) has been shown to significantly reduce LDL-C levels by a maximum of 66% from baseline with a good safety and tolerability profile. Its formulation with sodium caprate enabled a higher bioavailability. Several clinical trials are currently underway to evaluate the efficacy and safety of this drug, including an outcome trial. AZD0780 is another oral small molecule that lowers LDL-C levels by 52% and can be administered on top of a statin. Several other small molecules with the potential to inhibit PCSK9 have been identified, some of which have stopped the development. Oral PCSK9 inhibitors are showing promising results in early studies. If the results of the outcome studies will be positive, we will have a safe, effective and easy-to-use oral therapy. Oral PCSK9 inhibitors could provide a convenient alternative to injectable PCSK9 inhibitors and result in a greater number of patients receiving an effective LDL-C-lowering therapy.",
+      "journal": null,
+      "publication_date": "2025-04-30",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/40304930",
+      "source_id": "S011"
+    },
+    {
+      "article_id": "39802651",
+      "pmid": "39802651",
+      "pmcid": "PMC11722601",
+      "doi": "10.1016/j.athplu.2024.11.003",
+      "title": "Emerging oral therapeutic strategies for inhibiting PCSK9.",
+      "abstract": "Pharmacological inhibition of Proprotein Convertase Subtilisin/Kexin 9 (PCSK9) have been firmly established to be an effective approach to reduce low-density lipoprotein (LDL) cholesterol levels and cardiovascular events. Subcutaneous administration of monoclonal antibodies (evolocumab and alirocumab) every 2 or 4 weeks determined a 60 % reduction of LDL cholesterol levels, while the GalNac-siRNA anti PCSK9 (inclisiran) provided an effective lipid lowering activity (-50 %) after an initial subcutaneous dose, repeated after 3 months and followed by a maintenance dose every 6 months. Although these two approaches have the potentiality to bring the majority of patients at high and very-high cardiovascular risk to the appropriate LDL cholesterol targets, their cost and subcutaneous administration represent a strong limitation for their large-scale use. These problems could be overcome by the development of small chemical molecules anti PCSK9 as oral therapy for controlling hypercholesterolemia. In the present review, we summarized the pharmacological properties of oral anti PCSK9 molecules that are currently under clinical development (DC371739, CVI-LM001, and AZD0780), including the mimetic peptides enlicitide decanoate (MK-0616) and NNC0385-0434.",
+      "journal": null,
+      "publication_date": "2024-12-12",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/39802651",
+      "source_id": "S012"
+    },
+    {
+      "article_id": "40542886",
+      "pmid": "40542886",
+      "pmcid": null,
+      "doi": "10.1007/s11883-025-01313-y",
+      "title": "Highlights of Cardiovascular Disease Prevention Studies Presented at the 2025 American College of Cardiology Conference.",
+      "abstract": "PURPOSE OF REVIEW: To highlight key late-breaking trials and observational studies in cardiovascular disease (CVD) prevention and management presented at the 2025 American College of Cardiology (ACC) Conference. RECENT FINDINGS: Key trials presented at the 2025 ACC Conference provide important insights into ASCVD prevention and management. Global data from over two million individuals affirmed that modifying five classic risk factors can prolong life by over a decade. The ALLEPRE trial showed a nurse-led prevention program reduced CV events by 30% post-ACS. A post-hoc analysis of the ESPRIT trial explored intensive blood pressure control in older adults with varying levels of frailty. Several novel RNA-based and oral pharmacologic agents—Solbinsiran, Lepodisiran, and AZD0780—demonstrated significant lipid-lowering efficacy. The SOUL trial demonstrated a 14% MACE reduction with oral semaglutide in patients with high-risk diabetes. WARRIOR found no added benefit of intensive therapy in women with INOCA. A case series from the Race Associated Cardiac Event Registry found that cardiac arrest mortality in long-distance runners has decreased by nearly 50% in the last two decades, highlighting improved emergency responses and defibrillation access. This year’s ACC findings emphasize global and scalable strategies to reduce cardiovascular risk—ranging from nurse-led care models and intensive blood pressure management to the emergence of novel lipid-lowering agents—marking a shift towards more effective and accessible CVD prevention.",
+      "journal": null,
+      "publication_date": "2025-06-21",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/40542886",
+      "source_id": "S013"
+    },
+    {
+      "article_id": "41288928",
+      "pmid": "41288928",
+      "pmcid": "PMC12858574",
+      "doi": "10.1007/s12325-025-03418-x",
+      "title": "Lipid-Lowering Efficacy and Safety of Oral Proprotein Convertase Subtilisin/Kexin Type 9 Inhibitors: A Systematic Review and Meta-Analysis.",
+      "abstract": "<h4>Introduction</h4>Pharmacological inhibition of proprotein convertase subtilisin/kexin type 9 (PCSK9) is a well-established strategy for achieving substantial reductions in low-density lipoprotein cholesterol (LDL-C). Recently, novel oral PCSK9 inhibitors have emerged, providing new evidence regarding their lipid-lowering efficacy and safety.<h4>Methods</h4>This systematic review and meta-analysis was conducted in accordance with PRISMA guidelines. Randomized clinical trials evaluating oral PCSK9 inhibitors and reporting percentage changes in lipid parameters and/or adverse events were included. A qualitative synthesis was performed for all studies meeting predefined eligibility criteria, followed by a quantitative synthesis of studies with sufficient data for statistical pooling.<h4>Results</h4>Seven randomized clinical trials were included in the qualitative analysis, of which four were eligible for meta-analysis. Five oral PCSK9 inhibitors were identified. Three agents (MK-0616, AZD0780, and NNC0385-0434) contributed to the quantitative analysis, while two (DC371739 and CVI-LM001) were assessed descriptively. Compared with placebo, oral PCSK9 inhibitors significantly reduced LDL-C [mean difference (MD) - 55.7; 95% confidence interval (CI) - 59.3 to - 52.1; I<sup>2</sup> = 14%)] and apolipoprotein B (MD - 46.9; 95% CI - 54.6 to - 39.2; I<sup>2</sup> = 72.9%). They also lowered non-high-density lipoprotein cholestero (MD - 49.4; 95% CI - 57.4 to - 41.5; I<sup>2</sup> = 50.3%), triglycerides (MD - 13.2; 95% CI - 21.4 to - 5.0; I<sup>2</sup> = 0%), and lipoprotein(a) (MD - 24.9; 95% CI - 34.9 to - 15.0; I<sup>2</sup> = 77.6%). Across trials, no differences in safety outcomes were observed between oral PCSK9 inhibitors and placebo.<h4>Conclusion</h4>Oral PCSK9 inhibitors demonstrate lipid-lowering efficacy and safety comparable to that of currently approved injectable PCSK9 therapies. These findings support their potential as a convenient and effective alternative, although current evidence remains limited to early-phase studies.",
+      "journal": null,
+      "publication_date": "2025-11-25",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/41288928",
+      "source_id": "S014"
+    },
+    {
+      "article_id": "42137960",
+      "pmid": "42137960",
+      "pmcid": "PMC13286119",
+      "doi": "10.1161/circulationaha.125.075973",
+      "title": "Laroprovstat, the First Oral Small-Molecule PCSK9 Inhibitor for the Treatment of Hypercholesterolemia: Results From a Randomized, Single-Blind, Placebo-Controlled Phase 1 Trial in Treatment-Naïve Patients.",
+      "abstract": "<h4>Background</h4>Inhibition of proprotein convertase subtilisin/kexin type 9 (PCSK9) is an effective therapy for reducing low-density lipoprotein (LDL) cholesterol (LDL-C) in adults with hyperlipidemia, including heterozygous familial hypercholesterolemia, thereby lowering cardiovascular risk. Current PCSK9 inhibitors are injectable therapies; no oral small-molecule PCSK9 inhibitor has yet been approved.<h4>Methods</h4>Laroprovstat (AZD0780) is a novel small-molecule identified through structure-based design that binds to the PCSK9 C-terminal domain. The effects of laroprovstat on LDL receptor expression and LDL-C levels were assessed in vitro and in mice expressing human <i>PCSK9</i>. Safety, tolerability, and pharmacokinetic and pharmacodynamic properties of laroprovstat were assessed in healthy participants with LDL-C ≥70 and ≤190 mg/dL after single ascending doses. Laroprovstat was also assessed in participants with LDL-C ≥100 and ≤190 mg/dL at doses of 1 mg or 30 mg versus placebo administered once daily for 28 days after a rosuvastatin 20 mg run-in treatment period.<h4>Results</h4>Laroprovstat does not inhibit the PCSK9-LDL receptor interaction but stabilizes the PCSK9 C-terminal domain, preventing lysosomal trafficking and degradation of LDL receptor. Laroprovstat increased LDL receptor expression and reduced LDL-C levels in mice expressing human <i>PCSK9</i>. Laroprovstat displayed dose-proportional pharmacokinetics and a half-life suitable for once-daily dosing (≈40 hours). There was no clinically meaningful change in exposure when dosed with a high-fat meal compared with the fasted state (area under the plasma concentration-time curve<sub>inf</sub> and C<sub>max</sub> geometric mean reduction of 1.15 [90% CI, 1.11-1.19] and 1.06 [90% CI, 1.00-1.13], respectively). After a rosuvastatin 20 mg 3-week run-in treatment period, laroprovstat 1 and 30 mg reduced LDL-C by 29% (95% CI, 18%-38%) and 51% (95% CI, 44%-58%) compared with baseline. Combined rosuvastatin and laroprovstat treatment resulted in a total approximate reduction in LDL-C of 70% and 80% for laroprovstat 1 and 30 mg, respectively.<h4>Conclusions</h4>Laroprovstat was well tolerated with no safety findings of concern and may be dosed with or without food. In treatment-naïve participants with hypercholesterolemia, combined rosuvastatin 20 mg and laroprovstat 30 mg treatment led to an 80% LDL-C reduction, supporting further development of laroprovstat as the first oral small-molecule PCSK9 inhibitor in patients with hypercholesterolemia.<h4>Registration</h4>URL: https://www.clinicaltrials.gov; Unique identifier: NCT05384262.",
+      "journal": null,
+      "publication_date": "2026-05-15",
+      "source": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42137960",
+      "source_id": "S015"
+    }
+  ],
+  "patents": null,
+  "manufacturing": null,
+  "economics": null,
+  "recommendation": {
+    "category": "наблюдать",
+    "reason": "Недостаточно подтвержденных сведений для инвестиционного решения.",
+    "next_step": "Заполнить пробелы экспертной оценки."
+  },
+  "sources": [
+    {
+      "source_id": "S001",
+      "source_type": "ClinicalTrials.gov",
+      "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+      "content": {
+        "candidate_key": "azd0780",
+        "molecule": "AZD0780",
+        "registry": "ClinicalTrials.gov",
+        "registry_id": "NCT06834932",
+        "countries": [
+          "China",
+          "Hong Kong"
+        ],
+        "conditions": [
+          "Dyslipidaemia"
+        ],
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "role": "experimental",
+        "verification": "registry_api",
+        "modality": "unknown",
+        "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+        "event_date": "2026-11-13",
+        "event_type": "trial_record_updated",
+        "sponsor": "AstraZeneca",
+        "collection_method": "REST API",
+        "intervention_type": "",
+        "trial_details": {
+          "nct_id": "NCT06834932",
+          "title": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of AZD0780 in Participants With Dyslipidaemia",
+          "status": {
+            "statusVerifiedDate": "2026-11",
+            "overallStatus": "ACTIVE_NOT_RECRUITING",
+            "expandedAccessInfo": {
+              "hasExpandedAccess": false
+            },
+            "startDateStruct": {
+              "date": "2024-12-06",
+              "type": "ACTUAL"
+            },
+            "primaryCompletionDateStruct": {
+              "date": "2027-02-22",
+              "type": "ESTIMATED"
+            },
+            "completionDateStruct": {
+              "date": "2027-02-22",
+              "type": "ESTIMATED"
+            },
+            "studyFirstSubmitDate": "2024-12-02",
+            "studyFirstSubmitQcDate": "2025-02-18",
+            "studyFirstPostDateStruct": {
+              "date": "2025-02-19",
+              "type": "ACTUAL"
+            },
+            "lastUpdateSubmitDate": "2026-11-12",
+            "lastUpdatePostDateStruct": {
+              "date": "2026-11-13",
+              "type": "ACTUAL"
+            }
+          },
+          "description": {
+            "briefSummary": "This is a randomised, double-blind, placebo-controlled, multi-centre, sequential Phase II and Phase III study that will evaluate the efficacy, safety, and PK of AZD0780 administered orally for up to 52 weeks in participants with elevated LDL-C. The study consist of 2 separate parts (Part A and Part B) approximately 60 participants will be randomised in Part A. There will be 2 cohorts in Part B (approximately 220 participants in Cohort 1 and 100 participants in Cohort 2).",
+            "detailedDescription": "The planned study includes 2 parts. Part A will be the Phase II study and aims to evaluate the PK, PD, safety, and tolerability of AZD0780. Part B will be the Phase III study and aims to evaluate the reduction of LDL-C as well as the safety and tolerability after oral administration of AZD0780 on background lipid-lowing therapy including moderate to high-intensity statins.\n\nFor Part A, approximately 60 participants who meet the eligibility criteria will be randomised. Part A will comprise 4 periods totalling up to 80 days.\n\nFor Part B, approximately 220 participants who meet the eligibility criteria will be randomised in Cohort 1, and approximately 100 participants who meet the eligibility criteria will be randomised in Cohort 2.\n\nCohort 1: participants are on a stable dose of LLTs, including moderate to high-intensity statins for≥ 28 days before screening.\n\nCohort 2: participants could be with moderate-intensity or without statins therapy (not due to statin intolerance) in background LLTs or not on any LLTs ."
+          },
+          "design": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2",
+              "PHASE3"
+            ],
+            "designInfo": {
+              "allocation": "RANDOMIZED",
+              "interventionModel": "PARALLEL",
+              "primaryPurpose": "TREATMENT",
+              "maskingInfo": {
+                "masking": "TRIPLE",
+                "whoMasked": [
+                  "PARTICIPANT",
+                  "CARE_PROVIDER",
+                  "INVESTIGATOR"
+                ]
+              }
+            },
+            "enrollmentInfo": {
+              "count": 432,
+              "type": "ACTUAL"
+            }
+          },
+          "arms_and_interventions": {
+            "armGroups": [
+              {
+                "label": "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                "type": "EXPERIMENTAL",
+                "description": "* Participants will receive Rosuvastatin Dose 1 QD for minimum 21 days (up to 28 days)\n* Then receive AZD0780 QD as add on for next 28 days (Part A)",
+                "interventionNames": [
+                  "Drug: Rosuvastatin Dose 1",
+                  "Drug: AZD0780"
+                ]
+              },
+              {
+                "label": "Placebo +Rosuvastatin Dose 1 (Part A)",
+                "type": "PLACEBO_COMPARATOR",
+                "description": "* Participants will receive Rosuvastatin Dose 1 QD for minimum 21 days (up to 28 days)\n* Then receive Placebo QD as add on for next 28 days (Part A)",
+                "interventionNames": [
+                  "Drug: Placebo",
+                  "Drug: Rosuvastatin Dose 1"
+                ]
+              },
+              {
+                "label": "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                "type": "EXPERIMENTAL",
+                "description": "* Participants will receive Rosuvastatin Dose 2 QD for minimum 21 days (up to 28 days)\n* Then receive AZD0780 QD as add on for next for 28 days (Part A)",
+                "interventionNames": [
+                  "Drug: Rosuvastatin dose 2",
+                  "Drug: AZD0780"
+                ]
+              },
+              {
+                "label": "Placebo + Rosuvastatin Dose 2 (Part A)",
+                "type": "PLACEBO_COMPARATOR",
+                "description": "* Participants will receive Rosuvastatin Dose 2 QD for minimum 21 days (up to 28 days)\n* Then receive Placebo QD as add on for 28 days (Part A)",
+                "interventionNames": [
+                  "Drug: Placebo",
+                  "Drug: Rosuvastatin dose 2"
+                ]
+              },
+              {
+                "label": "AZD0780 (Part B Cohort 1)",
+                "type": "EXPERIMENTAL",
+                "description": "• Participate will receive AZD0780 QD for 52 weeks (Part B Cohort 1)",
+                "interventionNames": [
+                  "Drug: AZD0780"
+                ]
+              },
+              {
+                "label": "Placebo (Part B Cohort 1)",
+                "type": "PLACEBO_COMPARATOR",
+                "description": "• Participate will receive Placebo QD for 52 weeks (Part B Cohort 1)",
+                "interventionNames": [
+                  "Drug: Placebo"
+                ]
+              },
+              {
+                "label": "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)",
+                "type": "EXPERIMENTAL",
+                "description": "* Participate receive Rosuvastatin Dose 1 for 28 days.\n* Then receive AZD0780 QD as add on for 12 weeks (Part B Cohort 2)",
+                "interventionNames": [
+                  "Drug: Rosuvastatin Dose 1",
+                  "Drug: AZD0780"
+                ]
+              },
+              {
+                "label": "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)",
+                "type": "PLACEBO_COMPARATOR",
+                "description": "* Participate receive Rosuvastatin Dose 1 for 28 days.\n* Then receive Placebo QD as add on for 12 weeks (Part B Cohort 2)",
+                "interventionNames": [
+                  "Drug: Placebo",
+                  "Drug: Rosuvastatin Dose 1"
+                ]
+              }
+            ],
+            "interventions": [
+              {
+                "type": "DRUG",
+                "name": "Placebo",
+                "description": "Administered orally as tablets",
+                "armGroupLabels": [
+                  "Placebo (Part B Cohort 1)",
+                  "Placebo + Rosuvastatin Dose 2 (Part A)",
+                  "Placebo +Rosuvastatin Dose 1 (Part A)",
+                  "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)"
+                ]
+              },
+              {
+                "type": "DRUG",
+                "name": "Rosuvastatin Dose 1",
+                "description": "Administered orally as tablets",
+                "armGroupLabels": [
+                  "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                  "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)",
+                  "Placebo +Rosuvastatin Dose 1 (Part A)",
+                  "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)"
+                ]
+              },
+              {
+                "type": "DRUG",
+                "name": "Rosuvastatin dose 2",
+                "description": "Administered orally as tablets",
+                "armGroupLabels": [
+                  "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                  "Placebo + Rosuvastatin Dose 2 (Part A)"
+                ]
+              },
+              {
+                "type": "DRUG",
+                "name": "AZD0780",
+                "description": "Administered orally as tablets",
+                "armGroupLabels": [
+                  "AZD0780 (Part B Cohort 1)",
+                  "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                  "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                  "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)"
+                ]
+              }
+            ]
+          },
+          "eligibility": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\nPART A\n\n1. Males, and females of non-childbearing potential, 18 to 55 years of age, at the time of signing the informed consent.\n2. Diagnosis of dyslipidaemia: and with fasting LDL-C ≥ 100 mg/dL (2.6 mmol/L) and \\< 190 mg/dL (4.9 mmol/L) at screening (Visit 1).\n3. Fasting triglycerides \\< 400 mg/dL (\\< 4.52 mmol/L) at screening (Visit 1).\n4. Not on any LLTs for ≥ 8 weeks prior to screening (Visit 1), except for a heart-healthy lifestyle.\n5. No planned LLTs using during study participation.\n6. Body mass index ≥ 18 and ≤35 kg/m\\^2 , weigh ≥50 kg and ≤120 kg.\n\nPART B\n\n1. Males, and females, ≥ 18 years of age, at the time of signing the informed consent.\n2. Meets one of the ASCVD status/risk categories and has a corresponding fasted LDL-C value at screening (Visit 1) .\n\n(1) Participants with clinical ASCVD, LDL-C ≥ 55 mg/dl (ultra-high risk) and ≥ 70 mg/dl (very high risk).\n\n(2) Participants without clinical ASCVD, at moderate to high risk for ASCVD at 10 years, LDL-C ≥ 100 mg/dl. ASCVD risk equivalents \\[diabetes mellitus,LDL-C ≥ 4.9 mmol/L or TC ≥ 7.2 mmol/L, HeFH, CKD (stage 3-5)\\] are also eligible.\n\n3\\. Fasting triglycerides \\< 400 mg/dL (\\< 4.52 mmol/L).\n\n4\\. Background LLTs:\n\nFor Cohort 1: on a stable dose of LLTs including medications and supplements ≥ 28 days before screening (Visit 1). , that typically include moderate to high-intensity statins for ≥ 28 days before screening (LLTs include medications \\[eg, statins, ezetimibe, niacin\\] and supplements \\[eg, omega-3 fatty acids\\] that can affect cholesterol levels).\n\n1. Participants intolerant to moderate or high intensity statins per the 2023 Chinese Guideline may be included if treated with a low intensity statin.\n2. Participants not on statins must have documented intolerance to at least two statins (including one at the lowest standard dose) or be on chronic medication contraindicating statin use.\n\nFor Cohort 2: Meet one of the following before screening (Visit 1):\n\n1. On a stable dose of LLTs including moderate statins .\n2. On a stable dose of LLTs without any statins.\n3. Not received treatment with any LLTs.\n\nExclusion Criteria:\n\nPART A\n\n1. Malignancy (except non-melanoma skin cancers, cervical in-situ carcinoma, breast ductal carcinoma in-situ, or Stage 1 prostate carcinoma) within the last 10 years.\n2. Recipient of any major organ transplant, eg, lung, liver, heart, bone marrow, renal.\n3. Homozygous familial hypercholesterolaemia, Know diagnosis of HeFH, LDL apheresis or plasma apheresis within 12 months prior to screening (Visit 1).\n4. QTcF \\> 450 ms; high degree atrioventricular-block grade II-III and sinus node dysfunction with significant sinus pause untreated with pacemaker; and cardiac tachyarrhythmias.\n5. A LDL-C reduction that is \\< 30% post rosuvastatin run-in period (Day -8).\n\nPART B\n\n1. Acute ischaemic ASCVD event within 7 days prior to screening (Visit 1).\n2. Any uncontrolled or serious disease.\n3. eGFR \\< 15 mL/min/1.73m2 using the CKD-EPI 2021 (age, sex) equation at screening (Visit 1).\n4. Uncontrolled type 2 diabetes mellitus, defined as HbA1c ≥ 9.5% at screening (Visit 1).\n5. Heart failure with New York Heart Association Class IV.\n6. Malignancy (except non-melanoma skin cancers, cervical in-situ carcinoma) within 5 years prior to screening (Visit 1).\n7. Severe concomitant non-CVD with risk of life expectancy \\< 2 years.\n8. Recipient of any major organ transplant, eg, lung, liver, heart, bone marrow, renal.\n9. Homozygous familial hypercholesterolaemia, LDL apheresis, or plasma apheresis within 12 months prior to screening or any other underlying known disease or condition that may interfere with interpretation of the clinical study results as judged by the Investigator.\n10. Uncontrolled hypertension defined as average sitting SBP \\> 160 mmHg or DBP \\> 110 mmHg at screening (Visit 1) or randomization despite antihypertensive therapy (based on the mean of the 3 consecutive readings).\n11. Any laboratory values with the following deviations at screening (Visit 1)\n\n    1. Any positive result on screening for hepatitis B or hepatitis C.\n    2. ALT \\> 3 × ULN.\n    3. AST \\> 3 × ULN.\n    4. TBL \\> 2 × ULN (except for participants with Gilberts syndrome, where TBL 3 × ULN is acceptable provided direct bilirubin \\< 1.5 × ULN)\n    5. Creatine kinase \\> 5 × ULN\n    6. Urine albumin-to-creatinine ratio ≥ 500 mg/g\n12. QTcF \\> 470 ms; high degree atrioventricular-block grade II-III and sinus node dysfunction with significant sinus pause untreated with pacemaker; and cardiac tachyarrhythmias.\n13. Current administration of PCSK9 inhibitor, siRNA or mAb (approved or investigational) at screening.\n14. Mipomersen or microsomal triglyceride transfer protein inhibitor (eg, lomitapide) use within 12 months prior to screening or planned ues during the study.\n15. Use of PCSK-9 inhibitors: evolocumab/alirocumab within 12 weeks, inclisiran within 18 months, tafolecimab, ebronucimab, ongericimab, and recaticimab within 3 to 6 months before screening or planned use during the study; or any other PCSK-9 inhibitor within 5 half-lives before screening or planned use during the study.\n16. Use of any lipid-lowing traditional Chinese medicine (expect Xuezhikang) within 8 weeks before screening.\n17. Use of gemfibrozil within one week before screening or planned use during the study.\n18. Receiving, or has received within 14 days of screening, medication with a black box warning for significant QT prolongation.",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "outcomes": {
+            "primaryOutcomes": [
+              {
+                "measure": "AZD0780 Concentrations in plasma (PART A)",
+                "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+              },
+              {
+                "measure": "AZD0780 PK Parameter: AUC0-t (PART A, intensive PK subgroup).",
+                "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+              },
+              {
+                "measure": "AZD0780 PK parameter: Cmax (PART A, intensive PK subgroup)",
+                "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+              },
+              {
+                "measure": "AZD0780 PK parameter: AUCtau (PART A, intensive PK sub group)",
+                "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+              },
+              {
+                "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks (PART B)",
+                "timeFrame": "From baseline to 12 weeks (PART B)"
+              }
+            ],
+            "secondaryOutcomes": [
+              {
+                "measure": "Relative change from baseline of LDL-C at Week 4 (PART A)",
+                "description": "To evaluate the effect of treatment with AZD0780 versus placebo on LDL-C at Week 4 (PART A)",
+                "timeFrame": "From baseline to Week 4 (PART A)"
+              },
+              {
+                "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B Cohort 2)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks in Cohort 2 (PART B)",
+                "timeFrame": "From baseline to 12 weeks (PART B Cohort 2)"
+              },
+              {
+                "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks in participants on background statin therapy at baseline (PART B)",
+                "timeFrame": "From baseline to 12 weeks (PART B)"
+              },
+              {
+                "measure": "Indicator for LDL-C < 70 mg/dL (< 1.8 mmol/L) at 12 weeks (PART B)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on the probability of LDL-C \\< 70 mg/dL at 12 weeks in participants with baseline LDL-C ≥ 70 mg/dL (PART B)",
+                "timeFrame": "From baseline to 12 weeks (PART B)"
+              },
+              {
+                "measure": "Indicator for LDL-C < 55 mg/dL (< 1.4 mmol/L) at 12 weeks (PART B)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on the probability of LDL-C \\< 55 mg/dL at 12 weeks (PART B)",
+                "timeFrame": "From baseline to 12 weeks (PART B)"
+              },
+              {
+                "measure": "Relative change in LDL-C from baseline to 28 weeks (PART B cohort 1)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 28 weeks in Cohort 1 (PART B cohort 1)",
+                "timeFrame": "From baseline to Week 28 (PART B cohort 1)"
+              },
+              {
+                "measure": "Relative change in LDL-C from baseline to 52 weeks (PART B cohort 1)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 52 weeks in Cohort 1 (PART B cohort 1)",
+                "timeFrame": "From baseline to Week 52 (PART B cohort 1)"
+              },
+              {
+                "measure": "Relative change in lipid panel from baseline to 12 weeks (PART B cohort 2)",
+                "description": "To compare the effect of treatment with AZD0780 versus placebo on lipid panel at 12 weeks (PART B cohort 2)",
+                "timeFrame": "From baseline to Week 12 (PART B cohort 2)"
+              }
+            ],
+            "otherOutcomes": [
+              {
+                "measure": "Number of participants with adverse events (PART A)",
+                "description": "To assess the safety and tolerability of AZD0780 following oral administration of multiple doses (PART A)",
+                "timeFrame": "From baseline up to Day 39 (PART A)"
+              },
+              {
+                "measure": "Number of participants with adverse events (PART B)",
+                "description": "To assess the safety and tolerability of AZD0780 versus placebo (PART B)",
+                "timeFrame": "Cohort 1: From baseline up to Day 375 (PART B) Cohort 2: From baseline up to Day 95 (PART B)"
+              }
+            ]
+          },
+          "has_results": false,
+          "participant_flow": null,
+          "baseline_characteristics": null,
+          "outcome_results": null,
+          "adverse_events": null,
+          "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+          "retrieved_at": "2026-12-03T07:01:48.106006+00:00",
+          "snapshot_file": "clinicaltrials_snapshot_20261203_070148_116001Z.json"
+        }
+      }
+    },
+    {
+      "source_id": "S002",
+      "source_type": "jRCT",
+      "source_url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2031250173",
+      "content": {
+        "candidate_key": "azd0780",
+        "molecule": "AZD0780",
+        "registry": "jRCT",
+        "registry_id": "jRCT2031250173",
+        "countries": [
+          "Japan"
+        ],
+        "conditions": [
+          "Dyslipidemia"
+        ],
+        "phases": [
+          "III"
+        ],
+        "role": "needs_review",
+        "verification": "indexed_registry",
+        "modality": "small_molecule",
+        "source_url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2031250173",
+        "event_date": "",
+        "event_type": "",
+        "sponsor": "",
+        "collection_method": "manual_import",
+        "intervention_type": ""
+      }
+    },
+    {
+      "source_id": "S003",
+      "source_type": "jRCT",
+      "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250182",
+      "content": {
+        "candidate_key": "azd0780",
+        "molecule": "AZD0780",
+        "registry": "jRCT",
+        "registry_id": "jRCT2031250182",
+        "countries": [
+          "Japan"
+        ],
+        "conditions": [
+          "Familial hypercholesterolemia"
+        ],
+        "phases": [
+          "III"
+        ],
+        "role": "needs_review",
+        "verification": "indexed_registry",
+        "modality": "small_molecule",
+        "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250182",
+        "event_date": "",
+        "event_type": "",
+        "sponsor": "",
+        "collection_method": "manual_import",
+        "intervention_type": ""
+      }
+    },
+    {
+      "source_id": "S004",
+      "source_type": "pubchem",
+      "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/154653847",
+      "content": {
+        "pubchem_cid": 154653847,
+        "formula": "C20H20F2N6O2",
+        "molecular_weight": "414.4",
+        "inchikey": "NCHUWRLOTSAFFN-KBPBESRZSA-N",
+        "smiles": "C1C[C@@H](C[C@H]1NC2=NC=C(C=C2)N3C=CC=CC3=O)NC4=NC=C(C=N4)OC(F)F",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/154653847"
+      }
+    },
+    {
+      "source_id": "S005",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42099491",
+      "content": {
+        "article_id": "42099491",
+        "pmid": "42099491",
+        "pmcid": "PMC13147265",
+        "doi": "10.1093/eurheartjsupp/suag035",
+        "title": "New frontiers in the treatment of hypercholesterolaemia: oral inhibition of PCSK9.",
+        "abstract": "PCSK9 inhibitors represent a cornerstone of lipid-lowering therapy; however, the need for cost containment and simplified routes of administration has stimulated the development of oral small molecules and peptidomimetics capable of modulating or blocking the PCSK9-LDL receptor (LDL-R) interaction, inhibiting PCSK9 mRNA transcription, or preventing lysosomal degradation of the LDL-R. Agents in advanced development include enlicitide (MK-0616) and laroprovstat (AZD0780), while DC371739, NNC0385-0434 (development currently suspended), and CVI-LM001 should also be considered. Enlicitide decanoate, owing to improved intestinal permeability, significantly reduces free PCSK9 (>90%) and LDL-cholesterol (C) (≈60%) in Phase I-II studies, with excellent tolerability. Phase III trials (CORALreef-Lipids and CORALreef-HeFH) have confirmed LDL-C reductions of 55-60%, along with favourable effects on non-HDL-C, apolipoprotein B (apoB), and Lipoprotein(a) Lp(a), comparable to those achieved with monoclonal antibodies. AZD0780 demonstrates dose-dependent reductions in LDL-C (up to 50%) and potential synergism with rosuvastatin, whereas NNC0385-0434-despite documenting significant decreases in LDL-C and Lp(a)-has been discontinued. DC371739 (a dual PCSK9/ANGPTL3 inhibitor) and CVI-LM001 (a transcriptional modulator) may represent additional therapeutic perspectives. Overall, oral PCSK9 inhibitors show consistent efficacy and favourable safety profiles, positioning them as next-generation lipid-lowering therapies, pending cardiovascular outcome data from ongoing studies.",
+        "journal": null,
+        "publication_date": "2026-03-11",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42099491"
+      }
+    },
+    {
+      "source_id": "S006",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/40167413",
+      "content": {
+        "article_id": "40167413",
+        "pmid": "40167413",
+        "pmcid": null,
+        "doi": "10.1016/j.jacc.2025.03.499",
+        "title": "An Oral PCSK9 Inhibitor for Treatment of Hypercholesterolemia: The PURSUIT Randomized Trial.",
+        "abstract": "<h4>Background</h4>Most patients at high-risk for cardiovascular events do not achieve lipid goals advocated by American College of Cardiology/American Heart Association (ACC/AHA) guidelines despite the wide availability of lipid-lowering therapy. AZD0780 is a novel, oral, small molecule inhibitor of proprotein convertase subtilisin/kexin type 9 (PCSK9) in development as a once-daily treatment for hypercholesterolemia.<h4>Objectives</h4>The phase 2 randomized, double-blind, placebo-controlled, multicenter PURSUIT trial evaluated the efficacy and safety of AZD0780 in patients with hypercholesterolemia already on background moderate-to-high-intensity statin treatment.<h4>Methods</h4>Eligible study patients had a fasting low-density lipoprotein cholesterol (LDL-C) level of ≥70 mg/dL (1.8 mmol/L) and <190 mg/dL (4.9 mmol/L), and triglycerides <400 mg/dL on stable dose of moderate- or high-intensity statins, as defined by ACC/AHA or local guidelines, with or without ezetimibe at baseline. The study randomized patients 1:1:1:1:1 to receive AZD0780 1, 3, 10, or 30 mg, or matching placebo, oral once daily, for 12 weeks. The primary efficacy endpoint was percent change of LDL-C from baseline to week 12. Safety and tolerability evaluations included the number of adverse events, vital signs, electrocardiograms, and laboratory assessments.<h4>Results</h4>In total, the study randomized 428 patients, of whom 426 started treatment. Patients were 52.1% male, with an average age of 62.4 ± 7.6 years. At week 12, compared with baseline, the placebo-corrected difference in least squares mean percent change of LDL-C for AZD0780 1, 3, 10, and 30 mg vs placebo was -35.3% (95% CI: -43.6% to -26.9%), -37.9% (95% CI:-46.3% to -29.5%), -45.2% (95% CI: -53.5% to -36.9%), and -50.7% (95% CI: -59.0% to -42.4%), respectively. Baseline statin use, moderate vs high intensity, did not alter AZD0780 efficacy. The proportion of patients reaching the ACC/AHA guideline LDL-C goal for high-risk patients increased in a dose-proportional manner. Adverse events compared similarly between the total AZD0780 treatment group (38.2%) and placebo (32.6%).<h4>Conclusions</h4>AZD0780 demonstrated robust, dose-dependent reductions in LDL-C with a favorable safety and tolerability profile supporting further development of this once daily, oral treatment. (A Study to Assess the Efficacy, Safety and Tolerability of Different Doses of AZD0780 in Patients With Dyslipidemia [PURSUIT]; NCT06173570).",
+        "journal": null,
+        "publication_date": "2025-03-31",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/40167413"
+      }
+    },
+    {
+      "source_id": "S007",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42269009",
+      "content": {
+        "article_id": "42269009",
+        "pmid": "42269009",
+        "pmcid": null,
+        "doi": "10.1097/crd.0000000000001357",
+        "title": "Meta-Analysis of Oral PCSK9 Inhibitors for Hypercholesterolemia in Adults: A Systematic Review and GRADE Assessment.",
+        "abstract": "Oral PCSK9 inhibitors are emerging once-daily therapies intended to simplify PCSK9 pathway inhibition, but trial-level evidence varies across agents, populations, and follow-up. We searched PubMed, Scopus, Web of Science, and Cochrane Central Register of Controlled Trials from inception to February 5, 2026 for double-blind randomized trials comparing oral PCSK9 inhibitors with placebo on background lipid-lowering therapy. Five trials (n = 4232) evaluating AZD0780, NNC0385-0434, MK-0616, and enlicitide were included. Compared with placebo, oral PCSK9 inhibitors significantly reduced low-density lipoprotein cholesterol (mean difference, -52.42 percentage points; 95% confidence interval, -62.84 to -42.00) and ApoB (mean difference, -43.03 percentage points; 95% confidence interval, -52.12 to -33.94), with consistent reductions in nonhigh-density lipoprotein cholesterol and total cholesterol. High-density lipoprotein cholesterol was not significantly changed. No significant differences were observed in discontinuation due to adverse events, any adverse events, serious adverse events, or treatment-related adverse events. Oral PCSK9 inhibitors provide substantial short-term reductions in atherogenic lipoproteins without an apparent excess of short-term adverse events; longer-term cardiovascular outcome trials are needed.",
+        "journal": null,
+        "publication_date": "2026-06-10",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42269009"
+      }
+    },
+    {
+      "source_id": "S008",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42131889",
+      "content": {
+        "article_id": "42131889",
+        "pmid": "42131889",
+        "pmcid": null,
+        "doi": "10.1080/13543776.2026.2674748",
+        "title": "PCSK9 inhibitors: an updated patent review 2024-2025.",
+        "abstract": "<h4>Introduction</h4>Proprotein convertase subtilisin/kexin 9 (PCSK9) modulates the circulating levels of low-density lipoprotein cholesterol (LDL-C). Consequently, PCSK9 inhibition, at any level, from the mRNA transcription to the final interaction with LDL-R, through suitable ligands, has been established as a corroborated therapeutic strategy for fighting hypercholesterolemia, preventing the risks of cardiovascular diseases.<h4>Area covered</h4>Patent literature published between 2024 and 2025 in the Espacenet database, an international repository containing more than 150 million documents from over 100 patent‑granting authorities, focusing on disclosures claiming novel compounds designed to bind and inhibit the PCSK9 protein.<h4>Expert opinion</h4>The clinical development of small-molecule PCSK9 inhibitors, such as MK-0616 (enlicitide) and AZD0780 (laroprovstat), demonstrates that PCSK9 is still a drug target of great interest for both academic and pharmaceutical companies. Numerous patents deposited in the last two years cover compounds that are structurally related to previously deposited general structures as well as newly developed scaffolds that include quinolines and isoquinolines, peptides, pyridine, and benzothiazole derivatives. However, with mAbs and siRNAs dominating the market, small molecules are required to prove superior cost-efficiency, combination value, and cardiovascular advantages that extend beyond LDL-C reduction.",
+        "journal": null,
+        "publication_date": "2026-05-21",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42131889"
+      }
+    },
+    {
+      "source_id": "S009",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/43116178",
+      "content": {
+        "article_id": "43116178",
+        "pmid": "43116178",
+        "pmcid": null,
+        "doi": "10.3389/fphar.2026.1904883",
+        "title": "Updated evidence for oral PCSK9 inhibitors: a drug-specific, GRADE-assessed systematic review and meta-analysis of phase 3 enlicitide trials.",
+        "abstract": "<h4>Introduction</h4>Oral proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors are an emerging class of lipid-lowering therapies that may improve adherence and accessibility compared with injectable agents.<h4>Methods</h4>We systematically searched PubMed, Scopus, and Embase from inception to March 2026 for randomized controlled trials evaluating oral PCSK9 inhibitors (enlicitide, NNC0385-0434, AZD0780) in adults with hypercholesterolaemia. The primary outcome was the percentage change in low-density lipoprotein cholesterol (LDL-C). Secondary outcomes included any adverse events, serious adverse events, and discontinuation due to adverse events. Pooled estimates were calculated using random-effects models. Heterogeneity was assessed with I2 statistics. Certainty of evidence was evaluated using the GRADE framework.<h4>Results</h4>Five trials comprising 4,065 participants were included. Oral PCSK9 inhibitors significantly reduced LDL-C compared with placebo (mean difference -58.37%, 95% CI -59.99 to -56.75; I2 = 0%). In drug-specific subgroup analysis, enlicitide (phase 3) showed a reduction of -58.57% (95% CI -60.30 to -56.84; I2 = 0%), while other agents (phase 2) showed a reduction of -56.88% (95% CI -63.13 to -50.64; I2 = 39.7%). There were no significant differences between treatment and placebo for any adverse events (RR 0.99, 95% CI 0.97-1.02), serious adverse events (RR 0.94, 95% CI 0.63-1.40), or discontinuation due to adverse events (RR 1.05, 95% CI 0.88-1.25). Certainty of evidence was high for LDL-C reduction, any adverse events, and discontinuation due to adverse events, and moderate for serious adverse events.<h4>Discussion</h4>Oral PCSK9 inhibitors provide substantial LDL-C reductions with a safety profile comparable to placebo. These agents represent a promising oral alternative to injectable PCSK9-targeted therapies, though long-term cardiovascular outcome trials are still needed.",
+        "journal": null,
+        "publication_date": "2026-11-16",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/43116178"
+      }
+    },
+    {
+      "source_id": "S010",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/41693400",
+      "content": {
+        "article_id": "41693400",
+        "pmid": "41693400",
+        "pmcid": null,
+        "doi": "10.1002/jcph.70162",
+        "title": "Pharmacokinetics, Disposition, and Biotransformation of Laroprovstat in Humans: In Vivo and In Vitro Evaluations.",
+        "abstract": "Laroprovstat (AZD0780) is a small-molecule, oral PCSK9 inhibitor being developed for hypercholesterolemia. In vitro experiments and a two-part clinical study were conducted to characterize laroprovstat routes of elimination, metabolism, and absolute oral bioavailability. Laroprovstat was incubated in human hepatic spheroids from two different donors with and without ketoconazole to examine metabolite formation. A clinical study was conducted in eight healthy male participants, whereby in Part 1 each subject received a single oral dose of 60 mg as tablets of laroprovstat with a 100-µg IV infusion of [<sup>14</sup>C]laroprovstat solution to determine absolute oral bioavailability. In Part 2, a single oral dose of 60-mg [<sup>14</sup>C]laroprovstat solution was administered for disposition and biotransformation characterization. Based on in vitro studies, CYP3A are the predominant enzymes involved in the oxidative metabolism of laroprovstat, accounting for approximately 90% of laroprovstat metabolism. From the clinical study, laroprovstat is highly orally bioavailable, 78.4%. Laroprovstat was extensively metabolized with most of the dose excreted as oxidative metabolites with some additional conjugation. Only 15% and 6% of the dose was eliminated as parent in the urine and feces, respectively. No major circulating metabolites were identified that require further safety assessment or in vitro evaluation of DDI potential, aligned with the analysis of metabolites in plasma after repeated administration of laroprovstat from the MAD study. Renal elimination of total radioactivity was 64%, compared to 26% in the feces. Laroprovstat does not undergo significant chiral interconversion. Laroprovstat was well tolerated with no new safety concerns. These studies successfully characterized the ADME properties of laroprovstat.",
+        "journal": null,
+        "publication_date": "2026-02-01",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/41693400"
+      }
+    },
+    {
+      "source_id": "S011",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/40304930",
+      "content": {
+        "article_id": "40304930",
+        "pmid": "40304930",
+        "pmcid": null,
+        "doi": "10.1007/s11883-025-01299-7",
+        "title": "Oral PCSK9 Inhibitors: Will They Work?",
+        "abstract": "<h4>Purpose of review</h4>Lowering low-density lipoprotein cholesterol (LDL-C) is a crucial step in reducing the risk of atherosclerotic cardiovascular disease. Inhibitors of proprotein convertase subtilisin/kexin type 9 (PCSK9), an important regulator of circulating LDL-C levels, represent a modern approach for the treatment of hypercholesterolaemia. Approved approaches targeting PCSK9 to date include injectable biologics. Here, we provide an overview of the current state of research on the development of oral PCSK9 inhibitors.<h4>Recent findings</h4>Several small molecules have been developed in recent years. Enlicitide decanoate (formerly known as MK-0616) has been shown to significantly reduce LDL-C levels by a maximum of 66% from baseline with a good safety and tolerability profile. Its formulation with sodium caprate enabled a higher bioavailability. Several clinical trials are currently underway to evaluate the efficacy and safety of this drug, including an outcome trial. AZD0780 is another oral small molecule that lowers LDL-C levels by 52% and can be administered on top of a statin. Several other small molecules with the potential to inhibit PCSK9 have been identified, some of which have stopped the development. Oral PCSK9 inhibitors are showing promising results in early studies. If the results of the outcome studies will be positive, we will have a safe, effective and easy-to-use oral therapy. Oral PCSK9 inhibitors could provide a convenient alternative to injectable PCSK9 inhibitors and result in a greater number of patients receiving an effective LDL-C-lowering therapy.",
+        "journal": null,
+        "publication_date": "2025-04-30",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/40304930"
+      }
+    },
+    {
+      "source_id": "S012",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/39802651",
+      "content": {
+        "article_id": "39802651",
+        "pmid": "39802651",
+        "pmcid": "PMC11722601",
+        "doi": "10.1016/j.athplu.2024.11.003",
+        "title": "Emerging oral therapeutic strategies for inhibiting PCSK9.",
+        "abstract": "Pharmacological inhibition of Proprotein Convertase Subtilisin/Kexin 9 (PCSK9) have been firmly established to be an effective approach to reduce low-density lipoprotein (LDL) cholesterol levels and cardiovascular events. Subcutaneous administration of monoclonal antibodies (evolocumab and alirocumab) every 2 or 4 weeks determined a 60 % reduction of LDL cholesterol levels, while the GalNac-siRNA anti PCSK9 (inclisiran) provided an effective lipid lowering activity (-50 %) after an initial subcutaneous dose, repeated after 3 months and followed by a maintenance dose every 6 months. Although these two approaches have the potentiality to bring the majority of patients at high and very-high cardiovascular risk to the appropriate LDL cholesterol targets, their cost and subcutaneous administration represent a strong limitation for their large-scale use. These problems could be overcome by the development of small chemical molecules anti PCSK9 as oral therapy for controlling hypercholesterolemia. In the present review, we summarized the pharmacological properties of oral anti PCSK9 molecules that are currently under clinical development (DC371739, CVI-LM001, and AZD0780), including the mimetic peptides enlicitide decanoate (MK-0616) and NNC0385-0434.",
+        "journal": null,
+        "publication_date": "2024-12-12",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/39802651"
+      }
+    },
+    {
+      "source_id": "S013",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/40542886",
+      "content": {
+        "article_id": "40542886",
+        "pmid": "40542886",
+        "pmcid": null,
+        "doi": "10.1007/s11883-025-01313-y",
+        "title": "Highlights of Cardiovascular Disease Prevention Studies Presented at the 2025 American College of Cardiology Conference.",
+        "abstract": "PURPOSE OF REVIEW: To highlight key late-breaking trials and observational studies in cardiovascular disease (CVD) prevention and management presented at the 2025 American College of Cardiology (ACC) Conference. RECENT FINDINGS: Key trials presented at the 2025 ACC Conference provide important insights into ASCVD prevention and management. Global data from over two million individuals affirmed that modifying five classic risk factors can prolong life by over a decade. The ALLEPRE trial showed a nurse-led prevention program reduced CV events by 30% post-ACS. A post-hoc analysis of the ESPRIT trial explored intensive blood pressure control in older adults with varying levels of frailty. Several novel RNA-based and oral pharmacologic agents—Solbinsiran, Lepodisiran, and AZD0780—demonstrated significant lipid-lowering efficacy. The SOUL trial demonstrated a 14% MACE reduction with oral semaglutide in patients with high-risk diabetes. WARRIOR found no added benefit of intensive therapy in women with INOCA. A case series from the Race Associated Cardiac Event Registry found that cardiac arrest mortality in long-distance runners has decreased by nearly 50% in the last two decades, highlighting improved emergency responses and defibrillation access. This year’s ACC findings emphasize global and scalable strategies to reduce cardiovascular risk—ranging from nurse-led care models and intensive blood pressure management to the emergence of novel lipid-lowering agents—marking a shift towards more effective and accessible CVD prevention.",
+        "journal": null,
+        "publication_date": "2025-06-21",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/40542886"
+      }
+    },
+    {
+      "source_id": "S014",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/41288928",
+      "content": {
+        "article_id": "41288928",
+        "pmid": "41288928",
+        "pmcid": "PMC12858574",
+        "doi": "10.1007/s12325-025-03418-x",
+        "title": "Lipid-Lowering Efficacy and Safety of Oral Proprotein Convertase Subtilisin/Kexin Type 9 Inhibitors: A Systematic Review and Meta-Analysis.",
+        "abstract": "<h4>Introduction</h4>Pharmacological inhibition of proprotein convertase subtilisin/kexin type 9 (PCSK9) is a well-established strategy for achieving substantial reductions in low-density lipoprotein cholesterol (LDL-C). Recently, novel oral PCSK9 inhibitors have emerged, providing new evidence regarding their lipid-lowering efficacy and safety.<h4>Methods</h4>This systematic review and meta-analysis was conducted in accordance with PRISMA guidelines. Randomized clinical trials evaluating oral PCSK9 inhibitors and reporting percentage changes in lipid parameters and/or adverse events were included. A qualitative synthesis was performed for all studies meeting predefined eligibility criteria, followed by a quantitative synthesis of studies with sufficient data for statistical pooling.<h4>Results</h4>Seven randomized clinical trials were included in the qualitative analysis, of which four were eligible for meta-analysis. Five oral PCSK9 inhibitors were identified. Three agents (MK-0616, AZD0780, and NNC0385-0434) contributed to the quantitative analysis, while two (DC371739 and CVI-LM001) were assessed descriptively. Compared with placebo, oral PCSK9 inhibitors significantly reduced LDL-C [mean difference (MD) - 55.7; 95% confidence interval (CI) - 59.3 to - 52.1; I<sup>2</sup> = 14%)] and apolipoprotein B (MD - 46.9; 95% CI - 54.6 to - 39.2; I<sup>2</sup> = 72.9%). They also lowered non-high-density lipoprotein cholestero (MD - 49.4; 95% CI - 57.4 to - 41.5; I<sup>2</sup> = 50.3%), triglycerides (MD - 13.2; 95% CI - 21.4 to - 5.0; I<sup>2</sup> = 0%), and lipoprotein(a) (MD - 24.9; 95% CI - 34.9 to - 15.0; I<sup>2</sup> = 77.6%). Across trials, no differences in safety outcomes were observed between oral PCSK9 inhibitors and placebo.<h4>Conclusion</h4>Oral PCSK9 inhibitors demonstrate lipid-lowering efficacy and safety comparable to that of currently approved injectable PCSK9 therapies. These findings support their potential as a convenient and effective alternative, although current evidence remains limited to early-phase studies.",
+        "journal": null,
+        "publication_date": "2025-11-25",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/41288928"
+      }
+    },
+    {
+      "source_id": "S015",
+      "source_type": "Europe PMC",
+      "source_url": "https://europepmc.org/article/MED/42137960",
+      "content": {
+        "article_id": "42137960",
+        "pmid": "42137960",
+        "pmcid": "PMC13286119",
+        "doi": "10.1161/circulationaha.125.075973",
+        "title": "Laroprovstat, the First Oral Small-Molecule PCSK9 Inhibitor for the Treatment of Hypercholesterolemia: Results From a Randomized, Single-Blind, Placebo-Controlled Phase 1 Trial in Treatment-Naïve Patients.",
+        "abstract": "<h4>Background</h4>Inhibition of proprotein convertase subtilisin/kexin type 9 (PCSK9) is an effective therapy for reducing low-density lipoprotein (LDL) cholesterol (LDL-C) in adults with hyperlipidemia, including heterozygous familial hypercholesterolemia, thereby lowering cardiovascular risk. Current PCSK9 inhibitors are injectable therapies; no oral small-molecule PCSK9 inhibitor has yet been approved.<h4>Methods</h4>Laroprovstat (AZD0780) is a novel small-molecule identified through structure-based design that binds to the PCSK9 C-terminal domain. The effects of laroprovstat on LDL receptor expression and LDL-C levels were assessed in vitro and in mice expressing human <i>PCSK9</i>. Safety, tolerability, and pharmacokinetic and pharmacodynamic properties of laroprovstat were assessed in healthy participants with LDL-C ≥70 and ≤190 mg/dL after single ascending doses. Laroprovstat was also assessed in participants with LDL-C ≥100 and ≤190 mg/dL at doses of 1 mg or 30 mg versus placebo administered once daily for 28 days after a rosuvastatin 20 mg run-in treatment period.<h4>Results</h4>Laroprovstat does not inhibit the PCSK9-LDL receptor interaction but stabilizes the PCSK9 C-terminal domain, preventing lysosomal trafficking and degradation of LDL receptor. Laroprovstat increased LDL receptor expression and reduced LDL-C levels in mice expressing human <i>PCSK9</i>. Laroprovstat displayed dose-proportional pharmacokinetics and a half-life suitable for once-daily dosing (≈40 hours). There was no clinically meaningful change in exposure when dosed with a high-fat meal compared with the fasted state (area under the plasma concentration-time curve<sub>inf</sub> and C<sub>max</sub> geometric mean reduction of 1.15 [90% CI, 1.11-1.19] and 1.06 [90% CI, 1.00-1.13], respectively). After a rosuvastatin 20 mg 3-week run-in treatment period, laroprovstat 1 and 30 mg reduced LDL-C by 29% (95% CI, 18%-38%) and 51% (95% CI, 44%-58%) compared with baseline. Combined rosuvastatin and laroprovstat treatment resulted in a total approximate reduction in LDL-C of 70% and 80% for laroprovstat 1 and 30 mg, respectively.<h4>Conclusions</h4>Laroprovstat was well tolerated with no safety findings of concern and may be dosed with or without food. In treatment-naïve participants with hypercholesterolemia, combined rosuvastatin 20 mg and laroprovstat 30 mg treatment led to an 80% LDL-C reduction, supporting further development of laroprovstat as the first oral small-molecule PCSK9 inhibitor in patients with hypercholesterolemia.<h4>Registration</h4>URL: https://www.clinicaltrials.gov; Unique identifier: NCT05384262.",
+        "journal": null,
+        "publication_date": "2026-05-15",
+        "source": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42137960"
+      }
+    }
+  ],
+  "ai_analysis": null,
+  "monitoring_period": null,
+  "screening_assessment": {
+    "candidate_key": "azd0780",
+    "molecule": "AZD0780",
+    "modality": "unknown",
+    "novelty_status": "novel_candidate",
+    "score": 74.78,
+    "coverage": 90,
+    "lower_bound": 67.3,
+    "upper_bound": 77.3,
+    "status": "shortlist",
+    "recommendation": "наблюдать",
+    "summary": "AZD0780 (ларопровстат) — оригинальная пероральная малая молекула AstraZeneca, ингибирующая PCSK9 через стабилизацию его C-концевого домена и предотвращение лизосомальной деградации LDL-рецептора. Это отличает её от инъекционных моноклональных антител и siRNA. Продукт находится в разработке для дислипидемии и гетерозиготной семейной гиперхолестеринемии; в ClinicalTrials.gov зарегистрировано последовательное исследование Phase 2/Phase 3 (NCT06834932) в Китае и Гонконге, отдельные исследования Phase 3 — в японском реестре jRCT. Клинические данные включают Phase 1 (дозозависимая ФК, T1/2 ~40 ч, отсутствие пищевого эффекта, снижение LDL-C до 80% в комбинации с розувастатином 20 мг) и рандомизированное двойное слепое плацебо-контролируемое исследование Phase 2 PURSUIT (n=428), где снижение LDL-C с поправкой на плацебо достигло -50.7% для 30 мг при переносимости, сопоставимой с плацебо. Независимые мета-анализы подтверждают выраженное снижение LDL-C и ApoB для класса. Ключевые пробелы — отсутствие результатов Phase 3 и данных по сердечно-сосудистым исходам, а также отсутствие прямых сравнений с инъекционными PCSK9-ингибиторами и с конкурирующим пероральным агентом enlicitide.",
+    "reason": "Рекомендовано углубленное досье. Необходима патентная, технологическая и экономическая экспертиза.",
+    "assessment": {
+      "novelty_status": "novel_candidate",
+      "novelty_reason": "AZD0780 (ларопровстат) — новый оригинальный малый молекулярный пероральный ингибитор PCSK9, разрабатываемый AstraZeneca; в источниках он описан как первый пероральный низкомолекулярный ингибитор PCSK9, ещё не одобренный ни в одной стране. Механизм отличается от моноклональных антител: препарат не блокирует взаимодействие PCSK9 с LDL-рецептором, а стабилизирует C-концевой домен PCSK9, предотвращая лизосомальную деградацию LDL-R. Подтверждена разработка как нового продукта (клинические исследования Phase 1/2/3, собственные данные ADME, собственный состав/структура PubChem CID 154653847), а не дженерика, биосимиляра или комбинации известных веществ.",
+      "novelty_source_ids": [
+        "S005",
+        "S008",
+        "S010",
+        "S011",
+        "S015",
+        "S004"
+      ],
+      "clinical_evidence": {
+        "score": 74,
+        "reason": "Есть рандомизированные контролируемые данные: Phase 2 PURSUIT (n=428, двойное слепое, плацебо-контроль, на фоне умеренных/высоких доз статинов) показала дозозависимое снижение LDL-C с поправкой на плацебо от -35.3% (1 мг) до -50.7% (30 мг) к 12 неделям, с сопоставимой частотой НЯ (38.2% против 32.6% на плацебо). Phase 1 (n=8 ADME-исследование и отдельное Phase 1 у пациентов, не получавших терапию) показала дозозависимую ФК с T1/2 ~40 ч, отсутствие клинически значимого влияния пищи и суммарное снижение LDL-C до ~80% при комбинации 30 мг ларопровстата с розувастатином 20 мг. Независимые мета-анализы пероральных ингибиторов PCSK9 подтверждают снижение LDL-C (~52-56 п.п.) и ApoB без избытка НЯ. Ограничение: отсутствуют результаты Phase 3 и данные по сердечно-сосудистым исходам, поэтому максимальный балл не присвоен.",
+        "source_ids": [
+          "S006",
+          "S015",
+          "S007",
+          "S014",
+          "S009",
+          "S010",
+          "S005"
+        ]
+      },
+      "novelty": {
+        "score": 82,
+        "reason": "Новизна относится к самому продукту: это оригинальная малая молекула с новым для класса пероральным путём введения и необычным механизмом (стабилизация C-концевого домена PCSK9, а не ингибирование взаимодействия PCSK9-LDL-R). Структура подтверждена в PubChem (CID 154653847), препарат имеет собственное непатентованное название (ларопровстат) и собственные данные ADME/метаболизма. Снижение балла связано с наличием близкого конкурента в том же классе (enlicitide/MK-0616), уже дошедшего до Phase 3 с опубликованными результатами, а также с тем, что подавляющая часть доказательств новизны основана на обзорах и патентном обзоре, а не на прямом сравнительном исследовании.",
+        "source_ids": [
+          "S005",
+          "S008",
+          "S010",
+          "S011",
+          "S015",
+          "S004"
+        ]
+      },
+      "unmet_need": {
+        "score": 82,
+        "reason": "Основание: значительная часть пациентов высокого и очень высокого риска не достигает целевых уровней LDL-C на фоне доступной липидснижающей терапии, включая статины. Существующие ингибиторы PCSK9 — инъекционные биологические препараты (эволокумаб, алирокумаб, инклисиран), что ограничивает их широкое применение из-за стоимости и подкожного введения; потребность в пероральной альтернативе прямо сформулирована в обзорах. Отдельная потребность — пациенты с гетерозиготной семейной гиперхолестеринемией и непереносимостью статинов в высоких дозах, для которых препарат изучается в японских реестровых исследованиях. Тяжесть заболевания (атеросклеротическая ССЗ) и ограничения текущей терапии делают потребность высокой.",
+        "source_ids": [
+          "S001",
+          "S003",
+          "S006",
+          "S011",
+          "S012",
+          "S015"
+        ]
+      },
+      "competitive_advantage": {
+        "score": 60,
+        "reason": "Заявленные преимущества: пероральный приём один раз в сутки, T1/2 ~40 ч, отсутствие клинически значимого влияния пищи, хорошая переносимость, аддитивное действие на фоне статина (суммарное снижение LDL-C до ~80% в Phase 1 при комбинации с розувастатином 20 мг), сохранение эффекта независимо от интенсивности статиновой терапии в PURSUIT. Это потенциально удобнее инъекционных PCSK9-ингибиторов. Однако прямых сравнительных исследований с инъекционными PCSK9-ингибиторами или с enlicitide нет; данные по сердечно-сосудистым исходам отсутствуют, а конкурент в классе (enlicitide) уже имеет результаты Phase 3. Преимущества пока не подтверждены на уровне исходов, поэтому балл умеренный.",
+        "source_ids": [
+          "S006",
+          "S015",
+          "S005",
+          "S011",
+          "S008"
+        ]
+      },
+      "event_significance": {
+        "score": null,
+        "reason": "Период мониторинга не задан (null), поэтому значимость датированных событий в рамках периода не оценивается. Единственное датированное событие в источниках — обновление записи реестра ClinicalTrials.gov NCT06834932 от 2026-11-13 (trial_record_updated); такое обновление само по себе не является новым клиническим результатом. Прочие источники (jRCT) не содержат даты события.",
+        "source_ids": [
+          "S001",
+          "S002",
+          "S003"
+        ]
+      },
+      "commercial_potential": {
+        "score": 70,
+        "reason": "Коммерческая привлекательность подтверждается косвенными, но конкретными признаками: продукт продвигается фармацевтической компанией AstraZeneca в программу Phase 3 сразу в нескольких регионах (Китай, Гонконг, Япония), включая отдельное исследование при семейной гиперхолестеринемии; заявлена пероральная форма с высокой биодоступностью 78.4% и удобным режимом один раз в сутки; обзоры и мета-анализы описывают пероральные ингибиторы PCSK9 как значимый новый сегмент липидснижающей терапии с потенциалом расширения охвата пациентов за счёт отказа от инъекций. Размер рынка, цены и затраты в источниках не приводятся, поэтому они не оценивались.",
+        "source_ids": [
+          "S001",
+          "S002",
+          "S003",
+          "S010",
+          "S011",
+          "S007",
+          "S014"
+        ]
+      },
+      "summary": "AZD0780 (ларопровстат) — оригинальная пероральная малая молекула AstraZeneca, ингибирующая PCSK9 через стабилизацию его C-концевого домена и предотвращение лизосомальной деградации LDL-рецептора. Это отличает её от инъекционных моноклональных антител и siRNA. Продукт находится в разработке для дислипидемии и гетерозиготной семейной гиперхолестеринемии; в ClinicalTrials.gov зарегистрировано последовательное исследование Phase 2/Phase 3 (NCT06834932) в Китае и Гонконге, отдельные исследования Phase 3 — в японском реестре jRCT. Клинические данные включают Phase 1 (дозозависимая ФК, T1/2 ~40 ч, отсутствие пищевого эффекта, снижение LDL-C до 80% в комбинации с розувастатином 20 мг) и рандомизированное двойное слепое плацебо-контролируемое исследование Phase 2 PURSUIT (n=428), где снижение LDL-C с поправкой на плацебо достигло -50.7% для 30 мг при переносимости, сопоставимой с плацебо. Независимые мета-анализы подтверждают выраженное снижение LDL-C и ApoB для класса. Ключевые пробелы — отсутствие результатов Phase 3 и данных по сердечно-сосудистым исходам, а также отсутствие прямых сравнений с инъекционными PCSK9-ингибиторами и с конкурирующим пероральным агентом enlicitide.",
+      "strengths": [
+        "Оригинальный продукт: первая малая молекула с пероральным механизмом ингибирования PCSK9 через стабилизацию C-концевого домена с подтверждённой структурой (PubChem CID 154653847)",
+        "Сильные данные Phase 2: рандомизированное двойное слепое плацебо-контролируемое исследование PURSUIT (n=428) с дозозависимым снижением LDL-C до -50.7% и безопасностью на уровне плацебо (S006)",
+        "Подтверждённая суммарная эффективность с розувастатином (снижение LDL-C до ~80%) и дозозависимая ФК с T1/2 ~40 ч, пригодной для приёма 1 раз в сутки (S015, S010)",
+        "Высокая пероральная биодоступность (78.4%) и отсутствие клинически значимого влияния пищи, что упрощает применение (S010, S015)",
+        "Поддержка класса независимыми систематическими обзорами и мета-анализами (S007, S009, S014) и признание как одного из лидеров направления (S005, S011, S013)",
+        "Программа Phase 3 запущена сразу в нескольких регионах, включая отдельное исследование при семейной гиперхолестеринемии (S001, S002, S003)"
+      ],
+      "risks": [
+        "Отсутствуют результаты Phase 3 и данные по сердечно-сосудистым исходам; польза на уровне MACE не доказана (S007, S014)",
+        "Высокая конкуренция внутри класса: enlicitide (MK-0616) уже имеет результаты Phase 3, что создаёт риск утраты первенства (S005, S009)",
+        "Отсутствуют прямые сравнительные исследования с инъекционными PCSK9-ингибиторами, поэтому преимущество в приверженности остаётся предположением (S011, S012)",
+        "Метаболизм преимущественно через CYP3A (~90%), что создаёт теоретический потенциал лекарственных взаимодействий (S010)",
+        "Большая часть доказательств новизны и позиционирования получена из обзоров и патентного обзора, а не из собственных сравнительных исследований (S008, S012)",
+        "Данные по японским реестровым исследованиям содержат минимум информации (нет спонсора, дат и результатов), статус role = needs_review (S002, S003)"
+      ],
+      "missing_data": [
+        "Результаты Phase 3 (LDL-C на 52 неделях, доля достигших целевых уровней) отсутствуют",
+        "Данные по сердечно-сосудистым исходам и долгосрочной безопасности отсутствуют",
+        "Нет прямых сравнительных исследований с инъекционными PCSK9-ингибиторами или с enlicitide",
+        "Не указаны точные дозировки и режим для регистрационного применения",
+        "Не раскрыты данные по безопасности в подгруппах с непереносимостью статинов и при семейной гиперхолестеринемии",
+        "Нет данных о сроках и статусе регуляторных заявок",
+        "Не указана информация о модальности для NCT06834932 (modality = unknown в источнике)",
+        "Отсутствуют сведения о патентной защите, ценах и затратах (не оценивались намеренно)"
+      ],
+      "next_step": "Провести углубленное аналитическое досье с фокусом на: (1) мониторинг первичных результатов Phase 3 (NCT06834932, ожидаемое завершение — февраль 2027) и японских исследований jRCT2031250173 и jRCT2031250182; (2) отслеживание публикаций по сердечно-сосудистым исходам; (3) прямое сравнение с enlicitide (MK-0616) по срокам разработки, данным Phase 3 и профилю безопасности; (4) уточнение данных по японским реестровым записям, у которых не подтверждены спонсор и статус; (5) проверку патентного ландшафта и регуляторного пути в Китае, Гонконге и Японии.",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "generated_at": "2026-12-03T08:17:37.107134+00:00",
+      "token_usage": {
+        "completion_tokens": 4577,
+        "prompt_tokens": 13702,
+        "total_tokens": 18279,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1360,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 13696,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "cost_rub": 0.4768529323,
+        "cost": 0.4768529323
+      },
+      "screening_source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S014",
+        "S015"
+      ]
+    },
+    "score_details": [
+      {
+        "criterion": "clinical_evidence",
+        "name": "Клиническая доказательность",
+        "weight": 25,
+        "score": 74,
+        "reason": "Есть рандомизированные контролируемые данные: Phase 2 PURSUIT (n=428, двойное слепое, плацебо-контроль, на фоне умеренных/высоких доз статинов) показала дозозависимое снижение LDL-C с поправкой на плацебо от -35.3% (1 мг) до -50.7% (30 мг) к 12 неделям, с сопоставимой частотой НЯ (38.2% против 32.6% на плацебо). Phase 1 (n=8 ADME-исследование и отдельное Phase 1 у пациентов, не получавших терапию) показала дозозависимую ФК с T1/2 ~40 ч, отсутствие клинически значимого влияния пищи и суммарное снижение LDL-C до ~80% при комбинации 30 мг ларопровстата с розувастатином 20 мг. Независимые мета-анализы пероральных ингибиторов PCSK9 подтверждают снижение LDL-C (~52-56 п.п.) и ApoB без избытка НЯ. Ограничение: отсутствуют результаты Phase 3 и данные по сердечно-сосудистым исходам, поэтому максимальный балл не присвоен.",
+        "source_ids": [
+          "S006",
+          "S015",
+          "S007",
+          "S014",
+          "S009",
+          "S010",
+          "S005"
+        ]
+      },
+      {
+        "criterion": "novelty",
+        "name": "Новизна продукта",
+        "weight": 20,
+        "score": 82,
+        "reason": "Новизна относится к самому продукту: это оригинальная малая молекула с новым для класса пероральным путём введения и необычным механизмом (стабилизация C-концевого домена PCSK9, а не ингибирование взаимодействия PCSK9-LDL-R). Структура подтверждена в PubChem (CID 154653847), препарат имеет собственное непатентованное название (ларопровстат) и собственные данные ADME/метаболизма. Снижение балла связано с наличием близкого конкурента в том же классе (enlicitide/MK-0616), уже дошедшего до Phase 3 с опубликованными результатами, а также с тем, что подавляющая часть доказательств новизны основана на обзорах и патентном обзоре, а не на прямом сравнительном исследовании.",
+        "source_ids": [
+          "S005",
+          "S008",
+          "S010",
+          "S011",
+          "S015",
+          "S004"
+        ]
+      },
+      {
+        "criterion": "unmet_need",
+        "name": "Неудовлетворённая медицинская потребность",
+        "weight": 20,
+        "score": 82,
+        "reason": "Основание: значительная часть пациентов высокого и очень высокого риска не достигает целевых уровней LDL-C на фоне доступной липидснижающей терапии, включая статины. Существующие ингибиторы PCSK9 — инъекционные биологические препараты (эволокумаб, алирокумаб, инклисиран), что ограничивает их широкое применение из-за стоимости и подкожного введения; потребность в пероральной альтернативе прямо сформулирована в обзорах. Отдельная потребность — пациенты с гетерозиготной семейной гиперхолестеринемией и непереносимостью статинов в высоких дозах, для которых препарат изучается в японских реестровых исследованиях. Тяжесть заболевания (атеросклеротическая ССЗ) и ограничения текущей терапии делают потребность высокой.",
+        "source_ids": [
+          "S001",
+          "S003",
+          "S006",
+          "S011",
+          "S012",
+          "S015"
+        ]
+      },
+      {
+        "criterion": "competitive_advantage",
+        "name": "Конкурентные преимущества",
+        "weight": 15,
+        "score": 60,
+        "reason": "Заявленные преимущества: пероральный приём один раз в сутки, T1/2 ~40 ч, отсутствие клинически значимого влияния пищи, хорошая переносимость, аддитивное действие на фоне статина (суммарное снижение LDL-C до ~80% в Phase 1 при комбинации с розувастатином 20 мг), сохранение эффекта независимо от интенсивности статиновой терапии в PURSUIT. Это потенциально удобнее инъекционных PCSK9-ингибиторов. Однако прямых сравнительных исследований с инъекционными PCSK9-ингибиторами или с enlicitide нет; данные по сердечно-сосудистым исходам отсутствуют, а конкурент в классе (enlicitide) уже имеет результаты Phase 3. Преимущества пока не подтверждены на уровне исходов, поэтому балл умеренный.",
+        "source_ids": [
+          "S006",
+          "S015",
+          "S005",
+          "S011",
+          "S008"
+        ]
+      },
+      {
+        "criterion": "event_significance",
+        "name": "Значимость недавних событий",
+        "weight": 10,
+        "score": null,
+        "reason": "Период мониторинга не задан (null), поэтому значимость датированных событий в рамках периода не оценивается. Единственное датированное событие в источниках — обновление записи реестра ClinicalTrials.gov NCT06834932 от 2026-11-13 (trial_record_updated); такое обновление само по себе не является новым клиническим результатом. Прочие источники (jRCT) не содержат даты события.",
+        "source_ids": [
+          "S001",
+          "S002",
+          "S003"
+        ]
+      },
+      {
+        "criterion": "commercial_potential",
+        "name": "Коммерческий потенциал",
+        "weight": 10,
+        "score": 70,
+        "reason": "Коммерческая привлекательность подтверждается косвенными, но конкретными признаками: продукт продвигается фармацевтической компанией AstraZeneca в программу Phase 3 сразу в нескольких регионах (Китай, Гонконг, Япония), включая отдельное исследование при семейной гиперхолестеринемии; заявлена пероральная форма с высокой биодоступностью 78.4% и удобным режимом один раз в сутки; обзоры и мета-анализы описывают пероральные ингибиторы PCSK9 как значимый новый сегмент липидснижающей терапии с потенциалом расширения охвата пациентов за счёт отказа от инъекций. Размер рынка, цены и затраты в источниках не приводятся, поэтому они не оценивались.",
+        "source_ids": [
+          "S001",
+          "S002",
+          "S003",
+          "S010",
+          "S011",
+          "S007",
+          "S014"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "S001",
+        "source_type": "ClinicalTrials.gov",
+        "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+        "content": {
+          "candidate_key": "azd0780",
+          "molecule": "AZD0780",
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT06834932",
+          "countries": [
+            "China",
+            "Hong Kong"
+          ],
+          "conditions": [
+            "Dyslipidaemia"
+          ],
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "role": "experimental",
+          "verification": "registry_api",
+          "modality": "unknown",
+          "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+          "event_date": "2026-11-13",
+          "event_type": "trial_record_updated",
+          "sponsor": "AstraZeneca",
+          "collection_method": "REST API",
+          "intervention_type": "",
+          "trial_details": {
+            "nct_id": "NCT06834932",
+            "title": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of AZD0780 in Participants With Dyslipidaemia",
+            "status": {
+              "statusVerifiedDate": "2026-11",
+              "overallStatus": "ACTIVE_NOT_RECRUITING",
+              "expandedAccessInfo": {
+                "hasExpandedAccess": false
+              },
+              "startDateStruct": {
+                "date": "2024-12-06",
+                "type": "ACTUAL"
+              },
+              "primaryCompletionDateStruct": {
+                "date": "2027-02-22",
+                "type": "ESTIMATED"
+              },
+              "completionDateStruct": {
+                "date": "2027-02-22",
+                "type": "ESTIMATED"
+              },
+              "studyFirstSubmitDate": "2024-12-02",
+              "studyFirstSubmitQcDate": "2025-02-18",
+              "studyFirstPostDateStruct": {
+                "date": "2025-02-19",
+                "type": "ACTUAL"
+              },
+              "lastUpdateSubmitDate": "2026-11-12",
+              "lastUpdatePostDateStruct": {
+                "date": "2026-11-13",
+                "type": "ACTUAL"
+              }
+            },
+            "description": {
+              "briefSummary": "This is a randomised, double-blind, placebo-controlled, multi-centre, sequential Phase II and Phase III study that will evaluate the efficacy, safety, and PK of AZD0780 administered orally for up to 52 weeks in participants with elevated LDL-C. The study consist of 2 separate parts (Part A and Part B) approximately 60 participants will be randomised in Part A. There will be 2 cohorts in Part B (approximately 220 participants in Cohort 1 and 100 participants in Cohort 2).",
+              "detailedDescription": "The planned study includes 2 parts. Part A will be the Phase II study and aims to evaluate the PK, PD, safety, and tolerability of AZD0780. Part B will be the Phase III study and aims to evaluate the reduction of LDL-C as well as the safety and tolerability after oral administration of AZD0780 on background lipid-lowing therapy including moderate to high-intensity statins.\n\nFor Part A, approximately 60 participants who meet the eligibility criteria will be randomised. Part A will comprise 4 periods totalling up to 80 days.\n\nFor Part B, approximately 220 participants who meet the eligibility criteria will be randomised in Cohort 1, and approximately 100 participants who meet the eligibility criteria will be randomised in Cohort 2.\n\nCohort 1: participants are on a stable dose of LLTs, including moderate to high-intensity statins for≥ 28 days before screening.\n\nCohort 2: participants could be with moderate-intensity or without statins therapy (not due to statin intolerance) in background LLTs or not on any LLTs ."
+            },
+            "design": {
+              "studyType": "INTERVENTIONAL",
+              "phases": [
+                "PHASE2",
+                "PHASE3"
+              ],
+              "designInfo": {
+                "allocation": "RANDOMIZED",
+                "interventionModel": "PARALLEL",
+                "primaryPurpose": "TREATMENT",
+                "maskingInfo": {
+                  "masking": "TRIPLE",
+                  "whoMasked": [
+                    "PARTICIPANT",
+                    "CARE_PROVIDER",
+                    "INVESTIGATOR"
+                  ]
+                }
+              },
+              "enrollmentInfo": {
+                "count": 432,
+                "type": "ACTUAL"
+              }
+            },
+            "arms_and_interventions": {
+              "armGroups": [
+                {
+                  "label": "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                  "type": "EXPERIMENTAL",
+                  "description": "* Participants will receive Rosuvastatin Dose 1 QD for minimum 21 days (up to 28 days)\n* Then receive AZD0780 QD as add on for next 28 days (Part A)",
+                  "interventionNames": [
+                    "Drug: Rosuvastatin Dose 1",
+                    "Drug: AZD0780"
+                  ]
+                },
+                {
+                  "label": "Placebo +Rosuvastatin Dose 1 (Part A)",
+                  "type": "PLACEBO_COMPARATOR",
+                  "description": "* Participants will receive Rosuvastatin Dose 1 QD for minimum 21 days (up to 28 days)\n* Then receive Placebo QD as add on for next 28 days (Part A)",
+                  "interventionNames": [
+                    "Drug: Placebo",
+                    "Drug: Rosuvastatin Dose 1"
+                  ]
+                },
+                {
+                  "label": "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                  "type": "EXPERIMENTAL",
+                  "description": "* Participants will receive Rosuvastatin Dose 2 QD for minimum 21 days (up to 28 days)\n* Then receive AZD0780 QD as add on for next for 28 days (Part A)",
+                  "interventionNames": [
+                    "Drug: Rosuvastatin dose 2",
+                    "Drug: AZD0780"
+                  ]
+                },
+                {
+                  "label": "Placebo + Rosuvastatin Dose 2 (Part A)",
+                  "type": "PLACEBO_COMPARATOR",
+                  "description": "* Participants will receive Rosuvastatin Dose 2 QD for minimum 21 days (up to 28 days)\n* Then receive Placebo QD as add on for 28 days (Part A)",
+                  "interventionNames": [
+                    "Drug: Placebo",
+                    "Drug: Rosuvastatin dose 2"
+                  ]
+                },
+                {
+                  "label": "AZD0780 (Part B Cohort 1)",
+                  "type": "EXPERIMENTAL",
+                  "description": "• Participate will receive AZD0780 QD for 52 weeks (Part B Cohort 1)",
+                  "interventionNames": [
+                    "Drug: AZD0780"
+                  ]
+                },
+                {
+                  "label": "Placebo (Part B Cohort 1)",
+                  "type": "PLACEBO_COMPARATOR",
+                  "description": "• Participate will receive Placebo QD for 52 weeks (Part B Cohort 1)",
+                  "interventionNames": [
+                    "Drug: Placebo"
+                  ]
+                },
+                {
+                  "label": "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)",
+                  "type": "EXPERIMENTAL",
+                  "description": "* Participate receive Rosuvastatin Dose 1 for 28 days.\n* Then receive AZD0780 QD as add on for 12 weeks (Part B Cohort 2)",
+                  "interventionNames": [
+                    "Drug: Rosuvastatin Dose 1",
+                    "Drug: AZD0780"
+                  ]
+                },
+                {
+                  "label": "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)",
+                  "type": "PLACEBO_COMPARATOR",
+                  "description": "* Participate receive Rosuvastatin Dose 1 for 28 days.\n* Then receive Placebo QD as add on for 12 weeks (Part B Cohort 2)",
+                  "interventionNames": [
+                    "Drug: Placebo",
+                    "Drug: Rosuvastatin Dose 1"
+                  ]
+                }
+              ],
+              "interventions": [
+                {
+                  "type": "DRUG",
+                  "name": "Placebo",
+                  "description": "Administered orally as tablets",
+                  "armGroupLabels": [
+                    "Placebo (Part B Cohort 1)",
+                    "Placebo + Rosuvastatin Dose 2 (Part A)",
+                    "Placebo +Rosuvastatin Dose 1 (Part A)",
+                    "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)"
+                  ]
+                },
+                {
+                  "type": "DRUG",
+                  "name": "Rosuvastatin Dose 1",
+                  "description": "Administered orally as tablets",
+                  "armGroupLabels": [
+                    "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                    "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)",
+                    "Placebo +Rosuvastatin Dose 1 (Part A)",
+                    "Placebo+Rosuvastation Dose 1 (Part B Cohort 2)"
+                  ]
+                },
+                {
+                  "type": "DRUG",
+                  "name": "Rosuvastatin dose 2",
+                  "description": "Administered orally as tablets",
+                  "armGroupLabels": [
+                    "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                    "Placebo + Rosuvastatin Dose 2 (Part A)"
+                  ]
+                },
+                {
+                  "type": "DRUG",
+                  "name": "AZD0780",
+                  "description": "Administered orally as tablets",
+                  "armGroupLabels": [
+                    "AZD0780 (Part B Cohort 1)",
+                    "AZD0780 +Rosuvastatin Dose 1 (Part A)",
+                    "AZD0780 +Rosuvastatin Dose 2 (Part A)",
+                    "AZD0780+Rosuvastatin Dose 1 (Part B Cohort 2)"
+                  ]
+                }
+              ]
+            },
+            "eligibility": {
+              "eligibilityCriteria": "Inclusion Criteria:\n\nPART A\n\n1. Males, and females of non-childbearing potential, 18 to 55 years of age, at the time of signing the informed consent.\n2. Diagnosis of dyslipidaemia: and with fasting LDL-C ≥ 100 mg/dL (2.6 mmol/L) and \\< 190 mg/dL (4.9 mmol/L) at screening (Visit 1).\n3. Fasting triglycerides \\< 400 mg/dL (\\< 4.52 mmol/L) at screening (Visit 1).\n4. Not on any LLTs for ≥ 8 weeks prior to screening (Visit 1), except for a heart-healthy lifestyle.\n5. No planned LLTs using during study participation.\n6. Body mass index ≥ 18 and ≤35 kg/m\\^2 , weigh ≥50 kg and ≤120 kg.\n\nPART B\n\n1. Males, and females, ≥ 18 years of age, at the time of signing the informed consent.\n2. Meets one of the ASCVD status/risk categories and has a corresponding fasted LDL-C value at screening (Visit 1) .\n\n(1) Participants with clinical ASCVD, LDL-C ≥ 55 mg/dl (ultra-high risk) and ≥ 70 mg/dl (very high risk).\n\n(2) Participants without clinical ASCVD, at moderate to high risk for ASCVD at 10 years, LDL-C ≥ 100 mg/dl. ASCVD risk equivalents \\[diabetes mellitus,LDL-C ≥ 4.9 mmol/L or TC ≥ 7.2 mmol/L, HeFH, CKD (stage 3-5)\\] are also eligible.\n\n3\\. Fasting triglycerides \\< 400 mg/dL (\\< 4.52 mmol/L).\n\n4\\. Background LLTs:\n\nFor Cohort 1: on a stable dose of LLTs including medications and supplements ≥ 28 days before screening (Visit 1). , that typically include moderate to high-intensity statins for ≥ 28 days before screening (LLTs include medications \\[eg, statins, ezetimibe, niacin\\] and supplements \\[eg, omega-3 fatty acids\\] that can affect cholesterol levels).\n\n1. Participants intolerant to moderate or high intensity statins per the 2023 Chinese Guideline may be included if treated with a low intensity statin.\n2. Participants not on statins must have documented intolerance to at least two statins (including one at the lowest standard dose) or be on chronic medication contraindicating statin use.\n\nFor Cohort 2: Meet one of the following before screening (Visit 1):\n\n1. On a stable dose of LLTs including moderate statins .\n2. On a stable dose of LLTs without any statins.\n3. Not received treatment with any LLTs.\n\nExclusion Criteria:\n\nPART A\n\n1. Malignancy (except non-melanoma skin cancers, cervical in-situ carcinoma, breast ductal carcinoma in-situ, or Stage 1 prostate carcinoma) within the last 10 years.\n2. Recipient of any major organ transplant, eg, lung, liver, heart, bone marrow, renal.\n3. Homozygous familial hypercholesterolaemia, Know diagnosis of HeFH, LDL apheresis or plasma apheresis within 12 months prior to screening (Visit 1).\n4. QTcF \\> 450 ms; high degree atrioventricular-block grade II-III and sinus node dysfunction with significant sinus pause untreated with pacemaker; and cardiac tachyarrhythmias.\n5. A LDL-C reduction that is \\< 30% post rosuvastatin run-in period (Day -8).\n\nPART B\n\n1. Acute ischaemic ASCVD event within 7 days prior to screening (Visit 1).\n2. Any uncontrolled or serious disease.\n3. eGFR \\< 15 mL/min/1.73m2 using the CKD-EPI 2021 (age, sex) equation at screening (Visit 1).\n4. Uncontrolled type 2 diabetes mellitus, defined as HbA1c ≥ 9.5% at screening (Visit 1).\n5. Heart failure with New York Heart Association Class IV.\n6. Malignancy (except non-melanoma skin cancers, cervical in-situ carcinoma) within 5 years prior to screening (Visit 1).\n7. Severe concomitant non-CVD with risk of life expectancy \\< 2 years.\n8. Recipient of any major organ transplant, eg, lung, liver, heart, bone marrow, renal.\n9. Homozygous familial hypercholesterolaemia, LDL apheresis, or plasma apheresis within 12 months prior to screening or any other underlying known disease or condition that may interfere with interpretation of the clinical study results as judged by the Investigator.\n10. Uncontrolled hypertension defined as average sitting SBP \\> 160 mmHg or DBP \\> 110 mmHg at screening (Visit 1) or randomization despite antihypertensive therapy (based on the mean of the 3 consecutive readings).\n11. Any laboratory values with the following deviations at screening (Visit 1)\n\n    1. Any positive result on screening for hepatitis B or hepatitis C.\n    2. ALT \\> 3 × ULN.\n    3. AST \\> 3 × ULN.\n    4. TBL \\> 2 × ULN (except for participants with Gilberts syndrome, where TBL 3 × ULN is acceptable provided direct bilirubin \\< 1.5 × ULN)\n    5. Creatine kinase \\> 5 × ULN\n    6. Urine albumin-to-creatinine ratio ≥ 500 mg/g\n12. QTcF \\> 470 ms; high degree atrioventricular-block grade II-III and sinus node dysfunction with significant sinus pause untreated with pacemaker; and cardiac tachyarrhythmias.\n13. Current administration of PCSK9 inhibitor, siRNA or mAb (approved or investigational) at screening.\n14. Mipomersen or microsomal triglyceride transfer protein inhibitor (eg, lomitapide) use within 12 months prior to screening or planned ues during the study.\n15. Use of PCSK-9 inhibitors: evolocumab/alirocumab within 12 weeks, inclisiran within 18 months, tafolecimab, ebronucimab, ongericimab, and recaticimab within 3 to 6 months before screening or planned use during the study; or any other PCSK-9 inhibitor within 5 half-lives before screening or planned use during the study.\n16. Use of any lipid-lowing traditional Chinese medicine (expect Xuezhikang) within 8 weeks before screening.\n17. Use of gemfibrozil within one week before screening or planned use during the study.\n18. Receiving, or has received within 14 days of screening, medication with a black box warning for significant QT prolongation.",
+              "healthyVolunteers": false,
+              "sex": "ALL",
+              "minimumAge": "18 Years",
+              "stdAges": [
+                "ADULT",
+                "OLDER_ADULT"
+              ]
+            },
+            "outcomes": {
+              "primaryOutcomes": [
+                {
+                  "measure": "AZD0780 Concentrations in plasma (PART A)",
+                  "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                  "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+                },
+                {
+                  "measure": "AZD0780 PK Parameter: AUC0-t (PART A, intensive PK subgroup).",
+                  "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                  "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+                },
+                {
+                  "measure": "AZD0780 PK parameter: Cmax (PART A, intensive PK subgroup)",
+                  "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                  "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+                },
+                {
+                  "measure": "AZD0780 PK parameter: AUCtau (PART A, intensive PK sub group)",
+                  "description": "To characterise the single dose and steady state PK of AZD0780 following oral administration of AZD0780 (PART A)",
+                  "timeFrame": "Day 1 and Day 8: Pre-dose, 0.25,0.5,1,1.5,2,3,4,6,8,12,16 hours post-dose. Day 2, Day 9, Day 11, Day 15, Day 22, Day 29: Pre-dose (PART A)"
+                },
+                {
+                  "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks (PART B)",
+                  "timeFrame": "From baseline to 12 weeks (PART B)"
+                }
+              ],
+              "secondaryOutcomes": [
+                {
+                  "measure": "Relative change from baseline of LDL-C at Week 4 (PART A)",
+                  "description": "To evaluate the effect of treatment with AZD0780 versus placebo on LDL-C at Week 4 (PART A)",
+                  "timeFrame": "From baseline to Week 4 (PART A)"
+                },
+                {
+                  "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B Cohort 2)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks in Cohort 2 (PART B)",
+                  "timeFrame": "From baseline to 12 weeks (PART B Cohort 2)"
+                },
+                {
+                  "measure": "Relative change in LDL-C from baseline to 12 weeks (PART B)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 12 weeks in participants on background statin therapy at baseline (PART B)",
+                  "timeFrame": "From baseline to 12 weeks (PART B)"
+                },
+                {
+                  "measure": "Indicator for LDL-C < 70 mg/dL (< 1.8 mmol/L) at 12 weeks (PART B)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on the probability of LDL-C \\< 70 mg/dL at 12 weeks in participants with baseline LDL-C ≥ 70 mg/dL (PART B)",
+                  "timeFrame": "From baseline to 12 weeks (PART B)"
+                },
+                {
+                  "measure": "Indicator for LDL-C < 55 mg/dL (< 1.4 mmol/L) at 12 weeks (PART B)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on the probability of LDL-C \\< 55 mg/dL at 12 weeks (PART B)",
+                  "timeFrame": "From baseline to 12 weeks (PART B)"
+                },
+                {
+                  "measure": "Relative change in LDL-C from baseline to 28 weeks (PART B cohort 1)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 28 weeks in Cohort 1 (PART B cohort 1)",
+                  "timeFrame": "From baseline to Week 28 (PART B cohort 1)"
+                },
+                {
+                  "measure": "Relative change in LDL-C from baseline to 52 weeks (PART B cohort 1)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on LDL-C at 52 weeks in Cohort 1 (PART B cohort 1)",
+                  "timeFrame": "From baseline to Week 52 (PART B cohort 1)"
+                },
+                {
+                  "measure": "Relative change in lipid panel from baseline to 12 weeks (PART B cohort 2)",
+                  "description": "To compare the effect of treatment with AZD0780 versus placebo on lipid panel at 12 weeks (PART B cohort 2)",
+                  "timeFrame": "From baseline to Week 12 (PART B cohort 2)"
+                }
+              ],
+              "otherOutcomes": [
+                {
+                  "measure": "Number of participants with adverse events (PART A)",
+                  "description": "To assess the safety and tolerability of AZD0780 following oral administration of multiple doses (PART A)",
+                  "timeFrame": "From baseline up to Day 39 (PART A)"
+                },
+                {
+                  "measure": "Number of participants with adverse events (PART B)",
+                  "description": "To assess the safety and tolerability of AZD0780 versus placebo (PART B)",
+                  "timeFrame": "Cohort 1: From baseline up to Day 375 (PART B) Cohort 2: From baseline up to Day 95 (PART B)"
+                }
+              ]
+            },
+            "has_results": false,
+            "participant_flow": null,
+            "baseline_characteristics": null,
+            "outcome_results": null,
+            "adverse_events": null,
+            "source_url": "https://clinicaltrials.gov/study/NCT06834932",
+            "retrieved_at": "2026-12-03T07:01:48.106006+00:00",
+            "snapshot_file": "clinicaltrials_snapshot_20261203_070148_116001Z.json"
+          }
+        }
+      },
+      {
+        "source_id": "S002",
+        "source_type": "jRCT",
+        "source_url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2031250173",
+        "content": {
+          "candidate_key": "azd0780",
+          "molecule": "AZD0780",
+          "registry": "jRCT",
+          "registry_id": "jRCT2031250173",
+          "countries": [
+            "Japan"
+          ],
+          "conditions": [
+            "Dyslipidemia"
+          ],
+          "phases": [
+            "III"
+          ],
+          "role": "needs_review",
+          "verification": "indexed_registry",
+          "modality": "small_molecule",
+          "source_url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2031250173",
+          "event_date": "",
+          "event_type": "",
+          "sponsor": "",
+          "collection_method": "manual_import",
+          "intervention_type": ""
+        }
+      },
+      {
+        "source_id": "S003",
+        "source_type": "jRCT",
+        "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250182",
+        "content": {
+          "candidate_key": "azd0780",
+          "molecule": "AZD0780",
+          "registry": "jRCT",
+          "registry_id": "jRCT2031250182",
+          "countries": [
+            "Japan"
+          ],
+          "conditions": [
+            "Familial hypercholesterolemia"
+          ],
+          "phases": [
+            "III"
+          ],
+          "role": "needs_review",
+          "verification": "indexed_registry",
+          "modality": "small_molecule",
+          "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250182",
+          "event_date": "",
+          "event_type": "",
+          "sponsor": "",
+          "collection_method": "manual_import",
+          "intervention_type": ""
+        }
+      },
+      {
+        "source_id": "S004",
+        "source_type": "pubchem",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/154653847",
+        "content": {
+          "pubchem_cid": 154653847,
+          "formula": "C20H20F2N6O2",
+          "molecular_weight": "414.4",
+          "inchikey": "NCHUWRLOTSAFFN-KBPBESRZSA-N",
+          "smiles": "C1C[C@@H](C[C@H]1NC2=NC=C(C=C2)N3C=CC=CC3=O)NC4=NC=C(C=N4)OC(F)F",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/154653847"
+        }
+      },
+      {
+        "source_id": "S005",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42099491",
+        "content": {
+          "article_id": "42099491",
+          "pmid": "42099491",
+          "pmcid": "PMC13147265",
+          "doi": "10.1093/eurheartjsupp/suag035",
+          "title": "New frontiers in the treatment of hypercholesterolaemia: oral inhibition of PCSK9.",
+          "abstract": "PCSK9 inhibitors represent a cornerstone of lipid-lowering therapy; however, the need for cost containment and simplified routes of administration has stimulated the development of oral small molecules and peptidomimetics capable of modulating or blocking the PCSK9-LDL receptor (LDL-R) interaction, inhibiting PCSK9 mRNA transcription, or preventing lysosomal degradation of the LDL-R. Agents in advanced development include enlicitide (MK-0616) and laroprovstat (AZD0780), while DC371739, NNC0385-0434 (development currently suspended), and CVI-LM001 should also be considered. Enlicitide decanoate, owing to improved intestinal permeability, significantly reduces free PCSK9 (>90%) and LDL-cholesterol (C) (≈60%) in Phase I-II studies, with excellent tolerability. Phase III trials (CORALreef-Lipids and CORALreef-HeFH) have confirmed LDL-C reductions of 55-60%, along with favourable effects on non-HDL-C, apolipoprotein B (apoB), and Lipoprotein(a) Lp(a), comparable to those achieved with monoclonal antibodies. AZD0780 demonstrates dose-dependent reductions in LDL-C (up to 50%) and potential synergism with rosuvastatin, whereas NNC0385-0434-despite documenting significant decreases in LDL-C and Lp(a)-has been discontinued. DC371739 (a dual PCSK9/ANGPTL3 inhibitor) and CVI-LM001 (a transcriptional modulator) may represent additional therapeutic perspectives. Overall, oral PCSK9 inhibitors show consistent efficacy and favourable safety profiles, positioning them as next-generation lipid-lowering therapies, pending cardiovascular outcome data from ongoing studies.",
+          "journal": null,
+          "publication_date": "2026-03-11",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/42099491"
+        }
+      },
+      {
+        "source_id": "S006",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/40167413",
+        "content": {
+          "article_id": "40167413",
+          "pmid": "40167413",
+          "pmcid": null,
+          "doi": "10.1016/j.jacc.2025.03.499",
+          "title": "An Oral PCSK9 Inhibitor for Treatment of Hypercholesterolemia: The PURSUIT Randomized Trial.",
+          "abstract": "<h4>Background</h4>Most patients at high-risk for cardiovascular events do not achieve lipid goals advocated by American College of Cardiology/American Heart Association (ACC/AHA) guidelines despite the wide availability of lipid-lowering therapy. AZD0780 is a novel, oral, small molecule inhibitor of proprotein convertase subtilisin/kexin type 9 (PCSK9) in development as a once-daily treatment for hypercholesterolemia.<h4>Objectives</h4>The phase 2 randomized, double-blind, placebo-controlled, multicenter PURSUIT trial evaluated the efficacy and safety of AZD0780 in patients with hypercholesterolemia already on background moderate-to-high-intensity statin treatment.<h4>Methods</h4>Eligible study patients had a fasting low-density lipoprotein cholesterol (LDL-C) level of ≥70 mg/dL (1.8 mmol/L) and <190 mg/dL (4.9 mmol/L), and triglycerides <400 mg/dL on stable dose of moderate- or high-intensity statins, as defined by ACC/AHA or local guidelines, with or without ezetimibe at baseline. The study randomized patients 1:1:1:1:1 to receive AZD0780 1, 3, 10, or 30 mg, or matching placebo, oral once daily, for 12 weeks. The primary efficacy endpoint was percent change of LDL-C from baseline to week 12. Safety and tolerability evaluations included the number of adverse events, vital signs, electrocardiograms, and laboratory assessments.<h4>Results</h4>In total, the study randomized 428 patients, of whom 426 started treatment. Patients were 52.1% male, with an average age of 62.4 ± 7.6 years. At week 12, compared with baseline, the placebo-corrected difference in least squares mean percent change of LDL-C for AZD0780 1, 3, 10, and 30 mg vs placebo was -35.3% (95% CI: -43.6% to -26.9%), -37.9% (95% CI:-46.3% to -29.5%), -45.2% (95% CI: -53.5% to -36.9%), and -50.7% (95% CI: -59.0% to -42.4%), respectively. Baseline statin use, moderate vs high intensity, did not alter AZD0780 efficacy. The proportion of patients reaching the ACC/AHA guideline LDL-C goal for high-risk patients increased in a dose-proportional manner. Adverse events compared similarly between the total AZD0780 treatment group (38.2%) and placebo (32.6%).<h4>Conclusions</h4>AZD0780 demonstrated robust, dose-dependent reductions in LDL-C with a favorable safety and tolerability profile supporting further development of this once daily, oral treatment. (A Study to Assess the Efficacy, Safety and Tolerability of Different Doses of AZD0780 in Patients With Dyslipidemia [PURSUIT]; NCT06173570).",
+          "journal": null,
+          "publication_date": "2025-03-31",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/40167413"
+        }
+      },
+      {
+        "source_id": "S007",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42269009",
+        "content": {
+          "article_id": "42269009",
+          "pmid": "42269009",
+          "pmcid": null,
+          "doi": "10.1097/crd.0000000000001357",
+          "title": "Meta-Analysis of Oral PCSK9 Inhibitors for Hypercholesterolemia in Adults: A Systematic Review and GRADE Assessment.",
+          "abstract": "Oral PCSK9 inhibitors are emerging once-daily therapies intended to simplify PCSK9 pathway inhibition, but trial-level evidence varies across agents, populations, and follow-up. We searched PubMed, Scopus, Web of Science, and Cochrane Central Register of Controlled Trials from inception to February 5, 2026 for double-blind randomized trials comparing oral PCSK9 inhibitors with placebo on background lipid-lowering therapy. Five trials (n = 4232) evaluating AZD0780, NNC0385-0434, MK-0616, and enlicitide were included. Compared with placebo, oral PCSK9 inhibitors significantly reduced low-density lipoprotein cholesterol (mean difference, -52.42 percentage points; 95% confidence interval, -62.84 to -42.00) and ApoB (mean difference, -43.03 percentage points; 95% confidence interval, -52.12 to -33.94), with consistent reductions in nonhigh-density lipoprotein cholesterol and total cholesterol. High-density lipoprotein cholesterol was not significantly changed. No significant differences were observed in discontinuation due to adverse events, any adverse events, serious adverse events, or treatment-related adverse events. Oral PCSK9 inhibitors provide substantial short-term reductions in atherogenic lipoproteins without an apparent excess of short-term adverse events; longer-term cardiovascular outcome trials are needed.",
+          "journal": null,
+          "publication_date": "2026-06-10",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/42269009"
+        }
+      },
+      {
+        "source_id": "S008",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42131889",
+        "content": {
+          "article_id": "42131889",
+          "pmid": "42131889",
+          "pmcid": null,
+          "doi": "10.1080/13543776.2026.2674748",
+          "title": "PCSK9 inhibitors: an updated patent review 2024-2025.",
+          "abstract": "<h4>Introduction</h4>Proprotein convertase subtilisin/kexin 9 (PCSK9) modulates the circulating levels of low-density lipoprotein cholesterol (LDL-C). Consequently, PCSK9 inhibition, at any level, from the mRNA transcription to the final interaction with LDL-R, through suitable ligands, has been established as a corroborated therapeutic strategy for fighting hypercholesterolemia, preventing the risks of cardiovascular diseases.<h4>Area covered</h4>Patent literature published between 2024 and 2025 in the Espacenet database, an international repository containing more than 150 million documents from over 100 patent‑granting authorities, focusing on disclosures claiming novel compounds designed to bind and inhibit the PCSK9 protein.<h4>Expert opinion</h4>The clinical development of small-molecule PCSK9 inhibitors, such as MK-0616 (enlicitide) and AZD0780 (laroprovstat), demonstrates that PCSK9 is still a drug target of great interest for both academic and pharmaceutical companies. Numerous patents deposited in the last two years cover compounds that are structurally related to previously deposited general structures as well as newly developed scaffolds that include quinolines and isoquinolines, peptides, pyridine, and benzothiazole derivatives. However, with mAbs and siRNAs dominating the market, small molecules are required to prove superior cost-efficiency, combination value, and cardiovascular advantages that extend beyond LDL-C reduction.",
+          "journal": null,
+          "publication_date": "2026-05-21",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/42131889"
+        }
+      },
+      {
+        "source_id": "S009",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/43116178",
+        "content": {
+          "article_id": "43116178",
+          "pmid": "43116178",
+          "pmcid": null,
+          "doi": "10.3389/fphar.2026.1904883",
+          "title": "Updated evidence for oral PCSK9 inhibitors: a drug-specific, GRADE-assessed systematic review and meta-analysis of phase 3 enlicitide trials.",
+          "abstract": "<h4>Introduction</h4>Oral proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors are an emerging class of lipid-lowering therapies that may improve adherence and accessibility compared with injectable agents.<h4>Methods</h4>We systematically searched PubMed, Scopus, and Embase from inception to March 2026 for randomized controlled trials evaluating oral PCSK9 inhibitors (enlicitide, NNC0385-0434, AZD0780) in adults with hypercholesterolaemia. The primary outcome was the percentage change in low-density lipoprotein cholesterol (LDL-C). Secondary outcomes included any adverse events, serious adverse events, and discontinuation due to adverse events. Pooled estimates were calculated using random-effects models. Heterogeneity was assessed with I2 statistics. Certainty of evidence was evaluated using the GRADE framework.<h4>Results</h4>Five trials comprising 4,065 participants were included. Oral PCSK9 inhibitors significantly reduced LDL-C compared with placebo (mean difference -58.37%, 95% CI -59.99 to -56.75; I2 = 0%). In drug-specific subgroup analysis, enlicitide (phase 3) showed a reduction of -58.57% (95% CI -60.30 to -56.84; I2 = 0%), while other agents (phase 2) showed a reduction of -56.88% (95% CI -63.13 to -50.64; I2 = 39.7%). There were no significant differences between treatment and placebo for any adverse events (RR 0.99, 95% CI 0.97-1.02), serious adverse events (RR 0.94, 95% CI 0.63-1.40), or discontinuation due to adverse events (RR 1.05, 95% CI 0.88-1.25). Certainty of evidence was high for LDL-C reduction, any adverse events, and discontinuation due to adverse events, and moderate for serious adverse events.<h4>Discussion</h4>Oral PCSK9 inhibitors provide substantial LDL-C reductions with a safety profile comparable to placebo. These agents represent a promising oral alternative to injectable PCSK9-targeted therapies, though long-term cardiovascular outcome trials are still needed.",
+          "journal": null,
+          "publication_date": "2026-11-16",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/43116178"
+        }
+      },
+      {
+        "source_id": "S010",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/41693400",
+        "content": {
+          "article_id": "41693400",
+          "pmid": "41693400",
+          "pmcid": null,
+          "doi": "10.1002/jcph.70162",
+          "title": "Pharmacokinetics, Disposition, and Biotransformation of Laroprovstat in Humans: In Vivo and In Vitro Evaluations.",
+          "abstract": "Laroprovstat (AZD0780) is a small-molecule, oral PCSK9 inhibitor being developed for hypercholesterolemia. In vitro experiments and a two-part clinical study were conducted to characterize laroprovstat routes of elimination, metabolism, and absolute oral bioavailability. Laroprovstat was incubated in human hepatic spheroids from two different donors with and without ketoconazole to examine metabolite formation. A clinical study was conducted in eight healthy male participants, whereby in Part 1 each subject received a single oral dose of 60 mg as tablets of laroprovstat with a 100-µg IV infusion of [<sup>14</sup>C]laroprovstat solution to determine absolute oral bioavailability. In Part 2, a single oral dose of 60-mg [<sup>14</sup>C]laroprovstat solution was administered for disposition and biotransformation characterization. Based on in vitro studies, CYP3A are the predominant enzymes involved in the oxidative metabolism of laroprovstat, accounting for approximately 90% of laroprovstat metabolism. From the clinical study, laroprovstat is highly orally bioavailable, 78.4%. Laroprovstat was extensively metabolized with most of the dose excreted as oxidative metabolites with some additional conjugation. Only 15% and 6% of the dose was eliminated as parent in the urine and feces, respectively. No major circulating metabolites were identified that require further safety assessment or in vitro evaluation of DDI potential, aligned with the analysis of metabolites in plasma after repeated administration of laroprovstat from the MAD study. Renal elimination of total radioactivity was 64%, compared to 26% in the feces. Laroprovstat does not undergo significant chiral interconversion. Laroprovstat was well tolerated with no new safety concerns. These studies successfully characterized the ADME properties of laroprovstat.",
+          "journal": null,
+          "publication_date": "2026-02-01",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/41693400"
+        }
+      },
+      {
+        "source_id": "S011",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/40304930",
+        "content": {
+          "article_id": "40304930",
+          "pmid": "40304930",
+          "pmcid": null,
+          "doi": "10.1007/s11883-025-01299-7",
+          "title": "Oral PCSK9 Inhibitors: Will They Work?",
+          "abstract": "<h4>Purpose of review</h4>Lowering low-density lipoprotein cholesterol (LDL-C) is a crucial step in reducing the risk of atherosclerotic cardiovascular disease. Inhibitors of proprotein convertase subtilisin/kexin type 9 (PCSK9), an important regulator of circulating LDL-C levels, represent a modern approach for the treatment of hypercholesterolaemia. Approved approaches targeting PCSK9 to date include injectable biologics. Here, we provide an overview of the current state of research on the development of oral PCSK9 inhibitors.<h4>Recent findings</h4>Several small molecules have been developed in recent years. Enlicitide decanoate (formerly known as MK-0616) has been shown to significantly reduce LDL-C levels by a maximum of 66% from baseline with a good safety and tolerability profile. Its formulation with sodium caprate enabled a higher bioavailability. Several clinical trials are currently underway to evaluate the efficacy and safety of this drug, including an outcome trial. AZD0780 is another oral small molecule that lowers LDL-C levels by 52% and can be administered on top of a statin. Several other small molecules with the potential to inhibit PCSK9 have been identified, some of which have stopped the development. Oral PCSK9 inhibitors are showing promising results in early studies. If the results of the outcome studies will be positive, we will have a safe, effective and easy-to-use oral therapy. Oral PCSK9 inhibitors could provide a convenient alternative to injectable PCSK9 inhibitors and result in a greater number of patients receiving an effective LDL-C-lowering therapy.",
+          "journal": null,
+          "publication_date": "2025-04-30",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/40304930"
+        }
+      },
+      {
+        "source_id": "S012",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/39802651",
+        "content": {
+          "article_id": "39802651",
+          "pmid": "39802651",
+          "pmcid": "PMC11722601",
+          "doi": "10.1016/j.athplu.2024.11.003",
+          "title": "Emerging oral therapeutic strategies for inhibiting PCSK9.",
+          "abstract": "Pharmacological inhibition of Proprotein Convertase Subtilisin/Kexin 9 (PCSK9) have been firmly established to be an effective approach to reduce low-density lipoprotein (LDL) cholesterol levels and cardiovascular events. Subcutaneous administration of monoclonal antibodies (evolocumab and alirocumab) every 2 or 4 weeks determined a 60 % reduction of LDL cholesterol levels, while the GalNac-siRNA anti PCSK9 (inclisiran) provided an effective lipid lowering activity (-50 %) after an initial subcutaneous dose, repeated after 3 months and followed by a maintenance dose every 6 months. Although these two approaches have the potentiality to bring the majority of patients at high and very-high cardiovascular risk to the appropriate LDL cholesterol targets, their cost and subcutaneous administration represent a strong limitation for their large-scale use. These problems could be overcome by the development of small chemical molecules anti PCSK9 as oral therapy for controlling hypercholesterolemia. In the present review, we summarized the pharmacological properties of oral anti PCSK9 molecules that are currently under clinical development (DC371739, CVI-LM001, and AZD0780), including the mimetic peptides enlicitide decanoate (MK-0616) and NNC0385-0434.",
+          "journal": null,
+          "publication_date": "2024-12-12",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/39802651"
+        }
+      },
+      {
+        "source_id": "S013",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/40542886",
+        "content": {
+          "article_id": "40542886",
+          "pmid": "40542886",
+          "pmcid": null,
+          "doi": "10.1007/s11883-025-01313-y",
+          "title": "Highlights of Cardiovascular Disease Prevention Studies Presented at the 2025 American College of Cardiology Conference.",
+          "abstract": "PURPOSE OF REVIEW: To highlight key late-breaking trials and observational studies in cardiovascular disease (CVD) prevention and management presented at the 2025 American College of Cardiology (ACC) Conference. RECENT FINDINGS: Key trials presented at the 2025 ACC Conference provide important insights into ASCVD prevention and management. Global data from over two million individuals affirmed that modifying five classic risk factors can prolong life by over a decade. The ALLEPRE trial showed a nurse-led prevention program reduced CV events by 30% post-ACS. A post-hoc analysis of the ESPRIT trial explored intensive blood pressure control in older adults with varying levels of frailty. Several novel RNA-based and oral pharmacologic agents—Solbinsiran, Lepodisiran, and AZD0780—demonstrated significant lipid-lowering efficacy. The SOUL trial demonstrated a 14% MACE reduction with oral semaglutide in patients with high-risk diabetes. WARRIOR found no added benefit of intensive therapy in women with INOCA. A case series from the Race Associated Cardiac Event Registry found that cardiac arrest mortality in long-distance runners has decreased by nearly 50% in the last two decades, highlighting improved emergency responses and defibrillation access. This year’s ACC findings emphasize global and scalable strategies to reduce cardiovascular risk—ranging from nurse-led care models and intensive blood pressure management to the emergence of novel lipid-lowering agents—marking a shift towards more effective and accessible CVD prevention.",
+          "journal": null,
+          "publication_date": "2025-06-21",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/40542886"
+        }
+      },
+      {
+        "source_id": "S014",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/41288928",
+        "content": {
+          "article_id": "41288928",
+          "pmid": "41288928",
+          "pmcid": "PMC12858574",
+          "doi": "10.1007/s12325-025-03418-x",
+          "title": "Lipid-Lowering Efficacy and Safety of Oral Proprotein Convertase Subtilisin/Kexin Type 9 Inhibitors: A Systematic Review and Meta-Analysis.",
+          "abstract": "<h4>Introduction</h4>Pharmacological inhibition of proprotein convertase subtilisin/kexin type 9 (PCSK9) is a well-established strategy for achieving substantial reductions in low-density lipoprotein cholesterol (LDL-C). Recently, novel oral PCSK9 inhibitors have emerged, providing new evidence regarding their lipid-lowering efficacy and safety.<h4>Methods</h4>This systematic review and meta-analysis was conducted in accordance with PRISMA guidelines. Randomized clinical trials evaluating oral PCSK9 inhibitors and reporting percentage changes in lipid parameters and/or adverse events were included. A qualitative synthesis was performed for all studies meeting predefined eligibility criteria, followed by a quantitative synthesis of studies with sufficient data for statistical pooling.<h4>Results</h4>Seven randomized clinical trials were included in the qualitative analysis, of which four were eligible for meta-analysis. Five oral PCSK9 inhibitors were identified. Three agents (MK-0616, AZD0780, and NNC0385-0434) contributed to the quantitative analysis, while two (DC371739 and CVI-LM001) were assessed descriptively. Compared with placebo, oral PCSK9 inhibitors significantly reduced LDL-C [mean difference (MD) - 55.7; 95% confidence interval (CI) - 59.3 to - 52.1; I<sup>2</sup> = 14%)] and apolipoprotein B (MD - 46.9; 95% CI - 54.6 to - 39.2; I<sup>2</sup> = 72.9%). They also lowered non-high-density lipoprotein cholestero (MD - 49.4; 95% CI - 57.4 to - 41.5; I<sup>2</sup> = 50.3%), triglycerides (MD - 13.2; 95% CI - 21.4 to - 5.0; I<sup>2</sup> = 0%), and lipoprotein(a) (MD - 24.9; 95% CI - 34.9 to - 15.0; I<sup>2</sup> = 77.6%). Across trials, no differences in safety outcomes were observed between oral PCSK9 inhibitors and placebo.<h4>Conclusion</h4>Oral PCSK9 inhibitors demonstrate lipid-lowering efficacy and safety comparable to that of currently approved injectable PCSK9 therapies. These findings support their potential as a convenient and effective alternative, although current evidence remains limited to early-phase studies.",
+          "journal": null,
+          "publication_date": "2025-11-25",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/41288928"
+        }
+      },
+      {
+        "source_id": "S015",
+        "source_type": "Europe PMC",
+        "source_url": "https://europepmc.org/article/MED/42137960",
+        "content": {
+          "article_id": "42137960",
+          "pmid": "42137960",
+          "pmcid": "PMC13286119",
+          "doi": "10.1161/circulationaha.125.075973",
+          "title": "Laroprovstat, the First Oral Small-Molecule PCSK9 Inhibitor for the Treatment of Hypercholesterolemia: Results From a Randomized, Single-Blind, Placebo-Controlled Phase 1 Trial in Treatment-Naïve Patients.",
+          "abstract": "<h4>Background</h4>Inhibition of proprotein convertase subtilisin/kexin type 9 (PCSK9) is an effective therapy for reducing low-density lipoprotein (LDL) cholesterol (LDL-C) in adults with hyperlipidemia, including heterozygous familial hypercholesterolemia, thereby lowering cardiovascular risk. Current PCSK9 inhibitors are injectable therapies; no oral small-molecule PCSK9 inhibitor has yet been approved.<h4>Methods</h4>Laroprovstat (AZD0780) is a novel small-molecule identified through structure-based design that binds to the PCSK9 C-terminal domain. The effects of laroprovstat on LDL receptor expression and LDL-C levels were assessed in vitro and in mice expressing human <i>PCSK9</i>. Safety, tolerability, and pharmacokinetic and pharmacodynamic properties of laroprovstat were assessed in healthy participants with LDL-C ≥70 and ≤190 mg/dL after single ascending doses. Laroprovstat was also assessed in participants with LDL-C ≥100 and ≤190 mg/dL at doses of 1 mg or 30 mg versus placebo administered once daily for 28 days after a rosuvastatin 20 mg run-in treatment period.<h4>Results</h4>Laroprovstat does not inhibit the PCSK9-LDL receptor interaction but stabilizes the PCSK9 C-terminal domain, preventing lysosomal trafficking and degradation of LDL receptor. Laroprovstat increased LDL receptor expression and reduced LDL-C levels in mice expressing human <i>PCSK9</i>. Laroprovstat displayed dose-proportional pharmacokinetics and a half-life suitable for once-daily dosing (≈40 hours). There was no clinically meaningful change in exposure when dosed with a high-fat meal compared with the fasted state (area under the plasma concentration-time curve<sub>inf</sub> and C<sub>max</sub> geometric mean reduction of 1.15 [90% CI, 1.11-1.19] and 1.06 [90% CI, 1.00-1.13], respectively). After a rosuvastatin 20 mg 3-week run-in treatment period, laroprovstat 1 and 30 mg reduced LDL-C by 29% (95% CI, 18%-38%) and 51% (95% CI, 44%-58%) compared with baseline. Combined rosuvastatin and laroprovstat treatment resulted in a total approximate reduction in LDL-C of 70% and 80% for laroprovstat 1 and 30 mg, respectively.<h4>Conclusions</h4>Laroprovstat was well tolerated with no safety findings of concern and may be dosed with or without food. In treatment-naïve participants with hypercholesterolemia, combined rosuvastatin 20 mg and laroprovstat 30 mg treatment led to an 80% LDL-C reduction, supporting further development of laroprovstat as the first oral small-molecule PCSK9 inhibitor in patients with hypercholesterolemia.<h4>Registration</h4>URL: https://www.clinicaltrials.gov; Unique identifier: NCT05384262.",
+          "journal": null,
+          "publication_date": "2026-05-15",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/42137960"
+        }
+      }
+    ]
+  }
+}

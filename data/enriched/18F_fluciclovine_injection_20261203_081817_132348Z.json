@@ -1,0 +1,47 @@
+{
+  "molecule": "18F-fluciclovine injection",
+  "retrieved_at": "2026-12-03T08:18:17.131879+00:00",
+  "modality": "unknown",
+  "chemistry": {
+    "pubchem": {
+      "source": "PubChem",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T08:17:39.523416+00:00",
+      "data": null,
+      "error": null
+    },
+    "chembl": {
+      "source": "ChEMBL",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T08:17:41.580675+00:00",
+      "data": null,
+      "error": null
+    }
+  },
+  "regulatory": {
+    "fda": {
+      "source": "Drugs@FDA",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T08:17:44.374548+00:00",
+      "data": [],
+      "error": null
+    }
+  },
+  "literature": {
+    "pubmed": {
+      "source": "PubMed",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T08:17:45.905456+00:00",
+      "data": [],
+      "error": null
+    },
+    "europepmc": {
+      "source": "Europe PMC",
+      "status": "error",
+      "retrieved_at": "2026-12-03T08:18:17.131845+00:00",
+      "data": null,
+      "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+    }
+  },
+  "publications": []
+}

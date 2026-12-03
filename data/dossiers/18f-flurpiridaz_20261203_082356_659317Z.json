@@ -1,0 +1,2064 @@
+{
+  "schema_version": "1.0",
+  "candidate_key": "18f-flurpiridaz",
+  "molecule": "18F-Flurpiridaz",
+  "created_at": "2026-12-03T08:19:22.244565+00:00",
+  "passport": {
+    "modality": "unknown",
+    "countries": [
+      "United States"
+    ],
+    "conditions": [
+      "Cardiotoxicity",
+      "Locally Advanced Non-Small Cell Lung Cancer",
+      "Non Small Cell Lung Cancer",
+      "Radiation Therapy"
+    ],
+    "phases": [
+      "PHASE2"
+    ],
+    "registries": [
+      "ClinicalTrials.gov"
+    ]
+  },
+  "registry_records": [
+    {
+      "candidate_key": "18f-flurpiridaz",
+      "molecule": "18F-Flurpiridaz",
+      "registry": "ClinicalTrials.gov",
+      "registry_id": "NCT07761910",
+      "countries": [
+        "United States"
+      ],
+      "conditions": [
+        "Non Small Cell Lung Cancer",
+        "Cardiotoxicity",
+        "Locally Advanced Non-Small Cell Lung Cancer",
+        "Radiation Therapy"
+      ],
+      "phases": [
+        "PHASE2"
+      ],
+      "role": "experimental",
+      "verification": "registry_api",
+      "modality": "unknown",
+      "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+      "event_date": "2026-11-10",
+      "event_type": "trial_record_updated",
+      "sponsor": "Indiana University",
+      "collection_method": "REST API",
+      "intervention_type": "",
+      "trial_details": {
+        "nct_id": "NCT07761910",
+        "title": "Prospective Study on Radiation Induced Cardiotoxicity Assessed By PET-CT for Locally Advanced Non-Small Cell Lung Cancer (NSCLC)",
+        "status": {
+          "statusVerifiedDate": "2026-11",
+          "overallStatus": "RECRUITING",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2027-01",
+            "type": "ESTIMATED"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-07",
+            "type": "ESTIMATED"
+          },
+          "completionDateStruct": {
+            "date": "2027-10",
+            "type": "ESTIMATED"
+          },
+          "studyFirstSubmitDate": "2026-07-22",
+          "studyFirstSubmitQcDate": "2026-08-10",
+          "studyFirstPostDateStruct": {
+            "date": "2026-08-12",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2026-11-05",
+          "lastUpdatePostDateStruct": {
+            "date": "2026-11-10",
+            "type": "ACTUAL"
+          }
+        },
+        "description": {
+          "briefSummary": "Prospective clinical study designed to evaluate damage to the heart after receiving standard of care chemotherapy and radiation therapy for locally advanced Non-Small Cell Lung Cancer (NSCLC).",
+          "detailedDescription": "As the survival for NSCLC has gradually improved, there is increasing concern about long term radiation-induced cardiac toxicities and support in minimizing the dose to the left anterior descending artery. Myocardial perfusion (the delivery of blood to the heart muscle) evaluated by PET CT scans could be a useful tool to assess early cardiac damage by radiation, so this study will prospectively and quantitatively assess myocardial blood flow and myocardial flow reserve with 18F-Flurpiridaz PET CT prior to and after radiation therapy."
+        },
+        "design": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NA",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "DIAGNOSTIC",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 10,
+            "type": "ESTIMATED"
+          }
+        },
+        "arms_and_interventions": {
+          "armGroups": [
+            {
+              "label": "PET/CT 18F-Flurpiridaz Rest/Stress Test",
+              "type": "EXPERIMENTAL",
+              "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment.",
+              "interventionNames": [
+                "Diagnostic Test: PET/CT 18F-Flurpiridaz Rest/Stress Test",
+                "Device: Coronary CT Angiography (CCTA)",
+                "Drug: 18F-Flurpiridaz"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "PET/CT 18F-Flurpiridaz Rest/Stress Test",
+              "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment.",
+              "armGroupLabels": [
+                "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+              ]
+            },
+            {
+              "type": "DEVICE",
+              "name": "Coronary CT Angiography (CCTA)",
+              "description": "Coronary computed tomographic angiography (CCTA) scan is a highly accurate noninvasive technique for detection of coronary artery plaque.",
+              "armGroupLabels": [
+                "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "18F-Flurpiridaz",
+              "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment",
+              "armGroupLabels": [
+                "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+              ]
+            }
+          ]
+        },
+        "eligibility": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 at time of consent\n2. Ability to provide written informed consent and HIPAA authorization\n3. Stage III NSCLC per AJCC 8th edition guideline, confirmed by pathological diagnosis and PET/CT.\n4. To receive standard definitive concurrent chemoradiation therapy per NCCN guidelines.\n5. Tumor estimated to be within 2cm of heart contour or anticipated MHD\\>10Gy per treating physician.\n\nExclusion Criteria:\n\n1. Patients treated with stereotactic body radiotherapy (SBRT).\n2. Prior thoracic radiotherapy.\n\nExclusion for Coronary computed tomography angiography (CCTA)\n\n1. History of a severe anaphylactic reaction to iodinated contrast.\n2. Renal insufficiency (defined as estimated CrCl less than 30 mL/min).\n3. Inability to hold breath for more than 5 seconds.\n4. Patients on radioactive iodine therapy.\n\nExclusion for 18F-Flurpiridaz PET/CT Test\n\n1. Second-degree AV block, third-degree AV block, and sinus node disease (such as sick sinus syndrome or symptomatic bradycardia) without a functioning pacemaker.\n\n   Note: Resting 12-lead EKG will be ordered at the time of enrollment to be performed prior to PET/CT stress test.\n2. Patients with bronchospastic diseases including asthma and chronic obstructive pulmonary disease (COPD) who have an acute exacerbation or active wheezing (a high-pitched, musical, adventitious lung sound produced by airflow through the narrowed airways) on the day of PET CT exam.\n3. Patients who are hypotensive (systolic blood pressure less than 90 mm Hg) on the day of the PET/CT scan.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "outcomes": {
+          "primaryOutcomes": [
+            {
+              "measure": "Change of MBF (myocardial blood flow)",
+              "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+              "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Changes in myocardial blood flow to the cardiac base",
+              "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+              "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+            },
+            {
+              "measure": "Changes in myocardial blood flow to the left ventricle",
+              "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+              "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+            },
+            {
+              "measure": "Changes in myocardial blood flow to right coronary artery",
+              "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+              "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+            },
+            {
+              "measure": "Changes in myocardial blood flow to left circumflex artery",
+              "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+              "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+            }
+          ]
+        },
+        "has_results": false,
+        "participant_flow": null,
+        "baseline_characteristics": null,
+        "outcome_results": null,
+        "adverse_events": null,
+        "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+        "retrieved_at": "2026-12-03T07:01:48.106006+00:00",
+        "snapshot_file": "clinicaltrials_snapshot_20261203_070148_116001Z.json"
+      },
+      "source_id": "S001"
+    }
+  ],
+  "chemistry": {
+    "pubchem": {
+      "source": "PubChem",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T08:18:58.150250+00:00",
+      "data": {
+        "pubchem_cid": 11405965,
+        "formula": "C18H22ClFN2O3",
+        "molecular_weight": "367.8",
+        "inchikey": "RMXZKEPDYBTFOS-LRFGSCOBSA-N",
+        "smiles": "CC(C)(C)N1C(=O)C(=C(C=N1)OCC2=CC=C(C=C2)COCC[18F])Cl",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11405965"
+      },
+      "error": null
+    },
+    "chembl": {
+      "source": "ChEMBL",
+      "status": "error",
+      "retrieved_at": "2026-12-03T08:19:04.654514+00:00",
+      "data": null,
+      "error": "500 Server Error: Internal Server Error for url: https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=18F-Flurpiridaz&limit=20"
+    }
+  },
+  "regulatory": {
+    "fda": {
+      "source": "Drugs@FDA",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T08:19:07.855205+00:00",
+      "data": [],
+      "error": null
+    }
+  },
+  "publications": [
+    {
+      "pmid": "26035516",
+      "doi": "10.1097/MNM.0000000000000346",
+      "pmcid": null,
+      "title": "Cardiac applications of PET.",
+      "abstract": "Routine use of cardiac positron emission tomography (PET) applications has been increasing but has not replaced cardiac single-photon emission computerized tomography (SPECT) studies yet. The majority of cardiac PET tracers, with the exception of fluorine-18 fluorodeoxyglucose (18F-FDG), are not widely available, as they require either an onsite cyclotron or a costly generator for their production. 18F-FDG PET imaging has high sensitivity for the detection of hibernating/viable myocardium and has replaced Tl-201 SPECT imaging in centers equipped with a PET/CT camera. PET myocardial perfusion imaging with various tracers such as Rb-82, N-13 ammonia, and O-15 H2O has higher sensitivity and specificity than myocardial perfusion SPECT for the detection of coronary artery disease (CAD). In particular, quantitative PET measurements of myocardial perfusion help identify subclinical coronary stenosis, better define the extent and severity of CAD, and detect ischemia when there is balanced reduction in myocardial perfusion due to three-vessel or main stem CAD. Fusion images of PET perfusion and CT coronary artery calcium scoring or CT coronary angiography provide additional complementary information and improve the detection of CAD. PET studies with novel 18F-labeled perfusion tracers such as 18F-flurpiridaz and 18F-FBnTP have yielded high sensitivity and specificity in the diagnosis of CAD. These tracers are still being tested in humans, and, if approved for clinical use, they will be commercially and widely available. In addition to viability studies, 18F-FDG PET can also be utilized to detect inflammation/infection in various conditions such as endocarditis, sarcoidosis, and atherosclerosis. Some recent series have obtained encouraging results for the detection of endocarditis in patients with intracardiac devices and prosthetic valves. PET tracers for cardiac neuronal imaging, such as C-11 HED, help assess the severity of heart failure and post-transplant cardiac reinnervation, and understand the pathogenesis of arrhytmias. The other uncommon applications of cardiac PET include NaF imaging to identify calcium deposition in atherosclerotic plaques and β-amyloid imaging to diagnose cardiac amyloid involvement. 18F-FDG imaging with a novel PET/MR camera has been reported to be very sensitive and specific for the differentiation between malignant and nonmalignant cardiac masses. The other potential applications of PET/MR are cardiac infectious/inflammatory conditions such as endocarditis.",
+      "has_abstract": true,
+      "publication_date": "2015 Oct",
+      "journal": "Nuclear medicine communications",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26035516/",
+      "source_id": "S003"
+    },
+    {
+      "pmid": "34928321",
+      "doi": "10.1093/ehjci/jeab267",
+      "pmcid": "PMC9671402",
+      "title": "18F-flurpiridaz positron emission tomography segmental and territory myocardial blood flow metrics: incremental value beyond perfusion for coronary artery disease categorization.",
+      "abstract": "AIMS: We determined the feasibility and diagnostic performance of segmental 18F-flurpiridaz myocardial blood flow (MBF) measurement by positron emission tomography (PET) compared with the standard territory method, and assessed whether flow metrics provide incremental diagnostic value beyond relative perfusion quantitation (PQ).\n\nMETHODS AND RESULTS: All evaluable pharmacological stress patients from the Phase III trial of 18F-flurpiridaz were included (n = 245) and blinded flow metrics obtained. For each coronary territory, the segmental flow metric was defined as the lowest 17-segment stress MBF (SMBF), myocardial flow reserve (MFR), or relative flow reserve (RFR) value. Diagnostic performances of segmental and territory MBF metrics were compared by receiver operating characteristic (ROC) areas under the curve (AUC). A multiple logistic model was used to evaluate whether flow metrics provided incremental diagnostic value beyond PQ alone. The diagnostic performances of segmental flow metrics were higher than their territory counterparts; SMBF AUC = 0.761 vs. 0.737; MFR AUC = 0.699 vs. 0.676; and RFR AUC = 0.716 vs. 0.635, respectively (P < 0.001 for all). Similar results were obtained for per-vessel coronary artery disease (CAD) ≥70% stenosis categorization and per-patient analyses. Combinatorial analyses revealed that only SMBF significantly improved the diagnostic performance of PQ in CAD ≥50% stenoses, with PQ AUC = 0.730, PQ + segmental SMBF AUC = 0.782 (P < 0.01), and PQ + territory SMBF AUC = 0.771 (P < 0.05). No flow metric improved diagnostic performance when combined with PQ in CAD ≥70% stenoses.\n\nCONCLUSION: Assessment of segmental MBF metrics with 18F-flurpiridaz is feasible and improves flow-based epicardial CAD detection. When combined with PQ, only SMBF provides additive diagnostic performance in moderate CAD.",
+      "has_abstract": true,
+      "publication_date": "2022 Nov 17",
+      "journal": "European heart journal. Cardiovascular Imaging",
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34928321/",
+      "article_id": "34928321",
+      "source_id": "S004"
+    },
+    {
+      "pmid": "36593382",
+      "doi": "10.1007/s40119-022-00295-1",
+      "pmcid": "PMC9986170",
+      "title": "Emerging PET Tracers in Cardiac Molecular Imaging.",
+      "abstract": "18F-fluorodeoxyglucose (FDG) and 18F-sodium fluoride (NaF) represent emerging PET tracers used to assess atherosclerosis-related inflammation and molecular calcification, respectively. By localizing to sites with high glucose utilization, FDG has been used to assess myocardial viability for decades, and its role in evaluating cardiac sarcoidosis has come to represent a major application. In addition to determining late-stage changes such as loss of perfusion or viability, by targeting mechanisms present in atherosclerosis, PET-based techniques have the ability to characterize atherogenesis in the early stages to guide intervention. Although it was once thought that FDG would be a reliable indicator of ongoing plaque formation, micro-calcification as portrayed by NaF-PET/CT appears to be a superior method of monitoring disease progression. PET imaging with NaF has the additional advantage of being able to determine abnormal uptake due to coronary artery disease, which is obscured by physiologic myocardial activity on FDG-PET/CT. In this review, we discuss the evolving roles of FDG, NaF, and other PET tracers in cardiac molecular imaging.",
+      "has_abstract": true,
+      "publication_date": "2023 Mar",
+      "journal": "Cardiology and therapy",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36593382/",
+      "source_id": "S005"
+    },
+    {
+      "pmid": "41164874",
+      "doi": "10.1161/CIRCIMAGING.125.019142",
+      "pmcid": null,
+      "title": "Relative Flow Reserve and 18F-Flurpiridaz: Help, Hype, or Harm in Clinical Cardiac PET?",
+      "abstract": "",
+      "has_abstract": false,
+      "publication_date": "2025 Nov",
+      "journal": "Circulation. Cardiovascular imaging",
+      "publication_types": [
+        "Editorial",
+        "Comment"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41164874/",
+      "article_id": "41164874",
+      "source_id": "S006"
+    },
+    {
+      "pmid": "38901966",
+      "doi": "10.2967/jnmt.124.267826",
+      "pmcid": null,
+      "title": "Image Quality of Cardiac Silicon Photomultiplier PET/CT Using an Infant Phantom of Extremely Low Birth Weight.",
+      "abstract": "The lack of pediatrics-specific equipment for nuclear medicine imaging has resulted in insufficient diagnostic information for newborns, especially low-birth-weight infants. Although PET offers high spatial resolution and low radiation exposure, its use in newborns is limited. This study investigated the feasibility of cardiac PET imaging using the latest silicon photomultiplier (SiPM) PET technology in infants of extremely low birth weight (ELBW) using a phantom model. Methods: The study used a phantom model representing a 500-g ELBW infant with brain, cardiac, liver, and lung tissues. The cardiac tissue included a 3-mm-thick defect mimicking myocardial infarction. Organ tracer concentrations were calculated assuming 18F-FDG myocardial viability scans and 18F-flurpiridaz myocardial perfusion scans and were added to the phantom organs. Imaging was performed using an SiPM PET/CT scanner with a 5-min acquisition. The data acquired in list mode were reconstructed using 3-dimensional ordered-subsets expectation maximization with varying iterations. Image evaluation was based on the depiction of the myocardial defect compared with normal myocardial accumulation. Results: Increasing the number of iterations improved the contrast of the myocardial defect for both tracers, with 18F-flurpiridaz showing higher contrast than 18F-FDG. However, even at 50 iterations, both tracers overestimated the defect accumulation. A bull's-eye image can display the flow metabolism mismatch using images from both tracers. Conclusion: SiPM PET enabled cardiac PET imaging in a 500-g ELBW phantom with a 1-g heart. However, there were limitations in adequately depicting these defects. Considering the image quality and defect contrast,18F-flurpiridaz appears more desirable than 18F-FDG if only one of the two can be used.",
+      "has_abstract": true,
+      "publication_date": "2024 Sep 05",
+      "journal": "Journal of nuclear medicine technology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38901966/",
+      "source_id": "S007"
+    },
+    {
+      "pmid": "34967914",
+      "doi": "10.1007/s00259-021-05643-2",
+      "pmcid": null,
+      "title": "Improved myocardial blood flow estimation with residual activity correction and motion correction in 18F-flurpiridaz PET myocardial perfusion imaging.",
+      "abstract": "PURPOSE: We sought to evaluate the diagnostic performance for coronary artery disease (CAD) of myocardial blood flow (MBF) quantification with 18F-flurpiridaz PET using motion correction (MC) and residual activity correction (RAC).\n\nMETHODS: In total, 231 patients undergoing same-day pharmacologic rest and stress 18F-flurpiridaz PET from Phase III Flurpiridaz trial (NCT01347710) were studied. Frame-by-frame MC was performed and RAC was accomplished by subtracting the rest residual counts from the dynamic stress polar maps. MBF and myocardial flow reserve (MFR) were derived with a two-compartment early kinetic model for the entire left ventricle (global), each coronary territory, and 17-segment. Global and minimal values of three territorial (minimal vessel) and segmental estimation (minimal segment) of stress MBF and MFR were evaluated in the prediction of CAD. MBF and MFR were evaluated with and without MC and RAC (1: no MC/no RAC, 2: no MC/RAC, 3: MC/RAC).\n\nRESULTS: The area-under the receiver operating characteristics curve (AUC [95% confidence interval]) of stress MBF with MC/RAC was higher for minimal segment (0.89 [0.85-0.94]) than for minimal vessel (0.86 [0.81-0.92], p = 0.03) or global estimation (0.81 [0.75-0.87], p < 0.0001). The AUC of MFR with MC/RAC was higher for minimal segment (0.87 [0.81-0.93]) than for minimal vessel (0.83 [0.76-0.90], p = 0.014) or global estimation (0.77 [0.69-0.84], p < 0.0001). The AUCs of minimal segment stress MBF and MFR with MC/RAC were higher compared to those with no MC/RAC (p < 0.001 for both) or no MC/no RAC (p < 0.0001 for both).\n\nCONCLUSIONS: Minimal segment MBF or MFR estimation with MC and RAC improves the diagnostic performance for obstructive CAD compared to global assessment.",
+      "has_abstract": true,
+      "publication_date": "2022 May",
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34967914/",
+      "source_id": "S008"
+    },
+    {
+      "pmid": "33175302",
+      "doi": "10.1007/s12350-020-02434-4",
+      "pmcid": null,
+      "title": "The \"fixed\" SPECT MPI defect: Where are we and where should we be going?",
+      "abstract": "This brief review focuses on reasons why myocardial perfusion imaging (MPI) SPECT defects may appear \"fixed\" (rest vs stress). A combination of technical and physiology factors are responsible in most cases and are discussed. Perhaps the major reason defects will appear fixed is that there is no absolute quantitative measurement of myocardial blood flow (MBF, rest and stress) with which to assess the magnitude and potential direction of change in the defect vs reference zone with stress. Cardiac PET MPI provides absolute measurements of MBF required to understand the clinical significance of the SPECT \"fixed\" defect and are highlighted. Emphasis is given to use of the actual MBF measurements though indexing stress MBF to that of truly normal subjects (RFR or FFRPET) will prove useful in recognition of multi-vessel CAD. The availability of 18F flurpiridaz for clinical use is likely to encourage more widespread adoption of cardiac PET MPI for evaluation of patients with known or suspected CAD.",
+      "has_abstract": true,
+      "publication_date": "2021 Apr",
+      "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+      "publication_types": [
+        "Editorial"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33175302/",
+      "source_id": "S009"
+    },
+    {
+      "pmid": "41674255",
+      "doi": "10.53738/REVMED.2026.22.949.e48267",
+      "pmcid": null,
+      "title": "[Cardiology : what's new in 2025].",
+      "abstract": "In 2025, significant progress has been made in the management of heart failure and cardiovascular diseases, driven by the emergence of new treatments whose effectiveness is now well-established. In cardiac imaging, artificial intelligence-enhanced MRI has become the reference examination for evaluating myopericardial syndromes, while photon-counting CT has markedly improved the assessment of coronary arteries. In addition, the introduction of 18F-flurpiridaz represents a major milestone in PET imaging. The field of electrophysiology also continues to expand with important innovations in arrhythmia management, anticoagulation strategies, and cardiac pacing techniques.",
+      "has_abstract": true,
+      "publication_date": "2026 Feb 11",
+      "journal": "Revue medicale suisse",
+      "publication_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41674255/",
+      "article_id": "41674255",
+      "source_id": "S010"
+    },
+    {
+      "pmid": "36334143",
+      "doi": "10.1186/s41181-022-00182-z",
+      "pmcid": "PMC9637077",
+      "title": "A practical fully automated radiosynthesis of [18F]Flurpiridaz on the module modular lab-pharmtracer without external purification.",
+      "abstract": "BACKGROUND: [18F]Flurpiridaz is a promising novel cardiac PET imaging tracer formed by the radiolabeling of pyridaben derivative with fluorine-18. Clinical studies on [18F]Flurpiridaz are currently at the phase III level for the assessment of MPI. Providing high image quality thanks to its relatively long half-life, F-18 is a high-potential radionuclide for the early detection of CAD. In this study, we aimed to develop a fully automated synthesis of [18F]Flurpiridaz without further preparative HPLC purification.\n\nRESULTS: Precursor 6 was obtained by multi-step synthesis starting from mucochloric acid (1) as a sole product with 35% yield and identified by spectroscopic measurement. Manually cold labeling experiments were performed using the stable isotope [19F]F, and TBA-HCO3 PTC provided desirable fluorinated compound with high yield. A fully automated [18F]Flurpiridaz synthesis on the ML-PT device provided 55-65% radiochemical yield with more than 98% radiochemical purity. The final product purification method demonstrated that [18F]Flurpiridaz could be obtained without an external preparative HPLC system as a pharmaceutical quality.\n\nCONCLUSION: A novel and fascinating strategy was developed for the fully automated synthesis of [18F]Flurpiridaz (7) on ML PT. Organic synthesis of precursor 6 was achieved with a desirable yield and characterized by NMR and HR-MS. A detailed set of cold experiments were completed for optimization conditions before hot trials and TBA-HCO3 increased molar activity with a minimum amount of side products. Radiolabeling showed that our self-designed automated synthesis method enables high radiochemical yield and radiochemical purity for the production of [18F]Flurpiridaz. The desirable radiopharmaceutical quality of the product was obtained without using an additional preparative HPLC system. [18F]Flurpiridaz (7) preserved its stability within 12 h and final specifications were consistent with the acceptance criteria in Ph. Eur. regulations.",
+      "has_abstract": true,
+      "publication_date": "2022 Nov 05",
+      "journal": "EJNMMI radiopharmacy and chemistry",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36334143/",
+      "source_id": "S011"
+    },
+    {
+      "pmid": "35024889",
+      "doi": "10.1007/s00259-022-05675-2",
+      "pmcid": "PMC9165260",
+      "title": "Role of sex hormones in modulating myocardial perfusion and coronary flow reserve.",
+      "abstract": "BACKGROUND: A growing body of evidence highlights sex differences in the diagnostic accuracy of cardiovascular imaging modalities. Nonetheless, the role of sex hormones in modulating myocardial perfusion and coronary flow reserve (CFR) is currently unclear. The aim of our study was to assess the impact of female and male sex hormones on myocardial perfusion and CFR.\n\nMETHODS: Rest and stress myocardial perfusion imaging (MPI) was conducted by small animal positron emission tomography (PET) with [18F]flurpiridaz in a total of 56 mice (7-8 months old) including gonadectomized (Gx) and sham-operated males and females, respectively. Myocardial [18F]flurpiridaz uptake (% injected dose per mL, % ID/mL) was used as a surrogate for myocardial perfusion at rest and following intravenous regadenoson injection, as previously reported. Apparent coronary flow reserve (CFRApp) was calculated as the ratio of stress and rest myocardial perfusion. Left ventricular (LV) morphology and function were assessed by cardiac magnetic resonance (CMR) imaging.\n\nRESULTS: Orchiectomy resulted in a significant decrease of resting myocardial perfusion (Gx vs. sham, 19.4 ± 1.0 vs. 22.2 ± 0.7 % ID/mL, p = 0.034), while myocardial perfusion at stress remained unchanged (Gx vs. sham, 27.5 ± 1.2 vs. 27.3 ± 1.2 % ID/mL, p = 0.896). Accordingly, CFRApp was substantially higher in orchiectomized males (Gx vs. sham, 1.43 ± 0.04 vs. 1.23 ± 0.05, p = 0.004), and low serum testosterone levels were linked to a blunted resting myocardial perfusion (r = 0.438, p = 0.020) as well as an enhanced CFRApp (r = -0.500, p = 0.007). In contrast, oophorectomy did not affect myocardial perfusion in females. Of note, orchiectomized males showed a reduced LV mass, stroke volume, and left ventricular ejection fraction (LVEF) on CMR, while no such effects were observed in oophorectomized females.\n\nCONCLUSION: Our experimental data in mice indicate that sex differences in myocardial perfusion are primarily driven by testosterone. Given the diagnostic importance of PET-MPI in clinical routine, further studies are warranted to determine whether testosterone levels affect the interpretation of myocardial perfusion findings in patients.",
+      "has_abstract": true,
+      "publication_date": "2022 Jun",
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35024889/",
+      "source_id": "S012"
+    },
+    {
+      "pmid": "40499888",
+      "doi": "10.1016/j.nuclcard.2025.102268",
+      "pmcid": "PMC12354261",
+      "title": "Technical evaluation of immediate back-to-back rest-stress positron emission tomography scanning with 18F-flurpiridaz.",
+      "abstract": "BACKGROUND: 18F-flurpiridaz is the newest positron emission tomography myocardial perfusion tracer approved in the US for evaluating myocardial ischemia and infarction (Flyrcado™, GE HealthCare). The 110 minutes half-life of 18F enables flurpiridaz to be made and shipped regionally; however, it also results in high levels of residual tracer activity for same-day rest/stress scanning. This study provides a technical evaluation of immediate back-to-back rest/stress flurpiridaz positron emission tomography (PET) with no delay, using a commercially available software medical device (mfiVerse™, MultiFunctional Imaging LLC) to correct for residual activity effects.\n\nMETHODS AND RESULTS: Retrospectively obtained separate-scan dynamic rest and pharmacologic stress flurpiridaz images in 11 subjects were digitally shifted and combined to model a 15 minute rest/stress procedure with rest scan from 0 to 8 minutes and stress scan from 8 to 15 minutes, providing a paired-sample study design. The modeling of residual tracer effects included both distributed activity and stress effects upon residual arterial input. Residual activity biased mean stress pixel values and myocardial blood flow (MBF) by +31% and +64%, respectively, as compared with the reference stress images without residual activity. These biases were each reduced to less than 1% after residual activity correction. Linear regression analysis found that corrected stress pixel values (r = .998) and MBF (r = .994) closely matched reference stress values, both being equivalent to separate-scan values to less than half of test-retest variability (P < .001). Summed stress scores averaged 2.5 points lower for uncorrected images versus the reference images, and averaged .4 points lower after correction.\n\nCONCLUSIONS: Within the study limitations, these results demonstrate that rest and stress flurpiridaz PET images can be obtained immediately back-to-back without rest-stress delay when accurate correction for residual activity is performed.",
+      "has_abstract": true,
+      "publication_date": "2025 Aug",
+      "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40499888/",
+      "article_id": "40499888",
+      "source_id": "S013"
+    },
+    {
+      "pmid": "40672505",
+      "doi": "10.1101/2025.07.07.25330013",
+      "pmcid": "PMC12265794",
+      "title": "Incremental diagnostic value of AI-derived coronary artery calcium in 18F-flurpiridaz PET Myocardial Perfusion Imaging.",
+      "abstract": "BACKGROUND: Positron Emission Tomography (PET) myocardial perfusion imaging (MPI) is a powerful tool for predicting coronary artery disease (CAD). Coronary artery calcium (CAC) provides incremental risk stratification to PET-MPI and enhances diagnostic accuracy. We assessed additive value of CAC score, derived from PET/CT attenuation maps to stress TPD results using the novel 18F-flurpiridaz tracer in detecting significant CAD.\n\nMETHODS AND RESULTS: Patients from 18F-flurpiridaz phase III clinical trial who underwent PET/CT MPI with 18F-flurpiridaz tracer, had available CT attenuation correction (CTAC) scans for CAC scoring, and underwent invasive coronary angiography (ICA) within a 6-month period between 2011 and 2013, were included. Total perfusion deficit (TPD) was quantified automatically, and CAC scores from CTAC scans were assessed using artificial intelligence (AI)-derived segmentation and manual scoring. Obstructive CAD was defined as ≥50% stenosis in Left Main (LM) artery, or 70% or more stenosis in any of the other major epicardial vessels. Prediction performance for CAD was assessed by comparing the area under receiver operating characteristic curve (AUC) for stress TPD alone and in combination with CAC score.Among 498 patients (72% males, median age 63 years) 30.1% had CAD. Incorporating CAC score resulted in a greater AUC: manual scoring (AUC=0.87, 95% Confidence Interval [CI] 0.34-0.90; p=0.015) and AI-based scoring (AUC=0.88, 95%CI 0.85-0.90; p=0.002) compared to stress TPD alone (AUC 0.84, 95% CI 0.80-0.92).\n\nCONCLUSIONS: Combining automatically derived TPD and CAC score enhances 18F-flurpiridaz PET MPI accuracy in detecting significant CAD, offering a method that can be routinely used with PET/CT scanners without additional scanning or technologist time.",
+      "has_abstract": true,
+      "publication_date": "2025 Jul 11",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "publication_types": [
+        "Journal Article",
+        "Preprint"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40672505/",
+      "source_id": "S014"
+    },
+    {
+      "pmid": "35484467",
+      "doi": "10.1007/s12350-022-02968-9",
+      "pmcid": "PMC9984310",
+      "title": "Rest/stress myocardial perfusion imaging by positron emission tomography with 18F-Flurpiridaz: A feasibility study in mice.",
+      "abstract": "BACKGROUND: Myocardial perfusion imaging by positron emission tomography (PET-MPI) is the current gold standard for quantification of myocardial blood flow. 18F-flurpiridaz was recently introduced as a valid alternative to currently used PET-MPI probes. Nonetheless, optimum scan duration and time interval for image analysis are currently unknown. Further, it is unclear whether rest/stress PET-MPI with 18F-flurpiridaz is feasible in mice.\n\nMETHODS: Rest/stress PET-MPI was performed with 18F-flurpiridaz (0.6-3.0 MBq) in 27 mice aged 7-8 months. Regadenoson (0.1 µg/g) was used for induction of vasodilator stress. Kinetic modeling was performed using a metabolite-corrected arterial input function. Image-derived myocardial 18F-flurpiridaz uptake was assessed for different time intervals by placing a volume of interest in the left ventricular myocardium.\n\nRESULTS: Tracer kinetics were best described by a two-tissue compartment model. K1 ranged from 6.7 to 20.0 mL·cm-3·min-1, while myocardial volumes of distribution (VT) were between 34.6 and 83.6 mL·cm-3. Of note, myocardial 18F-flurpiridaz uptake (%ID/g) was significantly correlated with K1 at rest and following pharmacological vasodilation for all time intervals assessed. However, while Spearman's coefficients (rs) ranged between 0.478 and 0.681, R2 values were generally low. In contrast, an excellent correlation of myocardial 18F-flurpiridaz uptake with VT was obtained, particularly when employing the averaged myocardial uptake from 20 to 40 min post tracer injection (R2 ≥ 0.98). Notably, K1 and VT were similarly sensitive to pharmacological vasodilation induction. Further, mean stress-to-rest ratios of K1, VT, and %ID/g 18F-flurpiridaz were virtually identical, suggesting that %ID/g 18F-flurpiridaz can be used to estimate coronary flow reserve (CFR) in mice.\n\nCONCLUSION: Our findings suggest that a simplified assessment of relative myocardial perfusion and CFR, based on image-derived tracer uptake, is feasible with 18F-flurpiridaz in mice, enabling high-throughput mechanistic CFR studies in rodents.",
+      "has_abstract": true,
+      "publication_date": "2023 Feb",
+      "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35484467/",
+      "source_id": "S015"
+    },
+    {
+      "pmid": "40630596",
+      "doi": "10.1101/2025.06.27.25330436",
+      "pmcid": "PMC12236872",
+      "title": "Dynamic frame-by-frame motion correction for 18F-flurpiridaz PET-MPI using convolution neural network.",
+      "abstract": "PURPOSE: Precise quantification of myocardial blood flow (MBF) and flow reserve (MFR) in 18F-flurpiridaz PET significantly relies on motion correction (MC). However, the manual frame-by-frame correction leads to significant inter-observer variability, time-consuming, and requires significant experience. We propose a deep learning (DL) framework for automatic MC of 18F-flurpiridaz PET.\n\nMETHODS: The method employs a 3D ResNet based architecture that takes 3D PET volumes and outputs motion vectors. It was validated using 5-fold cross-validation on data from 32 sites of a Phase III clinical trial (NCT01347710). Manual corrections from two experienced operators served as ground truth, and data augmentation using simulated vectors enhanced training robustness. The study compared the DL approach to both manual and standard non-AI automatic MC methods, assessing agreement and diagnostic accuracy using minimal segmental MBF and MFR.\n\nRESULTS: The area under the receiver operating characteristic curves (AUC) for significant CAD were comparable between DL-MC MBF, manual-MC MBF from Operators (AUC=0.897, 0.892 and 0.889, respectively; p>0.05), standard non-AI automatic MC (AUC=0.877; p>0.05) and significantly higher than No-MC (AUC=0.835; p<0.05). Similar findings were observed with MFR. The 95% confidence limits for agreement with the operator were ±0.49ml/g/min (mean difference = 0.00) for MFR and ±0.24ml/g/min (mean difference = 0.00) for MBF.\n\nCONCLUSION: DL-MC is significantly faster but diagnostically comparable to manual-MC. The quantitative results obtained with DL-MC for MBF and MFR are in excellent agreement with those manually corrected by experienced operators compared to standard non-AI automatic MC in patients undergoing 18F-flurpiridaz PET-MPI.",
+      "has_abstract": true,
+      "publication_date": "2025 Jul 01",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "publication_types": [
+        "Journal Article",
+        "Preprint"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40630596/",
+      "source_id": "S016"
+    },
+    {
+      "pmid": "40042636",
+      "doi": "10.1007/s00259-025-07174-6",
+      "pmcid": "PMC12221820",
+      "title": "Subendocardial quantification enhances coronary artery disease detection in 18F-flurpiridaz PET.",
+      "abstract": "PURPOSE: The new high resolution positron emission tomography (PET) myocardial perfusion imaging tracer, 18F-flurpiridaz, is set to enter clinical use soon following its recent regulatory approval. We developed an approach for evaluating subendocardial analysis for stress total perfusion deficit (TPD) and ischemic TPD, assessed its performance for detection of coronary artery disease (CAD) and compared these measures to transmural analysis and expert physician assessments.\n\nMETHODS: Myocardial perfusion image data from the 18F-flurpiridaz phase III clinical trial (NCT01347710) were used. The subendocardial layer was automatically defined on the left ventricular contours and used for the derivation of polar maps. Areas under the receiver operating characteristic curve (AUC) for quantitative and visual measures were evaluated for detecting CAD, defined as ≥ 50% stenosis by invasive coronary angiography.\n\nRESULTS: In total, 753 cases were analyzed, with a median age of 63 (interquartile range 56,69) and 69% male. AUC for detecting ≥ 50% stenosis was higher for subendocardial than transmural analysis for stress (0.795 vs. 0.762, respectively; p = 0.013) and ischemic (0.795 vs. 0.767, respectively; p = 0.049) TPD. Subendocardial and transmural TPD achieved diagnostic performance greater than or comparable to that of the readers' assessments in the total population as well as across subgroups of interest.\n\nCONCLUSION: Subendocardial analysis of ischemic perfusion improves the detection of CAD compared to transmural quantitative analysis or expert visual reading. These measures can be derived automatically with minimal user interaction. Integrating TPD quantitative measures could standardize the diagnostic approach for this novel tracer.",
+      "has_abstract": true,
+      "publication_date": "2025 Jul",
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase III"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40042636/",
+      "article_id": "40042636",
+      "source_id": "S017"
+    },
+    {
+      "pmid": "41261210",
+      "doi": "10.1007/s00259-025-07660-x",
+      "pmcid": "PMC12834570",
+      "title": "Dynamic frame-by-frame motion correction for 18F-flurpiridaz PET-MPI using convolution neural network.",
+      "abstract": "PURPOSE: Precise quantification of myocardial blood flow (MBF) and flow reserve (MFR) in 18F-flurpiridaz PET significantly relies on motion correction (MC). However, the manual frame-by-frame correction leads to significant inter-observer variability, time-consuming, and requires significant experience. We propose a deep learning (DL) framework for automatic MC of 18F-flurpiridaz PET.\n\nMETHODS: The method employs a 3D-ResNet based architecture that takes 3D PET volumes and outputs motion vectors. It was validated using 5-fold cross-validation on data from 32-sites of a Phase-III clinical trial (NCT01347710). Manual corrections from two experienced operators served as ground truth, and data augmentation using simulated vectors enhanced training robustness. The study compared the DL approach to both manual and standard non-AI automatic MC methods, assessing agreement and diagnostic accuracy using minimal segmental stress MBF and MFR.\n\nRESULTS: The area under the receiver operating characteristic curves (AUC) for significant CAD were comparable between DL-MC stress MBF, manual-MC stress MBF from Operators (AUC = 0.897, 0.892 and 0.889, respectively; p > 0.05), standard non-AI automatic MC (AUC = 0.877; p > 0.05) and significantly higher than No-MC (AUC = 0.835; p < 0.05). Similar findings were observed with MFR. The 95% confidence limits for agreement with the operator were ± 0.49 (mean difference = 0.00) for MFR and ± 0.24 ml/g/min (mean difference = 0.00) for stress MBF.\n\nCONCLUSION: DL-MC is significantly faster but diagnostically comparable to manual-MC. The quantitative results obtained with DL-MC for stress MBF and MFR are in excellent agreement with those manually corrected by experienced operators compared to standard non-AI automatic MC in patients undergoing 18F-flurpiridaz PET-MPI.",
+      "has_abstract": true,
+      "publication_date": "2026 Mar",
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41261210/",
+      "article_id": "41261210",
+      "source_id": "S018"
+    },
+    {
+      "pmid": "32758064",
+      "doi": "10.1177/1536012120947506",
+      "pmcid": "PMC7543149",
+      "title": "Preliminary and Comparative Experiment Study Between 18F-Flurpiridaz and 13N-NH3·H2O Myocardial Perfusion Imaging With PET/CT in Miniature Pigs.",
+      "abstract": "OBJECTVES: To comparatively explore the differences between 18F-Flurpiridaz and 13N-NH3·H2O PET/CT myocardial perfusion imaging in miniature pigs.\n\nMETHODS: Ten Bama minipigs were divided into normal group and myocardial infarction group. The changes of the ratio of left ventricular myocardium to main organs with time were calculated and the best imaging time was confirmed for 18F-Flurpiridaz imaging in normal group. The image quality score, summed rest score(SRS), Extend, total perfusion deficit(TPD) and left ventricle ejection fraction(LVEF) were respectively compared for 18F-Flurpiridaz and 13N-NH3·H2O in infarction group.\n\nRESULTS: 18F-Flurpiridaz was rapid distributed in myocardium, and the background counts of cardiac cavity were very low, and no obvious interference extracardiac radioactivity was observed. The radioactive ratio of the left ventricular myocardium to cardiac blood pool and adjacent liver were high. Compared with 13N-NH3·H2O, there were no significant differences in functional parameters, including SRS, Extend, TPD and LVEF.\n\nCONCLUSION: The results preliminaryly show that 18F-FIurpiridaz is a promising positron MPI agent with good image quality, ability of accurately evaluating cardiac function, and also convenience for application.",
+      "has_abstract": true,
+      "publication_date": "2020",
+      "journal": "Molecular imaging",
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32758064/",
+      "source_id": "S019"
+    },
+    {
+      "pmid": "32002847",
+      "doi": "10.1007/s12350-020-02034-2",
+      "pmcid": null,
+      "title": "Added value of myocardial blood flow using 18F-flurpiridaz PET to diagnose coronary artery disease: The flurpiridaz 301 trial.",
+      "abstract": "BACKGROUND: 18F-Flurpiridaz is a promising investigational radiotracer for PET myocardial perfusion imaging with favorable properties for quantification of myocardial blood flow (MBF). We sought to validate the incremental diagnostic value of absolute MBF quantification in a large multicenter trial against quantitative coronary angiography.\n\nMETHODS: We retrospectively analyzed a subset of patients (N = 231) from the first phase 3 flurpiridaz trial (NCT01347710). Dynamic PET data at rest and pharmacologic stress were fit to a previously validated 2-tissue-compartment model. Absolute MBF and myocardial flow reserve (MFR) were compared with coronary artery disease severity quantified by invasive coronary angiography on a per-patient and per-vessel basis.\n\nRESULTS: Stress MBF per-vessel accurately identified obstructive disease (c-index 0.79) and progressively declined with increasing stenosis severity (2.35 ± 0.71 in patients without CAD; 1.92 ± 0.49 in non-obstructed territories of CAD patients; and 1.54 ± 0.50 in diseased territories, P < 0.05). MFR similarly declined with increasing stenosis severity (3.03 ± 0.94; 2.69 ± 0.95; and 2.33 ± 0.86, respectively, P < 0.05). In multivariable logistic regression modeling, stress MBF and MFR provided incremental diagnostic value beyond patient characteristics and relative perfusion analysis.\n\nCONCLUSIONS: Clinical myocardial blood flow measurement with 18F-flurpiridaz cardiac PET shows promise for routine application.",
+      "has_abstract": true,
+      "publication_date": "2021 Oct",
+      "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32002847/",
+      "source_id": "S020"
+    },
+    {
+      "pmid": "31939599",
+      "doi": "10.1590/1414-431X20199136",
+      "pmcid": "PMC6967117",
+      "title": "Enhanced external counterpulsation improves cardiac function in Beagles after cardiopulmonary resuscitation.",
+      "abstract": "The aim of this study was to investigate the influence of enhanced external counterpulsation (EECP) on the cardiac function of beagle dogs after prolonged ventricular fibrillation. Twenty-four adult male beagles were randomly divided into control and EECP groups. Ventricular fibrillation was induced in the animals for 12 min, followed by 2 min of cardiopulmonary resuscitation. They then received EECP therapy for 4 h (EECP group) or not (control group). The hemodynamics was monitored using the PiCCO2 system. Blood gas and hemorheology were assessed at baseline and at 1, 2, and 4 h after return of spontaneous circulation (ROSC). The myocardial blood flow (MBF) was quantified by 18F-flurpiridaz PET myocardial perfusion imaging at baseline and 4 h after ROSC. Survival time of the animals was recorded within 24 h. Ventricular fibrillation was successfully induced in all animals, and they achieved ROSC after cardiopulmonary resuscitation. Survival time of the control group was shorter than that of the EECP group [median of 8 h (min 8 h, max 21 h) vs median of 24 h (min 16 h, max 24 h) (Kaplan Meyer plot analysis, P=0.0152). EECP improved blood gas analysis findings and increased the coronary perfusion pressure and MBF value. EECP also improved the cardiac function of Beagles after ROSC in multiple aspects, significantly increased blood flow velocity, and decreased plasma viscosity, erythrocyte aggregation index, and hematocrit levels. EECP improved the hemodynamics of beagle dogs and increased MBF, subsequently improving cardiac function and ultimately improving the survival time of animals after ROSC.",
+      "has_abstract": true,
+      "publication_date": "2020",
+      "journal": "Brazilian journal of medical and biological research = Revista brasileira de pesquisas medicas e biologicas",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31939599/",
+      "source_id": "S021"
+    },
+    {
+      "pmid": "30334228",
+      "doi": "10.1007/s10554-018-1469-z",
+      "pmcid": "PMC6454078",
+      "title": "Moving into the next era of PET myocardial perfusion imaging: introduction of novel 18F-labeled tracers.",
+      "abstract": "The heart failure epidemic continues to rise with coronary artery disease as one of its main causes. Novel concepts for risk stratification to guide the referring cardiologist towards revascularization procedures are of significant value. Myocardial perfusion imaging using single-photon emission computed tomography (SPECT) agents has demonstrated high accuracy for the detection of clinically relevant stenoses. With positron emission tomography (PET) becoming more widely available, mainly due to its diagnostic performance in oncology, perfusion imaging with that modality is more practical than in the past and overcomes existing limitations of SPECT MPI. Advantages of PET include more reliable quantification of absolute myocardial blood flow, the routine use of computed tomography for attenuation correction, a higher spatiotemporal resolution and a higher count sensitivity. Current PET radiotracers such as rubidium-82 (half-life, 76 s), oxygen-15 water (2 min) or nitrogen-13 ammonia (10 min) are labeled with radionuclides with very short half-lives, necessitating that stress imaging is performed under pharmacological vasodilator stress instead of exercise testing. However, with the introduction of novel 18F-labeled MPI PET radiotracers (half-life, 110 min), the intrinsic advantages of PET can be combined with exercise testing. Additional advantages of those radiotracers include, but are not limited to: potentially improved cost-effectiveness due to the use of pre-existing delivery systems and superior imaging qualities, mainly due to the shortest positron range among available PET MPI probes. In the present review, widely used PET MPI radiotracers will be reviewed and potential novel 18F-labeled perfusion radiotracers will be discussed.",
+      "has_abstract": true,
+      "publication_date": "2019 Mar",
+      "journal": "The international journal of cardiovascular imaging",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30334228/",
+      "source_id": "S022"
+    }
+  ],
+  "patents": null,
+  "manufacturing": null,
+  "economics": null,
+  "recommendation": {
+    "category": "наблюдать",
+    "reason": "Недостаточно подтвержденных сведений для инвестиционного решения.",
+    "next_step": "Заполнить пробелы экспертной оценки."
+  },
+  "sources": [
+    {
+      "source_id": "S001",
+      "source_type": "ClinicalTrials.gov",
+      "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+      "content": {
+        "candidate_key": "18f-flurpiridaz",
+        "molecule": "18F-Flurpiridaz",
+        "registry": "ClinicalTrials.gov",
+        "registry_id": "NCT07761910",
+        "countries": [
+          "United States"
+        ],
+        "conditions": [
+          "Non Small Cell Lung Cancer",
+          "Cardiotoxicity",
+          "Locally Advanced Non-Small Cell Lung Cancer",
+          "Radiation Therapy"
+        ],
+        "phases": [
+          "PHASE2"
+        ],
+        "role": "experimental",
+        "verification": "registry_api",
+        "modality": "unknown",
+        "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+        "event_date": "2026-11-10",
+        "event_type": "trial_record_updated",
+        "sponsor": "Indiana University",
+        "collection_method": "REST API",
+        "intervention_type": "",
+        "trial_details": {
+          "nct_id": "NCT07761910",
+          "title": "Prospective Study on Radiation Induced Cardiotoxicity Assessed By PET-CT for Locally Advanced Non-Small Cell Lung Cancer (NSCLC)",
+          "status": {
+            "statusVerifiedDate": "2026-11",
+            "overallStatus": "RECRUITING",
+            "expandedAccessInfo": {
+              "hasExpandedAccess": false
+            },
+            "startDateStruct": {
+              "date": "2027-01",
+              "type": "ESTIMATED"
+            },
+            "primaryCompletionDateStruct": {
+              "date": "2027-07",
+              "type": "ESTIMATED"
+            },
+            "completionDateStruct": {
+              "date": "2027-10",
+              "type": "ESTIMATED"
+            },
+            "studyFirstSubmitDate": "2026-07-22",
+            "studyFirstSubmitQcDate": "2026-08-10",
+            "studyFirstPostDateStruct": {
+              "date": "2026-08-12",
+              "type": "ACTUAL"
+            },
+            "lastUpdateSubmitDate": "2026-11-05",
+            "lastUpdatePostDateStruct": {
+              "date": "2026-11-10",
+              "type": "ACTUAL"
+            }
+          },
+          "description": {
+            "briefSummary": "Prospective clinical study designed to evaluate damage to the heart after receiving standard of care chemotherapy and radiation therapy for locally advanced Non-Small Cell Lung Cancer (NSCLC).",
+            "detailedDescription": "As the survival for NSCLC has gradually improved, there is increasing concern about long term radiation-induced cardiac toxicities and support in minimizing the dose to the left anterior descending artery. Myocardial perfusion (the delivery of blood to the heart muscle) evaluated by PET CT scans could be a useful tool to assess early cardiac damage by radiation, so this study will prospectively and quantitatively assess myocardial blood flow and myocardial flow reserve with 18F-Flurpiridaz PET CT prior to and after radiation therapy."
+          },
+          "design": {
+            "studyType": "INTERVENTIONAL",
+            "phases": [
+              "PHASE2"
+            ],
+            "designInfo": {
+              "allocation": "NA",
+              "interventionModel": "SINGLE_GROUP",
+              "primaryPurpose": "DIAGNOSTIC",
+              "maskingInfo": {
+                "masking": "NONE"
+              }
+            },
+            "enrollmentInfo": {
+              "count": 10,
+              "type": "ESTIMATED"
+            }
+          },
+          "arms_and_interventions": {
+            "armGroups": [
+              {
+                "label": "PET/CT 18F-Flurpiridaz Rest/Stress Test",
+                "type": "EXPERIMENTAL",
+                "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment.",
+                "interventionNames": [
+                  "Diagnostic Test: PET/CT 18F-Flurpiridaz Rest/Stress Test",
+                  "Device: Coronary CT Angiography (CCTA)",
+                  "Drug: 18F-Flurpiridaz"
+                ]
+              }
+            ],
+            "interventions": [
+              {
+                "type": "DIAGNOSTIC_TEST",
+                "name": "PET/CT 18F-Flurpiridaz Rest/Stress Test",
+                "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment.",
+                "armGroupLabels": [
+                  "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+                ]
+              },
+              {
+                "type": "DEVICE",
+                "name": "Coronary CT Angiography (CCTA)",
+                "description": "Coronary computed tomographic angiography (CCTA) scan is a highly accurate noninvasive technique for detection of coronary artery plaque.",
+                "armGroupLabels": [
+                  "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+                ]
+              },
+              {
+                "type": "DRUG",
+                "name": "18F-Flurpiridaz",
+                "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment",
+                "armGroupLabels": [
+                  "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+                ]
+              }
+            ]
+          },
+          "eligibility": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 at time of consent\n2. Ability to provide written informed consent and HIPAA authorization\n3. Stage III NSCLC per AJCC 8th edition guideline, confirmed by pathological diagnosis and PET/CT.\n4. To receive standard definitive concurrent chemoradiation therapy per NCCN guidelines.\n5. Tumor estimated to be within 2cm of heart contour or anticipated MHD\\>10Gy per treating physician.\n\nExclusion Criteria:\n\n1. Patients treated with stereotactic body radiotherapy (SBRT).\n2. Prior thoracic radiotherapy.\n\nExclusion for Coronary computed tomography angiography (CCTA)\n\n1. History of a severe anaphylactic reaction to iodinated contrast.\n2. Renal insufficiency (defined as estimated CrCl less than 30 mL/min).\n3. Inability to hold breath for more than 5 seconds.\n4. Patients on radioactive iodine therapy.\n\nExclusion for 18F-Flurpiridaz PET/CT Test\n\n1. Second-degree AV block, third-degree AV block, and sinus node disease (such as sick sinus syndrome or symptomatic bradycardia) without a functioning pacemaker.\n\n   Note: Resting 12-lead EKG will be ordered at the time of enrollment to be performed prior to PET/CT stress test.\n2. Patients with bronchospastic diseases including asthma and chronic obstructive pulmonary disease (COPD) who have an acute exacerbation or active wheezing (a high-pitched, musical, adventitious lung sound produced by airflow through the narrowed airways) on the day of PET CT exam.\n3. Patients who are hypotensive (systolic blood pressure less than 90 mm Hg) on the day of the PET/CT scan.",
+            "healthyVolunteers": false,
+            "sex": "ALL",
+            "minimumAge": "18 Years",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "outcomes": {
+            "primaryOutcomes": [
+              {
+                "measure": "Change of MBF (myocardial blood flow)",
+                "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+              }
+            ],
+            "secondaryOutcomes": [
+              {
+                "measure": "Changes in myocardial blood flow to the cardiac base",
+                "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+              },
+              {
+                "measure": "Changes in myocardial blood flow to the left ventricle",
+                "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+              },
+              {
+                "measure": "Changes in myocardial blood flow to right coronary artery",
+                "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+              },
+              {
+                "measure": "Changes in myocardial blood flow to left circumflex artery",
+                "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+              }
+            ]
+          },
+          "has_results": false,
+          "participant_flow": null,
+          "baseline_characteristics": null,
+          "outcome_results": null,
+          "adverse_events": null,
+          "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+          "retrieved_at": "2026-12-03T07:01:48.106006+00:00",
+          "snapshot_file": "clinicaltrials_snapshot_20261203_070148_116001Z.json"
+        }
+      }
+    },
+    {
+      "source_id": "S002",
+      "source_type": "pubchem",
+      "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11405965",
+      "content": {
+        "pubchem_cid": 11405965,
+        "formula": "C18H22ClFN2O3",
+        "molecular_weight": "367.8",
+        "inchikey": "RMXZKEPDYBTFOS-LRFGSCOBSA-N",
+        "smiles": "CC(C)(C)N1C(=O)C(=C(C=N1)OCC2=CC=C(C=C2)COCC[18F])Cl",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11405965"
+      }
+    },
+    {
+      "source_id": "S003",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26035516/",
+      "content": {
+        "pmid": "26035516",
+        "doi": "10.1097/MNM.0000000000000346",
+        "pmcid": null,
+        "title": "Cardiac applications of PET.",
+        "abstract": "Routine use of cardiac positron emission tomography (PET) applications has been increasing but has not replaced cardiac single-photon emission computerized tomography (SPECT) studies yet. The majority of cardiac PET tracers, with the exception of fluorine-18 fluorodeoxyglucose (18F-FDG), are not widely available, as they require either an onsite cyclotron or a costly generator for their production. 18F-FDG PET imaging has high sensitivity for the detection of hibernating/viable myocardium and has replaced Tl-201 SPECT imaging in centers equipped with a PET/CT camera. PET myocardial perfusion imaging with various tracers such as Rb-82, N-13 ammonia, and O-15 H2O has higher sensitivity and specificity than myocardial perfusion SPECT for the detection of coronary artery disease (CAD). In particular, quantitative PET measurements of myocardial perfusion help identify subclinical coronary stenosis, better define the extent and severity of CAD, and detect ischemia when there is balanced reduction in myocardial perfusion due to three-vessel or main stem CAD. Fusion images of PET perfusion and CT coronary artery calcium scoring or CT coronary angiography provide additional complementary information and improve the detection of CAD. PET studies with novel 18F-labeled perfusion tracers such as 18F-flurpiridaz and 18F-FBnTP have yielded high sensitivity and specificity in the diagnosis of CAD. These tracers are still being tested in humans, and, if approved for clinical use, they will be commercially and widely available. In addition to viability studies, 18F-FDG PET can also be utilized to detect inflammation/infection in various conditions such as endocarditis, sarcoidosis, and atherosclerosis. Some recent series have obtained encouraging results for the detection of endocarditis in patients with intracardiac devices and prosthetic valves. PET tracers for cardiac neuronal imaging, such as C-11 HED, help assess the severity of heart failure and post-transplant cardiac reinnervation, and understand the pathogenesis of arrhytmias. The other uncommon applications of cardiac PET include NaF imaging to identify calcium deposition in atherosclerotic plaques and β-amyloid imaging to diagnose cardiac amyloid involvement. 18F-FDG imaging with a novel PET/MR camera has been reported to be very sensitive and specific for the differentiation between malignant and nonmalignant cardiac masses. The other potential applications of PET/MR are cardiac infectious/inflammatory conditions such as endocarditis.",
+        "has_abstract": true,
+        "publication_date": "2015 Oct",
+        "journal": "Nuclear medicine communications",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/26035516/"
+      }
+    },
+    {
+      "source_id": "S004",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34928321/",
+      "content": {
+        "pmid": "34928321",
+        "doi": "10.1093/ehjci/jeab267",
+        "pmcid": "PMC9671402",
+        "title": "18F-flurpiridaz positron emission tomography segmental and territory myocardial blood flow metrics: incremental value beyond perfusion for coronary artery disease categorization.",
+        "abstract": "AIMS: We determined the feasibility and diagnostic performance of segmental 18F-flurpiridaz myocardial blood flow (MBF) measurement by positron emission tomography (PET) compared with the standard territory method, and assessed whether flow metrics provide incremental diagnostic value beyond relative perfusion quantitation (PQ).\n\nMETHODS AND RESULTS: All evaluable pharmacological stress patients from the Phase III trial of 18F-flurpiridaz were included (n = 245) and blinded flow metrics obtained. For each coronary territory, the segmental flow metric was defined as the lowest 17-segment stress MBF (SMBF), myocardial flow reserve (MFR), or relative flow reserve (RFR) value. Diagnostic performances of segmental and territory MBF metrics were compared by receiver operating characteristic (ROC) areas under the curve (AUC). A multiple logistic model was used to evaluate whether flow metrics provided incremental diagnostic value beyond PQ alone. The diagnostic performances of segmental flow metrics were higher than their territory counterparts; SMBF AUC = 0.761 vs. 0.737; MFR AUC = 0.699 vs. 0.676; and RFR AUC = 0.716 vs. 0.635, respectively (P < 0.001 for all). Similar results were obtained for per-vessel coronary artery disease (CAD) ≥70% stenosis categorization and per-patient analyses. Combinatorial analyses revealed that only SMBF significantly improved the diagnostic performance of PQ in CAD ≥50% stenoses, with PQ AUC = 0.730, PQ + segmental SMBF AUC = 0.782 (P < 0.01), and PQ + territory SMBF AUC = 0.771 (P < 0.05). No flow metric improved diagnostic performance when combined with PQ in CAD ≥70% stenoses.\n\nCONCLUSION: Assessment of segmental MBF metrics with 18F-flurpiridaz is feasible and improves flow-based epicardial CAD detection. When combined with PQ, only SMBF provides additive diagnostic performance in moderate CAD.",
+        "has_abstract": true,
+        "publication_date": "2022 Nov 17",
+        "journal": "European heart journal. Cardiovascular Imaging",
+        "publication_types": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34928321/",
+        "article_id": "34928321"
+      }
+    },
+    {
+      "source_id": "S005",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36593382/",
+      "content": {
+        "pmid": "36593382",
+        "doi": "10.1007/s40119-022-00295-1",
+        "pmcid": "PMC9986170",
+        "title": "Emerging PET Tracers in Cardiac Molecular Imaging.",
+        "abstract": "18F-fluorodeoxyglucose (FDG) and 18F-sodium fluoride (NaF) represent emerging PET tracers used to assess atherosclerosis-related inflammation and molecular calcification, respectively. By localizing to sites with high glucose utilization, FDG has been used to assess myocardial viability for decades, and its role in evaluating cardiac sarcoidosis has come to represent a major application. In addition to determining late-stage changes such as loss of perfusion or viability, by targeting mechanisms present in atherosclerosis, PET-based techniques have the ability to characterize atherogenesis in the early stages to guide intervention. Although it was once thought that FDG would be a reliable indicator of ongoing plaque formation, micro-calcification as portrayed by NaF-PET/CT appears to be a superior method of monitoring disease progression. PET imaging with NaF has the additional advantage of being able to determine abnormal uptake due to coronary artery disease, which is obscured by physiologic myocardial activity on FDG-PET/CT. In this review, we discuss the evolving roles of FDG, NaF, and other PET tracers in cardiac molecular imaging.",
+        "has_abstract": true,
+        "publication_date": "2023 Mar",
+        "journal": "Cardiology and therapy",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36593382/"
+      }
+    },
+    {
+      "source_id": "S006",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41164874/",
+      "content": {
+        "pmid": "41164874",
+        "doi": "10.1161/CIRCIMAGING.125.019142",
+        "pmcid": null,
+        "title": "Relative Flow Reserve and 18F-Flurpiridaz: Help, Hype, or Harm in Clinical Cardiac PET?",
+        "abstract": "",
+        "has_abstract": false,
+        "publication_date": "2025 Nov",
+        "journal": "Circulation. Cardiovascular imaging",
+        "publication_types": [
+          "Editorial",
+          "Comment"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41164874/",
+        "article_id": "41164874"
+      }
+    },
+    {
+      "source_id": "S007",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38901966/",
+      "content": {
+        "pmid": "38901966",
+        "doi": "10.2967/jnmt.124.267826",
+        "pmcid": null,
+        "title": "Image Quality of Cardiac Silicon Photomultiplier PET/CT Using an Infant Phantom of Extremely Low Birth Weight.",
+        "abstract": "The lack of pediatrics-specific equipment for nuclear medicine imaging has resulted in insufficient diagnostic information for newborns, especially low-birth-weight infants. Although PET offers high spatial resolution and low radiation exposure, its use in newborns is limited. This study investigated the feasibility of cardiac PET imaging using the latest silicon photomultiplier (SiPM) PET technology in infants of extremely low birth weight (ELBW) using a phantom model. Methods: The study used a phantom model representing a 500-g ELBW infant with brain, cardiac, liver, and lung tissues. The cardiac tissue included a 3-mm-thick defect mimicking myocardial infarction. Organ tracer concentrations were calculated assuming 18F-FDG myocardial viability scans and 18F-flurpiridaz myocardial perfusion scans and were added to the phantom organs. Imaging was performed using an SiPM PET/CT scanner with a 5-min acquisition. The data acquired in list mode were reconstructed using 3-dimensional ordered-subsets expectation maximization with varying iterations. Image evaluation was based on the depiction of the myocardial defect compared with normal myocardial accumulation. Results: Increasing the number of iterations improved the contrast of the myocardial defect for both tracers, with 18F-flurpiridaz showing higher contrast than 18F-FDG. However, even at 50 iterations, both tracers overestimated the defect accumulation. A bull's-eye image can display the flow metabolism mismatch using images from both tracers. Conclusion: SiPM PET enabled cardiac PET imaging in a 500-g ELBW phantom with a 1-g heart. However, there were limitations in adequately depicting these defects. Considering the image quality and defect contrast,18F-flurpiridaz appears more desirable than 18F-FDG if only one of the two can be used.",
+        "has_abstract": true,
+        "publication_date": "2024 Sep 05",
+        "journal": "Journal of nuclear medicine technology",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38901966/"
+      }
+    },
+    {
+      "source_id": "S008",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34967914/",
+      "content": {
+        "pmid": "34967914",
+        "doi": "10.1007/s00259-021-05643-2",
+        "pmcid": null,
+        "title": "Improved myocardial blood flow estimation with residual activity correction and motion correction in 18F-flurpiridaz PET myocardial perfusion imaging.",
+        "abstract": "PURPOSE: We sought to evaluate the diagnostic performance for coronary artery disease (CAD) of myocardial blood flow (MBF) quantification with 18F-flurpiridaz PET using motion correction (MC) and residual activity correction (RAC).\n\nMETHODS: In total, 231 patients undergoing same-day pharmacologic rest and stress 18F-flurpiridaz PET from Phase III Flurpiridaz trial (NCT01347710) were studied. Frame-by-frame MC was performed and RAC was accomplished by subtracting the rest residual counts from the dynamic stress polar maps. MBF and myocardial flow reserve (MFR) were derived with a two-compartment early kinetic model for the entire left ventricle (global), each coronary territory, and 17-segment. Global and minimal values of three territorial (minimal vessel) and segmental estimation (minimal segment) of stress MBF and MFR were evaluated in the prediction of CAD. MBF and MFR were evaluated with and without MC and RAC (1: no MC/no RAC, 2: no MC/RAC, 3: MC/RAC).\n\nRESULTS: The area-under the receiver operating characteristics curve (AUC [95% confidence interval]) of stress MBF with MC/RAC was higher for minimal segment (0.89 [0.85-0.94]) than for minimal vessel (0.86 [0.81-0.92], p = 0.03) or global estimation (0.81 [0.75-0.87], p < 0.0001). The AUC of MFR with MC/RAC was higher for minimal segment (0.87 [0.81-0.93]) than for minimal vessel (0.83 [0.76-0.90], p = 0.014) or global estimation (0.77 [0.69-0.84], p < 0.0001). The AUCs of minimal segment stress MBF and MFR with MC/RAC were higher compared to those with no MC/RAC (p < 0.001 for both) or no MC/no RAC (p < 0.0001 for both).\n\nCONCLUSIONS: Minimal segment MBF or MFR estimation with MC and RAC improves the diagnostic performance for obstructive CAD compared to global assessment.",
+        "has_abstract": true,
+        "publication_date": "2022 May",
+        "journal": "European journal of nuclear medicine and molecular imaging",
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34967914/"
+      }
+    },
+    {
+      "source_id": "S009",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33175302/",
+      "content": {
+        "pmid": "33175302",
+        "doi": "10.1007/s12350-020-02434-4",
+        "pmcid": null,
+        "title": "The \"fixed\" SPECT MPI defect: Where are we and where should we be going?",
+        "abstract": "This brief review focuses on reasons why myocardial perfusion imaging (MPI) SPECT defects may appear \"fixed\" (rest vs stress). A combination of technical and physiology factors are responsible in most cases and are discussed. Perhaps the major reason defects will appear fixed is that there is no absolute quantitative measurement of myocardial blood flow (MBF, rest and stress) with which to assess the magnitude and potential direction of change in the defect vs reference zone with stress. Cardiac PET MPI provides absolute measurements of MBF required to understand the clinical significance of the SPECT \"fixed\" defect and are highlighted. Emphasis is given to use of the actual MBF measurements though indexing stress MBF to that of truly normal subjects (RFR or FFRPET) will prove useful in recognition of multi-vessel CAD. The availability of 18F flurpiridaz for clinical use is likely to encourage more widespread adoption of cardiac PET MPI for evaluation of patients with known or suspected CAD.",
+        "has_abstract": true,
+        "publication_date": "2021 Apr",
+        "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+        "publication_types": [
+          "Editorial"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33175302/"
+      }
+    },
+    {
+      "source_id": "S010",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41674255/",
+      "content": {
+        "pmid": "41674255",
+        "doi": "10.53738/REVMED.2026.22.949.e48267",
+        "pmcid": null,
+        "title": "[Cardiology : what's new in 2025].",
+        "abstract": "In 2025, significant progress has been made in the management of heart failure and cardiovascular diseases, driven by the emergence of new treatments whose effectiveness is now well-established. In cardiac imaging, artificial intelligence-enhanced MRI has become the reference examination for evaluating myopericardial syndromes, while photon-counting CT has markedly improved the assessment of coronary arteries. In addition, the introduction of 18F-flurpiridaz represents a major milestone in PET imaging. The field of electrophysiology also continues to expand with important innovations in arrhythmia management, anticoagulation strategies, and cardiac pacing techniques.",
+        "has_abstract": true,
+        "publication_date": "2026 Feb 11",
+        "journal": "Revue medicale suisse",
+        "publication_types": [
+          "English Abstract",
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41674255/",
+        "article_id": "41674255"
+      }
+    },
+    {
+      "source_id": "S011",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36334143/",
+      "content": {
+        "pmid": "36334143",
+        "doi": "10.1186/s41181-022-00182-z",
+        "pmcid": "PMC9637077",
+        "title": "A practical fully automated radiosynthesis of [18F]Flurpiridaz on the module modular lab-pharmtracer without external purification.",
+        "abstract": "BACKGROUND: [18F]Flurpiridaz is a promising novel cardiac PET imaging tracer formed by the radiolabeling of pyridaben derivative with fluorine-18. Clinical studies on [18F]Flurpiridaz are currently at the phase III level for the assessment of MPI. Providing high image quality thanks to its relatively long half-life, F-18 is a high-potential radionuclide for the early detection of CAD. In this study, we aimed to develop a fully automated synthesis of [18F]Flurpiridaz without further preparative HPLC purification.\n\nRESULTS: Precursor 6 was obtained by multi-step synthesis starting from mucochloric acid (1) as a sole product with 35% yield and identified by spectroscopic measurement. Manually cold labeling experiments were performed using the stable isotope [19F]F, and TBA-HCO3 PTC provided desirable fluorinated compound with high yield. A fully automated [18F]Flurpiridaz synthesis on the ML-PT device provided 55-65% radiochemical yield with more than 98% radiochemical purity. The final product purification method demonstrated that [18F]Flurpiridaz could be obtained without an external preparative HPLC system as a pharmaceutical quality.\n\nCONCLUSION: A novel and fascinating strategy was developed for the fully automated synthesis of [18F]Flurpiridaz (7) on ML PT. Organic synthesis of precursor 6 was achieved with a desirable yield and characterized by NMR and HR-MS. A detailed set of cold experiments were completed for optimization conditions before hot trials and TBA-HCO3 increased molar activity with a minimum amount of side products. Radiolabeling showed that our self-designed automated synthesis method enables high radiochemical yield and radiochemical purity for the production of [18F]Flurpiridaz. The desirable radiopharmaceutical quality of the product was obtained without using an additional preparative HPLC system. [18F]Flurpiridaz (7) preserved its stability within 12 h and final specifications were consistent with the acceptance criteria in Ph. Eur. regulations.",
+        "has_abstract": true,
+        "publication_date": "2022 Nov 05",
+        "journal": "EJNMMI radiopharmacy and chemistry",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36334143/"
+      }
+    },
+    {
+      "source_id": "S012",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35024889/",
+      "content": {
+        "pmid": "35024889",
+        "doi": "10.1007/s00259-022-05675-2",
+        "pmcid": "PMC9165260",
+        "title": "Role of sex hormones in modulating myocardial perfusion and coronary flow reserve.",
+        "abstract": "BACKGROUND: A growing body of evidence highlights sex differences in the diagnostic accuracy of cardiovascular imaging modalities. Nonetheless, the role of sex hormones in modulating myocardial perfusion and coronary flow reserve (CFR) is currently unclear. The aim of our study was to assess the impact of female and male sex hormones on myocardial perfusion and CFR.\n\nMETHODS: Rest and stress myocardial perfusion imaging (MPI) was conducted by small animal positron emission tomography (PET) with [18F]flurpiridaz in a total of 56 mice (7-8 months old) including gonadectomized (Gx) and sham-operated males and females, respectively. Myocardial [18F]flurpiridaz uptake (% injected dose per mL, % ID/mL) was used as a surrogate for myocardial perfusion at rest and following intravenous regadenoson injection, as previously reported. Apparent coronary flow reserve (CFRApp) was calculated as the ratio of stress and rest myocardial perfusion. Left ventricular (LV) morphology and function were assessed by cardiac magnetic resonance (CMR) imaging.\n\nRESULTS: Orchiectomy resulted in a significant decrease of resting myocardial perfusion (Gx vs. sham, 19.4 ± 1.0 vs. 22.2 ± 0.7 % ID/mL, p = 0.034), while myocardial perfusion at stress remained unchanged (Gx vs. sham, 27.5 ± 1.2 vs. 27.3 ± 1.2 % ID/mL, p = 0.896). Accordingly, CFRApp was substantially higher in orchiectomized males (Gx vs. sham, 1.43 ± 0.04 vs. 1.23 ± 0.05, p = 0.004), and low serum testosterone levels were linked to a blunted resting myocardial perfusion (r = 0.438, p = 0.020) as well as an enhanced CFRApp (r = -0.500, p = 0.007). In contrast, oophorectomy did not affect myocardial perfusion in females. Of note, orchiectomized males showed a reduced LV mass, stroke volume, and left ventricular ejection fraction (LVEF) on CMR, while no such effects were observed in oophorectomized females.\n\nCONCLUSION: Our experimental data in mice indicate that sex differences in myocardial perfusion are primarily driven by testosterone. Given the diagnostic importance of PET-MPI in clinical routine, further studies are warranted to determine whether testosterone levels affect the interpretation of myocardial perfusion findings in patients.",
+        "has_abstract": true,
+        "publication_date": "2022 Jun",
+        "journal": "European journal of nuclear medicine and molecular imaging",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35024889/"
+      }
+    },
+    {
+      "source_id": "S013",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40499888/",
+      "content": {
+        "pmid": "40499888",
+        "doi": "10.1016/j.nuclcard.2025.102268",
+        "pmcid": "PMC12354261",
+        "title": "Technical evaluation of immediate back-to-back rest-stress positron emission tomography scanning with 18F-flurpiridaz.",
+        "abstract": "BACKGROUND: 18F-flurpiridaz is the newest positron emission tomography myocardial perfusion tracer approved in the US for evaluating myocardial ischemia and infarction (Flyrcado™, GE HealthCare). The 110 minutes half-life of 18F enables flurpiridaz to be made and shipped regionally; however, it also results in high levels of residual tracer activity for same-day rest/stress scanning. This study provides a technical evaluation of immediate back-to-back rest/stress flurpiridaz positron emission tomography (PET) with no delay, using a commercially available software medical device (mfiVerse™, MultiFunctional Imaging LLC) to correct for residual activity effects.\n\nMETHODS AND RESULTS: Retrospectively obtained separate-scan dynamic rest and pharmacologic stress flurpiridaz images in 11 subjects were digitally shifted and combined to model a 15 minute rest/stress procedure with rest scan from 0 to 8 minutes and stress scan from 8 to 15 minutes, providing a paired-sample study design. The modeling of residual tracer effects included both distributed activity and stress effects upon residual arterial input. Residual activity biased mean stress pixel values and myocardial blood flow (MBF) by +31% and +64%, respectively, as compared with the reference stress images without residual activity. These biases were each reduced to less than 1% after residual activity correction. Linear regression analysis found that corrected stress pixel values (r = .998) and MBF (r = .994) closely matched reference stress values, both being equivalent to separate-scan values to less than half of test-retest variability (P < .001). Summed stress scores averaged 2.5 points lower for uncorrected images versus the reference images, and averaged .4 points lower after correction.\n\nCONCLUSIONS: Within the study limitations, these results demonstrate that rest and stress flurpiridaz PET images can be obtained immediately back-to-back without rest-stress delay when accurate correction for residual activity is performed.",
+        "has_abstract": true,
+        "publication_date": "2025 Aug",
+        "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40499888/",
+        "article_id": "40499888"
+      }
+    },
+    {
+      "source_id": "S014",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40672505/",
+      "content": {
+        "pmid": "40672505",
+        "doi": "10.1101/2025.07.07.25330013",
+        "pmcid": "PMC12265794",
+        "title": "Incremental diagnostic value of AI-derived coronary artery calcium in 18F-flurpiridaz PET Myocardial Perfusion Imaging.",
+        "abstract": "BACKGROUND: Positron Emission Tomography (PET) myocardial perfusion imaging (MPI) is a powerful tool for predicting coronary artery disease (CAD). Coronary artery calcium (CAC) provides incremental risk stratification to PET-MPI and enhances diagnostic accuracy. We assessed additive value of CAC score, derived from PET/CT attenuation maps to stress TPD results using the novel 18F-flurpiridaz tracer in detecting significant CAD.\n\nMETHODS AND RESULTS: Patients from 18F-flurpiridaz phase III clinical trial who underwent PET/CT MPI with 18F-flurpiridaz tracer, had available CT attenuation correction (CTAC) scans for CAC scoring, and underwent invasive coronary angiography (ICA) within a 6-month period between 2011 and 2013, were included. Total perfusion deficit (TPD) was quantified automatically, and CAC scores from CTAC scans were assessed using artificial intelligence (AI)-derived segmentation and manual scoring. Obstructive CAD was defined as ≥50% stenosis in Left Main (LM) artery, or 70% or more stenosis in any of the other major epicardial vessels. Prediction performance for CAD was assessed by comparing the area under receiver operating characteristic curve (AUC) for stress TPD alone and in combination with CAC score.Among 498 patients (72% males, median age 63 years) 30.1% had CAD. Incorporating CAC score resulted in a greater AUC: manual scoring (AUC=0.87, 95% Confidence Interval [CI] 0.34-0.90; p=0.015) and AI-based scoring (AUC=0.88, 95%CI 0.85-0.90; p=0.002) compared to stress TPD alone (AUC 0.84, 95% CI 0.80-0.92).\n\nCONCLUSIONS: Combining automatically derived TPD and CAC score enhances 18F-flurpiridaz PET MPI accuracy in detecting significant CAD, offering a method that can be routinely used with PET/CT scanners without additional scanning or technologist time.",
+        "has_abstract": true,
+        "publication_date": "2025 Jul 11",
+        "journal": "medRxiv : the preprint server for health sciences",
+        "publication_types": [
+          "Journal Article",
+          "Preprint"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40672505/"
+      }
+    },
+    {
+      "source_id": "S015",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35484467/",
+      "content": {
+        "pmid": "35484467",
+        "doi": "10.1007/s12350-022-02968-9",
+        "pmcid": "PMC9984310",
+        "title": "Rest/stress myocardial perfusion imaging by positron emission tomography with 18F-Flurpiridaz: A feasibility study in mice.",
+        "abstract": "BACKGROUND: Myocardial perfusion imaging by positron emission tomography (PET-MPI) is the current gold standard for quantification of myocardial blood flow. 18F-flurpiridaz was recently introduced as a valid alternative to currently used PET-MPI probes. Nonetheless, optimum scan duration and time interval for image analysis are currently unknown. Further, it is unclear whether rest/stress PET-MPI with 18F-flurpiridaz is feasible in mice.\n\nMETHODS: Rest/stress PET-MPI was performed with 18F-flurpiridaz (0.6-3.0 MBq) in 27 mice aged 7-8 months. Regadenoson (0.1 µg/g) was used for induction of vasodilator stress. Kinetic modeling was performed using a metabolite-corrected arterial input function. Image-derived myocardial 18F-flurpiridaz uptake was assessed for different time intervals by placing a volume of interest in the left ventricular myocardium.\n\nRESULTS: Tracer kinetics were best described by a two-tissue compartment model. K1 ranged from 6.7 to 20.0 mL·cm-3·min-1, while myocardial volumes of distribution (VT) were between 34.6 and 83.6 mL·cm-3. Of note, myocardial 18F-flurpiridaz uptake (%ID/g) was significantly correlated with K1 at rest and following pharmacological vasodilation for all time intervals assessed. However, while Spearman's coefficients (rs) ranged between 0.478 and 0.681, R2 values were generally low. In contrast, an excellent correlation of myocardial 18F-flurpiridaz uptake with VT was obtained, particularly when employing the averaged myocardial uptake from 20 to 40 min post tracer injection (R2 ≥ 0.98). Notably, K1 and VT were similarly sensitive to pharmacological vasodilation induction. Further, mean stress-to-rest ratios of K1, VT, and %ID/g 18F-flurpiridaz were virtually identical, suggesting that %ID/g 18F-flurpiridaz can be used to estimate coronary flow reserve (CFR) in mice.\n\nCONCLUSION: Our findings suggest that a simplified assessment of relative myocardial perfusion and CFR, based on image-derived tracer uptake, is feasible with 18F-flurpiridaz in mice, enabling high-throughput mechanistic CFR studies in rodents.",
+        "has_abstract": true,
+        "publication_date": "2023 Feb",
+        "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35484467/"
+      }
+    },
+    {
+      "source_id": "S016",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40630596/",
+      "content": {
+        "pmid": "40630596",
+        "doi": "10.1101/2025.06.27.25330436",
+        "pmcid": "PMC12236872",
+        "title": "Dynamic frame-by-frame motion correction for 18F-flurpiridaz PET-MPI using convolution neural network.",
+        "abstract": "PURPOSE: Precise quantification of myocardial blood flow (MBF) and flow reserve (MFR) in 18F-flurpiridaz PET significantly relies on motion correction (MC). However, the manual frame-by-frame correction leads to significant inter-observer variability, time-consuming, and requires significant experience. We propose a deep learning (DL) framework for automatic MC of 18F-flurpiridaz PET.\n\nMETHODS: The method employs a 3D ResNet based architecture that takes 3D PET volumes and outputs motion vectors. It was validated using 5-fold cross-validation on data from 32 sites of a Phase III clinical trial (NCT01347710). Manual corrections from two experienced operators served as ground truth, and data augmentation using simulated vectors enhanced training robustness. The study compared the DL approach to both manual and standard non-AI automatic MC methods, assessing agreement and diagnostic accuracy using minimal segmental MBF and MFR.\n\nRESULTS: The area under the receiver operating characteristic curves (AUC) for significant CAD were comparable between DL-MC MBF, manual-MC MBF from Operators (AUC=0.897, 0.892 and 0.889, respectively; p>0.05), standard non-AI automatic MC (AUC=0.877; p>0.05) and significantly higher than No-MC (AUC=0.835; p<0.05). Similar findings were observed with MFR. The 95% confidence limits for agreement with the operator were ±0.49ml/g/min (mean difference = 0.00) for MFR and ±0.24ml/g/min (mean difference = 0.00) for MBF.\n\nCONCLUSION: DL-MC is significantly faster but diagnostically comparable to manual-MC. The quantitative results obtained with DL-MC for MBF and MFR are in excellent agreement with those manually corrected by experienced operators compared to standard non-AI automatic MC in patients undergoing 18F-flurpiridaz PET-MPI.",
+        "has_abstract": true,
+        "publication_date": "2025 Jul 01",
+        "journal": "medRxiv : the preprint server for health sciences",
+        "publication_types": [
+          "Journal Article",
+          "Preprint"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40630596/"
+      }
+    },
+    {
+      "source_id": "S017",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40042636/",
+      "content": {
+        "pmid": "40042636",
+        "doi": "10.1007/s00259-025-07174-6",
+        "pmcid": "PMC12221820",
+        "title": "Subendocardial quantification enhances coronary artery disease detection in 18F-flurpiridaz PET.",
+        "abstract": "PURPOSE: The new high resolution positron emission tomography (PET) myocardial perfusion imaging tracer, 18F-flurpiridaz, is set to enter clinical use soon following its recent regulatory approval. We developed an approach for evaluating subendocardial analysis for stress total perfusion deficit (TPD) and ischemic TPD, assessed its performance for detection of coronary artery disease (CAD) and compared these measures to transmural analysis and expert physician assessments.\n\nMETHODS: Myocardial perfusion image data from the 18F-flurpiridaz phase III clinical trial (NCT01347710) were used. The subendocardial layer was automatically defined on the left ventricular contours and used for the derivation of polar maps. Areas under the receiver operating characteristic curve (AUC) for quantitative and visual measures were evaluated for detecting CAD, defined as ≥ 50% stenosis by invasive coronary angiography.\n\nRESULTS: In total, 753 cases were analyzed, with a median age of 63 (interquartile range 56,69) and 69% male. AUC for detecting ≥ 50% stenosis was higher for subendocardial than transmural analysis for stress (0.795 vs. 0.762, respectively; p = 0.013) and ischemic (0.795 vs. 0.767, respectively; p = 0.049) TPD. Subendocardial and transmural TPD achieved diagnostic performance greater than or comparable to that of the readers' assessments in the total population as well as across subgroups of interest.\n\nCONCLUSION: Subendocardial analysis of ischemic perfusion improves the detection of CAD compared to transmural quantitative analysis or expert visual reading. These measures can be derived automatically with minimal user interaction. Integrating TPD quantitative measures could standardize the diagnostic approach for this novel tracer.",
+        "has_abstract": true,
+        "publication_date": "2025 Jul",
+        "journal": "European journal of nuclear medicine and molecular imaging",
+        "publication_types": [
+          "Journal Article",
+          "Clinical Trial, Phase III"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40042636/",
+        "article_id": "40042636"
+      }
+    },
+    {
+      "source_id": "S018",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41261210/",
+      "content": {
+        "pmid": "41261210",
+        "doi": "10.1007/s00259-025-07660-x",
+        "pmcid": "PMC12834570",
+        "title": "Dynamic frame-by-frame motion correction for 18F-flurpiridaz PET-MPI using convolution neural network.",
+        "abstract": "PURPOSE: Precise quantification of myocardial blood flow (MBF) and flow reserve (MFR) in 18F-flurpiridaz PET significantly relies on motion correction (MC). However, the manual frame-by-frame correction leads to significant inter-observer variability, time-consuming, and requires significant experience. We propose a deep learning (DL) framework for automatic MC of 18F-flurpiridaz PET.\n\nMETHODS: The method employs a 3D-ResNet based architecture that takes 3D PET volumes and outputs motion vectors. It was validated using 5-fold cross-validation on data from 32-sites of a Phase-III clinical trial (NCT01347710). Manual corrections from two experienced operators served as ground truth, and data augmentation using simulated vectors enhanced training robustness. The study compared the DL approach to both manual and standard non-AI automatic MC methods, assessing agreement and diagnostic accuracy using minimal segmental stress MBF and MFR.\n\nRESULTS: The area under the receiver operating characteristic curves (AUC) for significant CAD were comparable between DL-MC stress MBF, manual-MC stress MBF from Operators (AUC = 0.897, 0.892 and 0.889, respectively; p > 0.05), standard non-AI automatic MC (AUC = 0.877; p > 0.05) and significantly higher than No-MC (AUC = 0.835; p < 0.05). Similar findings were observed with MFR. The 95% confidence limits for agreement with the operator were ± 0.49 (mean difference = 0.00) for MFR and ± 0.24 ml/g/min (mean difference = 0.00) for stress MBF.\n\nCONCLUSION: DL-MC is significantly faster but diagnostically comparable to manual-MC. The quantitative results obtained with DL-MC for stress MBF and MFR are in excellent agreement with those manually corrected by experienced operators compared to standard non-AI automatic MC in patients undergoing 18F-flurpiridaz PET-MPI.",
+        "has_abstract": true,
+        "publication_date": "2026 Mar",
+        "journal": "European journal of nuclear medicine and molecular imaging",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41261210/",
+        "article_id": "41261210"
+      }
+    },
+    {
+      "source_id": "S019",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32758064/",
+      "content": {
+        "pmid": "32758064",
+        "doi": "10.1177/1536012120947506",
+        "pmcid": "PMC7543149",
+        "title": "Preliminary and Comparative Experiment Study Between 18F-Flurpiridaz and 13N-NH3·H2O Myocardial Perfusion Imaging With PET/CT in Miniature Pigs.",
+        "abstract": "OBJECTVES: To comparatively explore the differences between 18F-Flurpiridaz and 13N-NH3·H2O PET/CT myocardial perfusion imaging in miniature pigs.\n\nMETHODS: Ten Bama minipigs were divided into normal group and myocardial infarction group. The changes of the ratio of left ventricular myocardium to main organs with time were calculated and the best imaging time was confirmed for 18F-Flurpiridaz imaging in normal group. The image quality score, summed rest score(SRS), Extend, total perfusion deficit(TPD) and left ventricle ejection fraction(LVEF) were respectively compared for 18F-Flurpiridaz and 13N-NH3·H2O in infarction group.\n\nRESULTS: 18F-Flurpiridaz was rapid distributed in myocardium, and the background counts of cardiac cavity were very low, and no obvious interference extracardiac radioactivity was observed. The radioactive ratio of the left ventricular myocardium to cardiac blood pool and adjacent liver were high. Compared with 13N-NH3·H2O, there were no significant differences in functional parameters, including SRS, Extend, TPD and LVEF.\n\nCONCLUSION: The results preliminaryly show that 18F-FIurpiridaz is a promising positron MPI agent with good image quality, ability of accurately evaluating cardiac function, and also convenience for application.",
+        "has_abstract": true,
+        "publication_date": "2020",
+        "journal": "Molecular imaging",
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32758064/"
+      }
+    },
+    {
+      "source_id": "S020",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32002847/",
+      "content": {
+        "pmid": "32002847",
+        "doi": "10.1007/s12350-020-02034-2",
+        "pmcid": null,
+        "title": "Added value of myocardial blood flow using 18F-flurpiridaz PET to diagnose coronary artery disease: The flurpiridaz 301 trial.",
+        "abstract": "BACKGROUND: 18F-Flurpiridaz is a promising investigational radiotracer for PET myocardial perfusion imaging with favorable properties for quantification of myocardial blood flow (MBF). We sought to validate the incremental diagnostic value of absolute MBF quantification in a large multicenter trial against quantitative coronary angiography.\n\nMETHODS: We retrospectively analyzed a subset of patients (N = 231) from the first phase 3 flurpiridaz trial (NCT01347710). Dynamic PET data at rest and pharmacologic stress were fit to a previously validated 2-tissue-compartment model. Absolute MBF and myocardial flow reserve (MFR) were compared with coronary artery disease severity quantified by invasive coronary angiography on a per-patient and per-vessel basis.\n\nRESULTS: Stress MBF per-vessel accurately identified obstructive disease (c-index 0.79) and progressively declined with increasing stenosis severity (2.35 ± 0.71 in patients without CAD; 1.92 ± 0.49 in non-obstructed territories of CAD patients; and 1.54 ± 0.50 in diseased territories, P < 0.05). MFR similarly declined with increasing stenosis severity (3.03 ± 0.94; 2.69 ± 0.95; and 2.33 ± 0.86, respectively, P < 0.05). In multivariable logistic regression modeling, stress MBF and MFR provided incremental diagnostic value beyond patient characteristics and relative perfusion analysis.\n\nCONCLUSIONS: Clinical myocardial blood flow measurement with 18F-flurpiridaz cardiac PET shows promise for routine application.",
+        "has_abstract": true,
+        "publication_date": "2021 Oct",
+        "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+        "publication_types": [
+          "Clinical Trial, Phase III",
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32002847/"
+      }
+    },
+    {
+      "source_id": "S021",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31939599/",
+      "content": {
+        "pmid": "31939599",
+        "doi": "10.1590/1414-431X20199136",
+        "pmcid": "PMC6967117",
+        "title": "Enhanced external counterpulsation improves cardiac function in Beagles after cardiopulmonary resuscitation.",
+        "abstract": "The aim of this study was to investigate the influence of enhanced external counterpulsation (EECP) on the cardiac function of beagle dogs after prolonged ventricular fibrillation. Twenty-four adult male beagles were randomly divided into control and EECP groups. Ventricular fibrillation was induced in the animals for 12 min, followed by 2 min of cardiopulmonary resuscitation. They then received EECP therapy for 4 h (EECP group) or not (control group). The hemodynamics was monitored using the PiCCO2 system. Blood gas and hemorheology were assessed at baseline and at 1, 2, and 4 h after return of spontaneous circulation (ROSC). The myocardial blood flow (MBF) was quantified by 18F-flurpiridaz PET myocardial perfusion imaging at baseline and 4 h after ROSC. Survival time of the animals was recorded within 24 h. Ventricular fibrillation was successfully induced in all animals, and they achieved ROSC after cardiopulmonary resuscitation. Survival time of the control group was shorter than that of the EECP group [median of 8 h (min 8 h, max 21 h) vs median of 24 h (min 16 h, max 24 h) (Kaplan Meyer plot analysis, P=0.0152). EECP improved blood gas analysis findings and increased the coronary perfusion pressure and MBF value. EECP also improved the cardiac function of Beagles after ROSC in multiple aspects, significantly increased blood flow velocity, and decreased plasma viscosity, erythrocyte aggregation index, and hematocrit levels. EECP improved the hemodynamics of beagle dogs and increased MBF, subsequently improving cardiac function and ultimately improving the survival time of animals after ROSC.",
+        "has_abstract": true,
+        "publication_date": "2020",
+        "journal": "Brazilian journal of medical and biological research = Revista brasileira de pesquisas medicas e biologicas",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31939599/"
+      }
+    },
+    {
+      "source_id": "S022",
+      "source_type": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30334228/",
+      "content": {
+        "pmid": "30334228",
+        "doi": "10.1007/s10554-018-1469-z",
+        "pmcid": "PMC6454078",
+        "title": "Moving into the next era of PET myocardial perfusion imaging: introduction of novel 18F-labeled tracers.",
+        "abstract": "The heart failure epidemic continues to rise with coronary artery disease as one of its main causes. Novel concepts for risk stratification to guide the referring cardiologist towards revascularization procedures are of significant value. Myocardial perfusion imaging using single-photon emission computed tomography (SPECT) agents has demonstrated high accuracy for the detection of clinically relevant stenoses. With positron emission tomography (PET) becoming more widely available, mainly due to its diagnostic performance in oncology, perfusion imaging with that modality is more practical than in the past and overcomes existing limitations of SPECT MPI. Advantages of PET include more reliable quantification of absolute myocardial blood flow, the routine use of computed tomography for attenuation correction, a higher spatiotemporal resolution and a higher count sensitivity. Current PET radiotracers such as rubidium-82 (half-life, 76 s), oxygen-15 water (2 min) or nitrogen-13 ammonia (10 min) are labeled with radionuclides with very short half-lives, necessitating that stress imaging is performed under pharmacological vasodilator stress instead of exercise testing. However, with the introduction of novel 18F-labeled MPI PET radiotracers (half-life, 110 min), the intrinsic advantages of PET can be combined with exercise testing. Additional advantages of those radiotracers include, but are not limited to: potentially improved cost-effectiveness due to the use of pre-existing delivery systems and superior imaging qualities, mainly due to the shortest positron range among available PET MPI probes. In the present review, widely used PET MPI radiotracers will be reviewed and potential novel 18F-labeled perfusion radiotracers will be discussed.",
+        "has_abstract": true,
+        "publication_date": "2019 Mar",
+        "journal": "The international journal of cardiovascular imaging",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "source": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/30334228/"
+      }
+    }
+  ],
+  "ai_analysis": null,
+  "monitoring_period": null,
+  "screening_assessment": {
+    "candidate_key": "18f-flurpiridaz",
+    "molecule": "18F-Flurpiridaz",
+    "modality": "unknown",
+    "novelty_status": "recent_innovative_product",
+    "score": 75.44,
+    "coverage": 90,
+    "lower_bound": 67.9,
+    "upper_bound": 77.9,
+    "status": "shortlist",
+    "recommendation": "наблюдать",
+    "summary": "18F-Флурпиридаз (Flyrcado, GE HealthCare) — недавно одобренный в США инновационный 18F-меченый PET-трейсер перфузии миокарда (малая молекула, производное пиридабена; PubChem CID 11405965). По основному показанию (диагностика ИБС, оценка ишемии/инфаркта) опирается на программу Phase III NCT01347710 с публикациями по абсолютному MBF/MFR и субэндокардиальному анализу (AUC ~0,78–0,90). Ключевое практическое преимущество — 110-мин период полураспада, позволяющий централизованное производство, региональную доставку и нагрузочный тест с физической нагрузкой, чего лишены Rb-82, N-13 аммиак и O-15 вода. В рамках данного паспорта рассматривается иное, ещё не подтверждённое применение: Phase 2 NCT07761910 (Indiana University) — количественная оценка MBF/MFR до и через 3 месяца после стандартной химиолучевой терапии у пациентов с местно-распространённым NSCLC с риском радиационной кардиотоксичности; расчётный набор всего 10 пациентов, старт 2027-01, статус RECRUITING, результатов нет. Товарная идентичность продукта установлена; комбинацией известных препаратов он не является.",
+    "reason": "Рекомендовано углубленное досье. Необходима патентная, технологическая и экономическая экспертиза.",
+    "assessment": {
+      "novelty_status": "recent_innovative_product",
+      "novelty_reason": "18F-Flurpiridaz — не дженерик и не комбинация известных веществ, а самостоятельный радиофармпрепарат (производное пиридабена, меченное фтором-18; PubChem CID 11405965, InChIKey RMXZKEPDYBTFOS-LRFGSCOBSA-N). Источники прямо указывают, что это новейший PET-трейсер перфузии миокарда, недавно одобренный в США (Flyrcado, GE HealthCare), и что его внедрение является значимым событием в кардиовизуализации. При этом источники подтверждают и продолжающуюся разработку: автоматизированный синтез, методические работы и новые применения (радиационная кардиотоксичность, педиатрические фантомы). Таким образом, продукт — недавно одобренный инновационный препарат, а не новый исследовательский кандидат и не воспроизведённый известный препарат.",
+      "novelty_source_ids": [
+        "S003",
+        "S010",
+        "S011",
+        "S013",
+        "S017",
+        "S022",
+        "S002"
+      ],
+      "clinical_evidence": {
+        "score": 80,
+        "reason": "Факты: по одобренному показанию (диагностика ИБС/ишемии и инфаркта миокарда) имеется крупная программа Phase III (NCT01347710), из которой опубликованы количественные результаты: 753 случая для субэндокардиального анализа (AUC 0,795 для ≥50% стеноза, S017), 231 пациент в анализе абсолютного MBF/MFR (S020, S008), 245 пациентов в сегментарном анализе (S004, S014), с AUC в диапазоне ~0,78–0,90. Трейсер одобрен в США, что подтверждает регуляторную оценку доказательств (S013). Ограничение: в контексте данного паспорта (радиационно-индуцированная кардиотоксичность при NSCLC) доказательств пока нет — NCT07761910 является Phase 2 исследованием с расчётным набором 10 пациентов, статус RECRUITING, результаты отсутствуют (S001). Часть данных — препринты и редакционные комментарии, включая критическую редакционную статью без абстракта (S006), что ограничивает уверенность.",
+        "source_ids": [
+          "S001",
+          "S004",
+          "S006",
+          "S008",
+          "S013",
+          "S014",
+          "S017",
+          "S020"
+        ]
+      },
+      "novelty": {
+        "score": 85,
+        "reason": "Факты: 18F-меченый перфузионный PET-трейсер с 110-минутным периодом полураспада, обеспечивающим региональное производство и доставку и возможность нагрузочного теста с физической нагрузкой, в отличие от Rb-82 (76 с), O-15 воды (2 мин) и N-13 аммиака (10 мин) (S022). Источники характеризуют его как «novel»/«newest» трейсер и как «крупную веху» в PET-визуализации (S003, S010, S013). Разработан полностью автоматизированный синтез без внешней препаративной HPLC (S011). Идентичность продукта — конкретная малая молекула (PubChem CID 11405965, S002), а не классовая комбинация. Предположение: инновационность на уровне механизма (ингибитор комплекса I) не тождественна клиническому преимуществу и здесь как преимущество не засчитывается.",
+        "source_ids": [
+          "S002",
+          "S003",
+          "S010",
+          "S011",
+          "S013",
+          "S022"
+        ]
+      },
+      "unmet_need": {
+        "score": 68,
+        "reason": "Факты: в диагностике ИБС сохраняются ограничения — SPECT MPI не даёт абсолютной количественной оценки MBF, что затрудняет интерпретацию «фиксированных» дефектов и многососудистого поражения (S009); большинство кардиологических PET-трейсеров требуют циклотрона на месте или генератора и потому малодоступны (S003). Потребность в количественной перфузии и в PET-агентах, пригодных для широкого применения, документирована (S003, S009, S022). Отдельная неудовлетворённая потребность: оценка раннего радиационного повреждения миокарда у пациентов с местно-распространённым NSCLC, где, согласно протоколу, количественная оценка MBF/MFR с 18F-флурпиридазом предлагается как потенциальный инструмент (S001). Ограничение: тяжёлых клинических состояний, для которых отсутствует терапия, в предоставленных источниках не описано; речь идёт о диагностической потребности, а не о терапии.",
+        "source_ids": [
+          "S001",
+          "S003",
+          "S009",
+          "S022"
+        ]
+      },
+      "competitive_advantage": {
+        "score": 74,
+        "reason": "Факты: длительный период полураспада 18F позволяет централизованное производство и региональную доставку, а также нагрузочный тест с физической нагрузкой, что недоступно для Rb-82, O-15 воды и N-13 аммиака (S022); сообщается о высоком качестве изображения и наименьшем позитронном пробеге среди доступных PET-перфузионных агентов (S022); в фантомной педиатрической модели 18F-флурпиридаз дал более высокий контраст дефекта, чем 18F-FDG (S007). Количественные метрики MBF/MFR добавляют диагностическую ценность к относительной перфузии, особенно в сегментарном/субэндокардиальном анализе (S004, S008, S017, S020). Ограничение: предоставленные источники не содержат прямых сравнительных исследований «голова к голове» с Rb-82/N-13 аммиаком или SPECT по клиническим исходам; преимущество подтверждено преимущественно техническими и диагностическими метриками, а не исходами. Остаточная активность при rest/stress требует коррекции и специализированного ПО (S013).",
+        "source_ids": [
+          "S004",
+          "S007",
+          "S008",
+          "S013",
+          "S017",
+          "S020",
+          "S022"
+        ]
+      },
+      "event_significance": {
+        "score": null,
+        "reason": "Период мониторинга не задан (monitoring_period = null), поэтому значимость датированных событий в рамках периода не оценивается. Единственное датированное событие в источниках — обновление записи реестра ClinicalTrials.gov NCT07761910 от 2026-11-10 (last update), при том что дата первого размещения — 2026-08-12, набор ещё не начат (старт 2027-01), статус RECRUITING, результаты отсутствуют. Само по себе обновление записи реестра не равно новому клиническому результату.",
+        "source_ids": [
+          "S001"
+        ]
+      },
+      "commercial_potential": {
+        "score": 62,
+        "reason": "Факты: продукт одобрен в США и поставляется GE HealthCare под торговым названием Flyrcado (S013), что подтверждает наличие коммерческого производителя и готовности к запуску; источники прямо отмечают, что 18F-меченые перфузионные трейсеры, в отличие от существующих, после одобрения будут «коммерчески и широко доступны», поскольку производятся и доставляются регионально (S003, S022). Указывается на потенциальную экономическую эффективность за счёт использования существующих систем доставки (S022). Предположение: спрос зависит от парка PET/CT-сканеров, покрытия платежей и наличия региональных производственных площадок. Размер рынка, цены, затраты и прогнозы в предоставленных источниках отсутствуют и не рассчитывались.",
+        "source_ids": [
+          "S003",
+          "S010",
+          "S013",
+          "S022"
+        ]
+      },
+      "summary": "18F-Флурпиридаз (Flyrcado, GE HealthCare) — недавно одобренный в США инновационный 18F-меченый PET-трейсер перфузии миокарда (малая молекула, производное пиридабена; PubChem CID 11405965). По основному показанию (диагностика ИБС, оценка ишемии/инфаркта) опирается на программу Phase III NCT01347710 с публикациями по абсолютному MBF/MFR и субэндокардиальному анализу (AUC ~0,78–0,90). Ключевое практическое преимущество — 110-мин период полураспада, позволяющий централизованное производство, региональную доставку и нагрузочный тест с физической нагрузкой, чего лишены Rb-82, N-13 аммиак и O-15 вода. В рамках данного паспорта рассматривается иное, ещё не подтверждённое применение: Phase 2 NCT07761910 (Indiana University) — количественная оценка MBF/MFR до и через 3 месяца после стандартной химиолучевой терапии у пациентов с местно-распространённым NSCLC с риском радиационной кардиотоксичности; расчётный набор всего 10 пациентов, старт 2027-01, статус RECRUITING, результатов нет. Товарная идентичность продукта установлена; комбинацией известных препаратов он не является.",
+      "strengths": [
+        "Одобренный в США инновационный PET-трейсер с производителем уровня GE HealthCare (S013), а не исследовательский кандидат.",
+        "Сильные собственные клинические данные Phase III по диагностике ИБС: крупные выборки (231–753 пациента) и воспроизводимо высокая диагностическая точность, включая количественные MBF/MFR (S004, S008, S017, S020).",
+        "Уникальная логистика: 110-мин период полураспада 18F обеспечивает региональное производство и доставку и совместимость с физической нагрузкой (S022), что принципиально отличает его от Rb-82, N-13 аммиака и O-15 воды.",
+        "Развивающаяся инфраструктура метода: автоматизированный синтез без препаративной HPLC (S011), методы коррекции остаточной активности и движения, ИИ-инструменты (S013, S014, S016, S018).",
+        "Расширение показаний за пределы ИБС: радиационная кардиотоксичность при NSCLC (S001) и педиатрическая визуализация (S007).",
+        "Отсутствие прямых конкурентов того же класса среди 18F-меченых перфузионных агентов, доступных в США (S003, S022)."
+      ],
+      "risks": [
+        "Ключевое для данного паспорта исследование — малое (n=10), ещё не начатое (старт 2027-01), без результатов; любые выводы о радиационной кардиотоксичности преждевременны (S001).",
+        "Единственное датированное событие — административное обновление записи реестра (2026-11-10), не несущее нового клинического результата (S001).",
+        "Критические редакционные публикации ставят под вопрос клиническую пользу отдельных метрик (относительный резерв потока) без абстракта в источнике (S006).",
+        "Технические ограничения: высокая остаточная активность при rest/stress требует ПО-коррекции, а количественная оценка MBF/MFR чувствительна к коррекции движения (S013, S008, S016).",
+        "Доступность PET/CT-инфраструктуры и региональных производственных площадок ограничивает распространение; предполагаемая экономическая эффективность не подтверждена источниками (S022, S003).",
+        "Преимущества подтверждены преимущественно диагностическими метриками и техническими свойствами, а не исходами для пациентов; прямых сравнительных исследований с Rb-82/N-13 аммиаком/SPECT в источниках нет.",
+        "Данные по безопасности в предоставленных источниках отсутствуют."
+      ],
+      "missing_data": [
+        "Результаты NCT07761910 (эффективность и безопасность при оценке радиационной кардиотоксичности) — исследование не начато.",
+        "Данные по безопасности: нежелательные явления, переносимость регаденозонового стресса — в источниках отсутствуют.",
+        "Прямые сравнительные (head-to-head) исследования с Rb-82, N-13 аммиаком, O-15 водой и SPECT MPI по клиническим исходам.",
+        "Влияние 18F-флурпиридаза на клинические решения и исходы (impact on management/outcomes) при NSCLC-кардиотоксичности.",
+        "Данные об экономической эффективности, возмещении и ценах (в источниках отсутствуют; расчёты не выполнялись).",
+        "Сведения о патентной защите, эксклюзивности и условиях регистрации — в источниках не представлены.",
+        "Полные данные FDA-регистрации и точная дата одобрения (в источниках указано лишь «recent regulatory approval» и «approved in the US»)."
+      ],
+      "next_step": "Ожидать первых результатов и фактического начала набора в NCT07761910 (расчётный старт 2027-01) и параллельно верифицировать одобренный статус и точную этикетку 18F-флурпиридаза (Flyrcado) по первоисточникам регулятора; после этого провести сравнительный анализ с Rb-82/N-13 аммиаком и SPECT MPI по диагностической точности и осуществимости, а также оценить доступность PET/CT и регионального производства как фактор распространения.",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "generated_at": "2026-12-03T08:20:00.668556+00:00",
+      "token_usage": {
+        "completion_tokens": 5038,
+        "prompt_tokens": 14896,
+        "total_tokens": 19934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1588,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 4096,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "cost_rub": 0.7919045614,
+        "cost": 0.7919045614
+      },
+      "screening_source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S014",
+        "S015",
+        "S016",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S021",
+        "S022"
+      ]
+    },
+    "score_details": [
+      {
+        "criterion": "clinical_evidence",
+        "name": "Клиническая доказательность",
+        "weight": 25,
+        "score": 80,
+        "reason": "Факты: по одобренному показанию (диагностика ИБС/ишемии и инфаркта миокарда) имеется крупная программа Phase III (NCT01347710), из которой опубликованы количественные результаты: 753 случая для субэндокардиального анализа (AUC 0,795 для ≥50% стеноза, S017), 231 пациент в анализе абсолютного MBF/MFR (S020, S008), 245 пациентов в сегментарном анализе (S004, S014), с AUC в диапазоне ~0,78–0,90. Трейсер одобрен в США, что подтверждает регуляторную оценку доказательств (S013). Ограничение: в контексте данного паспорта (радиационно-индуцированная кардиотоксичность при NSCLC) доказательств пока нет — NCT07761910 является Phase 2 исследованием с расчётным набором 10 пациентов, статус RECRUITING, результаты отсутствуют (S001). Часть данных — препринты и редакционные комментарии, включая критическую редакционную статью без абстракта (S006), что ограничивает уверенность.",
+        "source_ids": [
+          "S001",
+          "S004",
+          "S006",
+          "S008",
+          "S013",
+          "S014",
+          "S017",
+          "S020"
+        ]
+      },
+      {
+        "criterion": "novelty",
+        "name": "Новизна продукта",
+        "weight": 20,
+        "score": 85,
+        "reason": "Факты: 18F-меченый перфузионный PET-трейсер с 110-минутным периодом полураспада, обеспечивающим региональное производство и доставку и возможность нагрузочного теста с физической нагрузкой, в отличие от Rb-82 (76 с), O-15 воды (2 мин) и N-13 аммиака (10 мин) (S022). Источники характеризуют его как «novel»/«newest» трейсер и как «крупную веху» в PET-визуализации (S003, S010, S013). Разработан полностью автоматизированный синтез без внешней препаративной HPLC (S011). Идентичность продукта — конкретная малая молекула (PubChem CID 11405965, S002), а не классовая комбинация. Предположение: инновационность на уровне механизма (ингибитор комплекса I) не тождественна клиническому преимуществу и здесь как преимущество не засчитывается.",
+        "source_ids": [
+          "S002",
+          "S003",
+          "S010",
+          "S011",
+          "S013",
+          "S022"
+        ]
+      },
+      {
+        "criterion": "unmet_need",
+        "name": "Неудовлетворённая медицинская потребность",
+        "weight": 20,
+        "score": 68,
+        "reason": "Факты: в диагностике ИБС сохраняются ограничения — SPECT MPI не даёт абсолютной количественной оценки MBF, что затрудняет интерпретацию «фиксированных» дефектов и многососудистого поражения (S009); большинство кардиологических PET-трейсеров требуют циклотрона на месте или генератора и потому малодоступны (S003). Потребность в количественной перфузии и в PET-агентах, пригодных для широкого применения, документирована (S003, S009, S022). Отдельная неудовлетворённая потребность: оценка раннего радиационного повреждения миокарда у пациентов с местно-распространённым NSCLC, где, согласно протоколу, количественная оценка MBF/MFR с 18F-флурпиридазом предлагается как потенциальный инструмент (S001). Ограничение: тяжёлых клинических состояний, для которых отсутствует терапия, в предоставленных источниках не описано; речь идёт о диагностической потребности, а не о терапии.",
+        "source_ids": [
+          "S001",
+          "S003",
+          "S009",
+          "S022"
+        ]
+      },
+      {
+        "criterion": "competitive_advantage",
+        "name": "Конкурентные преимущества",
+        "weight": 15,
+        "score": 74,
+        "reason": "Факты: длительный период полураспада 18F позволяет централизованное производство и региональную доставку, а также нагрузочный тест с физической нагрузкой, что недоступно для Rb-82, O-15 воды и N-13 аммиака (S022); сообщается о высоком качестве изображения и наименьшем позитронном пробеге среди доступных PET-перфузионных агентов (S022); в фантомной педиатрической модели 18F-флурпиридаз дал более высокий контраст дефекта, чем 18F-FDG (S007). Количественные метрики MBF/MFR добавляют диагностическую ценность к относительной перфузии, особенно в сегментарном/субэндокардиальном анализе (S004, S008, S017, S020). Ограничение: предоставленные источники не содержат прямых сравнительных исследований «голова к голове» с Rb-82/N-13 аммиаком или SPECT по клиническим исходам; преимущество подтверждено преимущественно техническими и диагностическими метриками, а не исходами. Остаточная активность при rest/stress требует коррекции и специализированного ПО (S013).",
+        "source_ids": [
+          "S004",
+          "S007",
+          "S008",
+          "S013",
+          "S017",
+          "S020",
+          "S022"
+        ]
+      },
+      {
+        "criterion": "event_significance",
+        "name": "Значимость недавних событий",
+        "weight": 10,
+        "score": null,
+        "reason": "Период мониторинга не задан (monitoring_period = null), поэтому значимость датированных событий в рамках периода не оценивается. Единственное датированное событие в источниках — обновление записи реестра ClinicalTrials.gov NCT07761910 от 2026-11-10 (last update), при том что дата первого размещения — 2026-08-12, набор ещё не начат (старт 2027-01), статус RECRUITING, результаты отсутствуют. Само по себе обновление записи реестра не равно новому клиническому результату.",
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "criterion": "commercial_potential",
+        "name": "Коммерческий потенциал",
+        "weight": 10,
+        "score": 62,
+        "reason": "Факты: продукт одобрен в США и поставляется GE HealthCare под торговым названием Flyrcado (S013), что подтверждает наличие коммерческого производителя и готовности к запуску; источники прямо отмечают, что 18F-меченые перфузионные трейсеры, в отличие от существующих, после одобрения будут «коммерчески и широко доступны», поскольку производятся и доставляются регионально (S003, S022). Указывается на потенциальную экономическую эффективность за счёт использования существующих систем доставки (S022). Предположение: спрос зависит от парка PET/CT-сканеров, покрытия платежей и наличия региональных производственных площадок. Размер рынка, цены, затраты и прогнозы в предоставленных источниках отсутствуют и не рассчитывались.",
+        "source_ids": [
+          "S003",
+          "S010",
+          "S013",
+          "S022"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "S001",
+        "source_type": "ClinicalTrials.gov",
+        "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+        "content": {
+          "candidate_key": "18f-flurpiridaz",
+          "molecule": "18F-Flurpiridaz",
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT07761910",
+          "countries": [
+            "United States"
+          ],
+          "conditions": [
+            "Non Small Cell Lung Cancer",
+            "Cardiotoxicity",
+            "Locally Advanced Non-Small Cell Lung Cancer",
+            "Radiation Therapy"
+          ],
+          "phases": [
+            "PHASE2"
+          ],
+          "role": "experimental",
+          "verification": "registry_api",
+          "modality": "unknown",
+          "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+          "event_date": "2026-11-10",
+          "event_type": "trial_record_updated",
+          "sponsor": "Indiana University",
+          "collection_method": "REST API",
+          "intervention_type": "",
+          "trial_details": {
+            "nct_id": "NCT07761910",
+            "title": "Prospective Study on Radiation Induced Cardiotoxicity Assessed By PET-CT for Locally Advanced Non-Small Cell Lung Cancer (NSCLC)",
+            "status": {
+              "statusVerifiedDate": "2026-11",
+              "overallStatus": "RECRUITING",
+              "expandedAccessInfo": {
+                "hasExpandedAccess": false
+              },
+              "startDateStruct": {
+                "date": "2027-01",
+                "type": "ESTIMATED"
+              },
+              "primaryCompletionDateStruct": {
+                "date": "2027-07",
+                "type": "ESTIMATED"
+              },
+              "completionDateStruct": {
+                "date": "2027-10",
+                "type": "ESTIMATED"
+              },
+              "studyFirstSubmitDate": "2026-07-22",
+              "studyFirstSubmitQcDate": "2026-08-10",
+              "studyFirstPostDateStruct": {
+                "date": "2026-08-12",
+                "type": "ACTUAL"
+              },
+              "lastUpdateSubmitDate": "2026-11-05",
+              "lastUpdatePostDateStruct": {
+                "date": "2026-11-10",
+                "type": "ACTUAL"
+              }
+            },
+            "description": {
+              "briefSummary": "Prospective clinical study designed to evaluate damage to the heart after receiving standard of care chemotherapy and radiation therapy for locally advanced Non-Small Cell Lung Cancer (NSCLC).",
+              "detailedDescription": "As the survival for NSCLC has gradually improved, there is increasing concern about long term radiation-induced cardiac toxicities and support in minimizing the dose to the left anterior descending artery. Myocardial perfusion (the delivery of blood to the heart muscle) evaluated by PET CT scans could be a useful tool to assess early cardiac damage by radiation, so this study will prospectively and quantitatively assess myocardial blood flow and myocardial flow reserve with 18F-Flurpiridaz PET CT prior to and after radiation therapy."
+            },
+            "design": {
+              "studyType": "INTERVENTIONAL",
+              "phases": [
+                "PHASE2"
+              ],
+              "designInfo": {
+                "allocation": "NA",
+                "interventionModel": "SINGLE_GROUP",
+                "primaryPurpose": "DIAGNOSTIC",
+                "maskingInfo": {
+                  "masking": "NONE"
+                }
+              },
+              "enrollmentInfo": {
+                "count": 10,
+                "type": "ESTIMATED"
+              }
+            },
+            "arms_and_interventions": {
+              "armGroups": [
+                {
+                  "label": "PET/CT 18F-Flurpiridaz Rest/Stress Test",
+                  "type": "EXPERIMENTAL",
+                  "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment.",
+                  "interventionNames": [
+                    "Diagnostic Test: PET/CT 18F-Flurpiridaz Rest/Stress Test",
+                    "Device: Coronary CT Angiography (CCTA)",
+                    "Drug: 18F-Flurpiridaz"
+                  ]
+                }
+              ],
+              "interventions": [
+                {
+                  "type": "DIAGNOSTIC_TEST",
+                  "name": "PET/CT 18F-Flurpiridaz Rest/Stress Test",
+                  "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment.",
+                  "armGroupLabels": [
+                    "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+                  ]
+                },
+                {
+                  "type": "DEVICE",
+                  "name": "Coronary CT Angiography (CCTA)",
+                  "description": "Coronary computed tomographic angiography (CCTA) scan is a highly accurate noninvasive technique for detection of coronary artery plaque.",
+                  "armGroupLabels": [
+                    "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+                  ]
+                },
+                {
+                  "type": "DRUG",
+                  "name": "18F-Flurpiridaz",
+                  "description": "A two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT before and 3 months after SOC radiation treatment",
+                  "armGroupLabels": [
+                    "PET/CT 18F-Flurpiridaz Rest/Stress Test"
+                  ]
+                }
+              ]
+            },
+            "eligibility": {
+              "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 at time of consent\n2. Ability to provide written informed consent and HIPAA authorization\n3. Stage III NSCLC per AJCC 8th edition guideline, confirmed by pathological diagnosis and PET/CT.\n4. To receive standard definitive concurrent chemoradiation therapy per NCCN guidelines.\n5. Tumor estimated to be within 2cm of heart contour or anticipated MHD\\>10Gy per treating physician.\n\nExclusion Criteria:\n\n1. Patients treated with stereotactic body radiotherapy (SBRT).\n2. Prior thoracic radiotherapy.\n\nExclusion for Coronary computed tomography angiography (CCTA)\n\n1. History of a severe anaphylactic reaction to iodinated contrast.\n2. Renal insufficiency (defined as estimated CrCl less than 30 mL/min).\n3. Inability to hold breath for more than 5 seconds.\n4. Patients on radioactive iodine therapy.\n\nExclusion for 18F-Flurpiridaz PET/CT Test\n\n1. Second-degree AV block, third-degree AV block, and sinus node disease (such as sick sinus syndrome or symptomatic bradycardia) without a functioning pacemaker.\n\n   Note: Resting 12-lead EKG will be ordered at the time of enrollment to be performed prior to PET/CT stress test.\n2. Patients with bronchospastic diseases including asthma and chronic obstructive pulmonary disease (COPD) who have an acute exacerbation or active wheezing (a high-pitched, musical, adventitious lung sound produced by airflow through the narrowed airways) on the day of PET CT exam.\n3. Patients who are hypotensive (systolic blood pressure less than 90 mm Hg) on the day of the PET/CT scan.",
+              "healthyVolunteers": false,
+              "sex": "ALL",
+              "minimumAge": "18 Years",
+              "stdAges": [
+                "ADULT",
+                "OLDER_ADULT"
+              ]
+            },
+            "outcomes": {
+              "primaryOutcomes": [
+                {
+                  "measure": "Change of MBF (myocardial blood flow)",
+                  "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                  "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+                }
+              ],
+              "secondaryOutcomes": [
+                {
+                  "measure": "Changes in myocardial blood flow to the cardiac base",
+                  "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                  "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+                },
+                {
+                  "measure": "Changes in myocardial blood flow to the left ventricle",
+                  "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                  "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+                },
+                {
+                  "measure": "Changes in myocardial blood flow to right coronary artery",
+                  "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                  "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+                },
+                {
+                  "measure": "Changes in myocardial blood flow to left circumflex artery",
+                  "description": "Assessed using a two-phase, rest and regadenoson stress evaluated by 18F-Flurpiridaz PET/CT",
+                  "timeFrame": "Pre-radiotherapy and 3 months post-radiotherapy"
+                }
+              ]
+            },
+            "has_results": false,
+            "participant_flow": null,
+            "baseline_characteristics": null,
+            "outcome_results": null,
+            "adverse_events": null,
+            "source_url": "https://clinicaltrials.gov/study/NCT07761910",
+            "retrieved_at": "2026-12-03T07:01:48.106006+00:00",
+            "snapshot_file": "clinicaltrials_snapshot_20261203_070148_116001Z.json"
+          }
+        }
+      },
+      {
+        "source_id": "S002",
+        "source_type": "pubchem",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11405965",
+        "content": {
+          "pubchem_cid": 11405965,
+          "formula": "C18H22ClFN2O3",
+          "molecular_weight": "367.8",
+          "inchikey": "RMXZKEPDYBTFOS-LRFGSCOBSA-N",
+          "smiles": "CC(C)(C)N1C(=O)C(=C(C=N1)OCC2=CC=C(C=C2)COCC[18F])Cl",
+          "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11405965"
+        }
+      },
+      {
+        "source_id": "S003",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/26035516/",
+        "content": {
+          "pmid": "26035516",
+          "doi": "10.1097/MNM.0000000000000346",
+          "pmcid": null,
+          "title": "Cardiac applications of PET.",
+          "abstract": "Routine use of cardiac positron emission tomography (PET) applications has been increasing but has not replaced cardiac single-photon emission computerized tomography (SPECT) studies yet. The majority of cardiac PET tracers, with the exception of fluorine-18 fluorodeoxyglucose (18F-FDG), are not widely available, as they require either an onsite cyclotron or a costly generator for their production. 18F-FDG PET imaging has high sensitivity for the detection of hibernating/viable myocardium and has replaced Tl-201 SPECT imaging in centers equipped with a PET/CT camera. PET myocardial perfusion imaging with various tracers such as Rb-82, N-13 ammonia, and O-15 H2O has higher sensitivity and specificity than myocardial perfusion SPECT for the detection of coronary artery disease (CAD). In particular, quantitative PET measurements of myocardial perfusion help identify subclinical coronary stenosis, better define the extent and severity of CAD, and detect ischemia when there is balanced reduction in myocardial perfusion due to three-vessel or main stem CAD. Fusion images of PET perfusion and CT coronary artery calcium scoring or CT coronary angiography provide additional complementary information and improve the detection of CAD. PET studies with novel 18F-labeled perfusion tracers such as 18F-flurpiridaz and 18F-FBnTP have yielded high sensitivity and specificity in the diagnosis of CAD. These tracers are still being tested in humans, and, if approved for clinical use, they will be commercially and widely available. In addition to viability studies, 18F-FDG PET can also be utilized to detect inflammation/infection in various conditions such as endocarditis, sarcoidosis, and atherosclerosis. Some recent series have obtained encouraging results for the detection of endocarditis in patients with intracardiac devices and prosthetic valves. PET tracers for cardiac neuronal imaging, such as C-11 HED, help assess the severity of heart failure and post-transplant cardiac reinnervation, and understand the pathogenesis of arrhytmias. The other uncommon applications of cardiac PET include NaF imaging to identify calcium deposition in atherosclerotic plaques and β-amyloid imaging to diagnose cardiac amyloid involvement. 18F-FDG imaging with a novel PET/MR camera has been reported to be very sensitive and specific for the differentiation between malignant and nonmalignant cardiac masses. The other potential applications of PET/MR are cardiac infectious/inflammatory conditions such as endocarditis.",
+          "has_abstract": true,
+          "publication_date": "2015 Oct",
+          "journal": "Nuclear medicine communications",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/26035516/"
+        }
+      },
+      {
+        "source_id": "S004",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34928321/",
+        "content": {
+          "pmid": "34928321",
+          "doi": "10.1093/ehjci/jeab267",
+          "pmcid": "PMC9671402",
+          "title": "18F-flurpiridaz positron emission tomography segmental and territory myocardial blood flow metrics: incremental value beyond perfusion for coronary artery disease categorization.",
+          "abstract": "AIMS: We determined the feasibility and diagnostic performance of segmental 18F-flurpiridaz myocardial blood flow (MBF) measurement by positron emission tomography (PET) compared with the standard territory method, and assessed whether flow metrics provide incremental diagnostic value beyond relative perfusion quantitation (PQ).\n\nMETHODS AND RESULTS: All evaluable pharmacological stress patients from the Phase III trial of 18F-flurpiridaz were included (n = 245) and blinded flow metrics obtained. For each coronary territory, the segmental flow metric was defined as the lowest 17-segment stress MBF (SMBF), myocardial flow reserve (MFR), or relative flow reserve (RFR) value. Diagnostic performances of segmental and territory MBF metrics were compared by receiver operating characteristic (ROC) areas under the curve (AUC). A multiple logistic model was used to evaluate whether flow metrics provided incremental diagnostic value beyond PQ alone. The diagnostic performances of segmental flow metrics were higher than their territory counterparts; SMBF AUC = 0.761 vs. 0.737; MFR AUC = 0.699 vs. 0.676; and RFR AUC = 0.716 vs. 0.635, respectively (P < 0.001 for all). Similar results were obtained for per-vessel coronary artery disease (CAD) ≥70% stenosis categorization and per-patient analyses. Combinatorial analyses revealed that only SMBF significantly improved the diagnostic performance of PQ in CAD ≥50% stenoses, with PQ AUC = 0.730, PQ + segmental SMBF AUC = 0.782 (P < 0.01), and PQ + territory SMBF AUC = 0.771 (P < 0.05). No flow metric improved diagnostic performance when combined with PQ in CAD ≥70% stenoses.\n\nCONCLUSION: Assessment of segmental MBF metrics with 18F-flurpiridaz is feasible and improves flow-based epicardial CAD detection. When combined with PQ, only SMBF provides additive diagnostic performance in moderate CAD.",
+          "has_abstract": true,
+          "publication_date": "2022 Nov 17",
+          "journal": "European heart journal. Cardiovascular Imaging",
+          "publication_types": [
+            "Clinical Trial",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/34928321/",
+          "article_id": "34928321"
+        }
+      },
+      {
+        "source_id": "S005",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36593382/",
+        "content": {
+          "pmid": "36593382",
+          "doi": "10.1007/s40119-022-00295-1",
+          "pmcid": "PMC9986170",
+          "title": "Emerging PET Tracers in Cardiac Molecular Imaging.",
+          "abstract": "18F-fluorodeoxyglucose (FDG) and 18F-sodium fluoride (NaF) represent emerging PET tracers used to assess atherosclerosis-related inflammation and molecular calcification, respectively. By localizing to sites with high glucose utilization, FDG has been used to assess myocardial viability for decades, and its role in evaluating cardiac sarcoidosis has come to represent a major application. In addition to determining late-stage changes such as loss of perfusion or viability, by targeting mechanisms present in atherosclerosis, PET-based techniques have the ability to characterize atherogenesis in the early stages to guide intervention. Although it was once thought that FDG would be a reliable indicator of ongoing plaque formation, micro-calcification as portrayed by NaF-PET/CT appears to be a superior method of monitoring disease progression. PET imaging with NaF has the additional advantage of being able to determine abnormal uptake due to coronary artery disease, which is obscured by physiologic myocardial activity on FDG-PET/CT. In this review, we discuss the evolving roles of FDG, NaF, and other PET tracers in cardiac molecular imaging.",
+          "has_abstract": true,
+          "publication_date": "2023 Mar",
+          "journal": "Cardiology and therapy",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36593382/"
+        }
+      },
+      {
+        "source_id": "S006",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41164874/",
+        "content": {
+          "pmid": "41164874",
+          "doi": "10.1161/CIRCIMAGING.125.019142",
+          "pmcid": null,
+          "title": "Relative Flow Reserve and 18F-Flurpiridaz: Help, Hype, or Harm in Clinical Cardiac PET?",
+          "abstract": "",
+          "has_abstract": false,
+          "publication_date": "2025 Nov",
+          "journal": "Circulation. Cardiovascular imaging",
+          "publication_types": [
+            "Editorial",
+            "Comment"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41164874/",
+          "article_id": "41164874"
+        }
+      },
+      {
+        "source_id": "S007",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38901966/",
+        "content": {
+          "pmid": "38901966",
+          "doi": "10.2967/jnmt.124.267826",
+          "pmcid": null,
+          "title": "Image Quality of Cardiac Silicon Photomultiplier PET/CT Using an Infant Phantom of Extremely Low Birth Weight.",
+          "abstract": "The lack of pediatrics-specific equipment for nuclear medicine imaging has resulted in insufficient diagnostic information for newborns, especially low-birth-weight infants. Although PET offers high spatial resolution and low radiation exposure, its use in newborns is limited. This study investigated the feasibility of cardiac PET imaging using the latest silicon photomultiplier (SiPM) PET technology in infants of extremely low birth weight (ELBW) using a phantom model. Methods: The study used a phantom model representing a 500-g ELBW infant with brain, cardiac, liver, and lung tissues. The cardiac tissue included a 3-mm-thick defect mimicking myocardial infarction. Organ tracer concentrations were calculated assuming 18F-FDG myocardial viability scans and 18F-flurpiridaz myocardial perfusion scans and were added to the phantom organs. Imaging was performed using an SiPM PET/CT scanner with a 5-min acquisition. The data acquired in list mode were reconstructed using 3-dimensional ordered-subsets expectation maximization with varying iterations. Image evaluation was based on the depiction of the myocardial defect compared with normal myocardial accumulation. Results: Increasing the number of iterations improved the contrast of the myocardial defect for both tracers, with 18F-flurpiridaz showing higher contrast than 18F-FDG. However, even at 50 iterations, both tracers overestimated the defect accumulation. A bull's-eye image can display the flow metabolism mismatch using images from both tracers. Conclusion: SiPM PET enabled cardiac PET imaging in a 500-g ELBW phantom with a 1-g heart. However, there were limitations in adequately depicting these defects. Considering the image quality and defect contrast,18F-flurpiridaz appears more desirable than 18F-FDG if only one of the two can be used.",
+          "has_abstract": true,
+          "publication_date": "2024 Sep 05",
+          "journal": "Journal of nuclear medicine technology",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38901966/"
+        }
+      },
+      {
+        "source_id": "S008",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/34967914/",
+        "content": {
+          "pmid": "34967914",
+          "doi": "10.1007/s00259-021-05643-2",
+          "pmcid": null,
+          "title": "Improved myocardial blood flow estimation with residual activity correction and motion correction in 18F-flurpiridaz PET myocardial perfusion imaging.",
+          "abstract": "PURPOSE: We sought to evaluate the diagnostic performance for coronary artery disease (CAD) of myocardial blood flow (MBF) quantification with 18F-flurpiridaz PET using motion correction (MC) and residual activity correction (RAC).\n\nMETHODS: In total, 231 patients undergoing same-day pharmacologic rest and stress 18F-flurpiridaz PET from Phase III Flurpiridaz trial (NCT01347710) were studied. Frame-by-frame MC was performed and RAC was accomplished by subtracting the rest residual counts from the dynamic stress polar maps. MBF and myocardial flow reserve (MFR) were derived with a two-compartment early kinetic model for the entire left ventricle (global), each coronary territory, and 17-segment. Global and minimal values of three territorial (minimal vessel) and segmental estimation (minimal segment) of stress MBF and MFR were evaluated in the prediction of CAD. MBF and MFR were evaluated with and without MC and RAC (1: no MC/no RAC, 2: no MC/RAC, 3: MC/RAC).\n\nRESULTS: The area-under the receiver operating characteristics curve (AUC [95% confidence interval]) of stress MBF with MC/RAC was higher for minimal segment (0.89 [0.85-0.94]) than for minimal vessel (0.86 [0.81-0.92], p = 0.03) or global estimation (0.81 [0.75-0.87], p < 0.0001). The AUC of MFR with MC/RAC was higher for minimal segment (0.87 [0.81-0.93]) than for minimal vessel (0.83 [0.76-0.90], p = 0.014) or global estimation (0.77 [0.69-0.84], p < 0.0001). The AUCs of minimal segment stress MBF and MFR with MC/RAC were higher compared to those with no MC/RAC (p < 0.001 for both) or no MC/no RAC (p < 0.0001 for both).\n\nCONCLUSIONS: Minimal segment MBF or MFR estimation with MC and RAC improves the diagnostic performance for obstructive CAD compared to global assessment.",
+          "has_abstract": true,
+          "publication_date": "2022 May",
+          "journal": "European journal of nuclear medicine and molecular imaging",
+          "publication_types": [
+            "Clinical Trial, Phase III",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/34967914/"
+        }
+      },
+      {
+        "source_id": "S009",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/33175302/",
+        "content": {
+          "pmid": "33175302",
+          "doi": "10.1007/s12350-020-02434-4",
+          "pmcid": null,
+          "title": "The \"fixed\" SPECT MPI defect: Where are we and where should we be going?",
+          "abstract": "This brief review focuses on reasons why myocardial perfusion imaging (MPI) SPECT defects may appear \"fixed\" (rest vs stress). A combination of technical and physiology factors are responsible in most cases and are discussed. Perhaps the major reason defects will appear fixed is that there is no absolute quantitative measurement of myocardial blood flow (MBF, rest and stress) with which to assess the magnitude and potential direction of change in the defect vs reference zone with stress. Cardiac PET MPI provides absolute measurements of MBF required to understand the clinical significance of the SPECT \"fixed\" defect and are highlighted. Emphasis is given to use of the actual MBF measurements though indexing stress MBF to that of truly normal subjects (RFR or FFRPET) will prove useful in recognition of multi-vessel CAD. The availability of 18F flurpiridaz for clinical use is likely to encourage more widespread adoption of cardiac PET MPI for evaluation of patients with known or suspected CAD.",
+          "has_abstract": true,
+          "publication_date": "2021 Apr",
+          "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+          "publication_types": [
+            "Editorial"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/33175302/"
+        }
+      },
+      {
+        "source_id": "S010",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41674255/",
+        "content": {
+          "pmid": "41674255",
+          "doi": "10.53738/REVMED.2026.22.949.e48267",
+          "pmcid": null,
+          "title": "[Cardiology : what's new in 2025].",
+          "abstract": "In 2025, significant progress has been made in the management of heart failure and cardiovascular diseases, driven by the emergence of new treatments whose effectiveness is now well-established. In cardiac imaging, artificial intelligence-enhanced MRI has become the reference examination for evaluating myopericardial syndromes, while photon-counting CT has markedly improved the assessment of coronary arteries. In addition, the introduction of 18F-flurpiridaz represents a major milestone in PET imaging. The field of electrophysiology also continues to expand with important innovations in arrhythmia management, anticoagulation strategies, and cardiac pacing techniques.",
+          "has_abstract": true,
+          "publication_date": "2026 Feb 11",
+          "journal": "Revue medicale suisse",
+          "publication_types": [
+            "English Abstract",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41674255/",
+          "article_id": "41674255"
+        }
+      },
+      {
+        "source_id": "S011",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/36334143/",
+        "content": {
+          "pmid": "36334143",
+          "doi": "10.1186/s41181-022-00182-z",
+          "pmcid": "PMC9637077",
+          "title": "A practical fully automated radiosynthesis of [18F]Flurpiridaz on the module modular lab-pharmtracer without external purification.",
+          "abstract": "BACKGROUND: [18F]Flurpiridaz is a promising novel cardiac PET imaging tracer formed by the radiolabeling of pyridaben derivative with fluorine-18. Clinical studies on [18F]Flurpiridaz are currently at the phase III level for the assessment of MPI. Providing high image quality thanks to its relatively long half-life, F-18 is a high-potential radionuclide for the early detection of CAD. In this study, we aimed to develop a fully automated synthesis of [18F]Flurpiridaz without further preparative HPLC purification.\n\nRESULTS: Precursor 6 was obtained by multi-step synthesis starting from mucochloric acid (1) as a sole product with 35% yield and identified by spectroscopic measurement. Manually cold labeling experiments were performed using the stable isotope [19F]F, and TBA-HCO3 PTC provided desirable fluorinated compound with high yield. A fully automated [18F]Flurpiridaz synthesis on the ML-PT device provided 55-65% radiochemical yield with more than 98% radiochemical purity. The final product purification method demonstrated that [18F]Flurpiridaz could be obtained without an external preparative HPLC system as a pharmaceutical quality.\n\nCONCLUSION: A novel and fascinating strategy was developed for the fully automated synthesis of [18F]Flurpiridaz (7) on ML PT. Organic synthesis of precursor 6 was achieved with a desirable yield and characterized by NMR and HR-MS. A detailed set of cold experiments were completed for optimization conditions before hot trials and TBA-HCO3 increased molar activity with a minimum amount of side products. Radiolabeling showed that our self-designed automated synthesis method enables high radiochemical yield and radiochemical purity for the production of [18F]Flurpiridaz. The desirable radiopharmaceutical quality of the product was obtained without using an additional preparative HPLC system. [18F]Flurpiridaz (7) preserved its stability within 12 h and final specifications were consistent with the acceptance criteria in Ph. Eur. regulations.",
+          "has_abstract": true,
+          "publication_date": "2022 Nov 05",
+          "journal": "EJNMMI radiopharmacy and chemistry",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36334143/"
+        }
+      },
+      {
+        "source_id": "S012",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35024889/",
+        "content": {
+          "pmid": "35024889",
+          "doi": "10.1007/s00259-022-05675-2",
+          "pmcid": "PMC9165260",
+          "title": "Role of sex hormones in modulating myocardial perfusion and coronary flow reserve.",
+          "abstract": "BACKGROUND: A growing body of evidence highlights sex differences in the diagnostic accuracy of cardiovascular imaging modalities. Nonetheless, the role of sex hormones in modulating myocardial perfusion and coronary flow reserve (CFR) is currently unclear. The aim of our study was to assess the impact of female and male sex hormones on myocardial perfusion and CFR.\n\nMETHODS: Rest and stress myocardial perfusion imaging (MPI) was conducted by small animal positron emission tomography (PET) with [18F]flurpiridaz in a total of 56 mice (7-8 months old) including gonadectomized (Gx) and sham-operated males and females, respectively. Myocardial [18F]flurpiridaz uptake (% injected dose per mL, % ID/mL) was used as a surrogate for myocardial perfusion at rest and following intravenous regadenoson injection, as previously reported. Apparent coronary flow reserve (CFRApp) was calculated as the ratio of stress and rest myocardial perfusion. Left ventricular (LV) morphology and function were assessed by cardiac magnetic resonance (CMR) imaging.\n\nRESULTS: Orchiectomy resulted in a significant decrease of resting myocardial perfusion (Gx vs. sham, 19.4 ± 1.0 vs. 22.2 ± 0.7 % ID/mL, p = 0.034), while myocardial perfusion at stress remained unchanged (Gx vs. sham, 27.5 ± 1.2 vs. 27.3 ± 1.2 % ID/mL, p = 0.896). Accordingly, CFRApp was substantially higher in orchiectomized males (Gx vs. sham, 1.43 ± 0.04 vs. 1.23 ± 0.05, p = 0.004), and low serum testosterone levels were linked to a blunted resting myocardial perfusion (r = 0.438, p = 0.020) as well as an enhanced CFRApp (r = -0.500, p = 0.007). In contrast, oophorectomy did not affect myocardial perfusion in females. Of note, orchiectomized males showed a reduced LV mass, stroke volume, and left ventricular ejection fraction (LVEF) on CMR, while no such effects were observed in oophorectomized females.\n\nCONCLUSION: Our experimental data in mice indicate that sex differences in myocardial perfusion are primarily driven by testosterone. Given the diagnostic importance of PET-MPI in clinical routine, further studies are warranted to determine whether testosterone levels affect the interpretation of myocardial perfusion findings in patients.",
+          "has_abstract": true,
+          "publication_date": "2022 Jun",
+          "journal": "European journal of nuclear medicine and molecular imaging",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35024889/"
+        }
+      },
+      {
+        "source_id": "S013",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40499888/",
+        "content": {
+          "pmid": "40499888",
+          "doi": "10.1016/j.nuclcard.2025.102268",
+          "pmcid": "PMC12354261",
+          "title": "Technical evaluation of immediate back-to-back rest-stress positron emission tomography scanning with 18F-flurpiridaz.",
+          "abstract": "BACKGROUND: 18F-flurpiridaz is the newest positron emission tomography myocardial perfusion tracer approved in the US for evaluating myocardial ischemia and infarction (Flyrcado™, GE HealthCare). The 110 minutes half-life of 18F enables flurpiridaz to be made and shipped regionally; however, it also results in high levels of residual tracer activity for same-day rest/stress scanning. This study provides a technical evaluation of immediate back-to-back rest/stress flurpiridaz positron emission tomography (PET) with no delay, using a commercially available software medical device (mfiVerse™, MultiFunctional Imaging LLC) to correct for residual activity effects.\n\nMETHODS AND RESULTS: Retrospectively obtained separate-scan dynamic rest and pharmacologic stress flurpiridaz images in 11 subjects were digitally shifted and combined to model a 15 minute rest/stress procedure with rest scan from 0 to 8 minutes and stress scan from 8 to 15 minutes, providing a paired-sample study design. The modeling of residual tracer effects included both distributed activity and stress effects upon residual arterial input. Residual activity biased mean stress pixel values and myocardial blood flow (MBF) by +31% and +64%, respectively, as compared with the reference stress images without residual activity. These biases were each reduced to less than 1% after residual activity correction. Linear regression analysis found that corrected stress pixel values (r = .998) and MBF (r = .994) closely matched reference stress values, both being equivalent to separate-scan values to less than half of test-retest variability (P < .001). Summed stress scores averaged 2.5 points lower for uncorrected images versus the reference images, and averaged .4 points lower after correction.\n\nCONCLUSIONS: Within the study limitations, these results demonstrate that rest and stress flurpiridaz PET images can be obtained immediately back-to-back without rest-stress delay when accurate correction for residual activity is performed.",
+          "has_abstract": true,
+          "publication_date": "2025 Aug",
+          "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40499888/",
+          "article_id": "40499888"
+        }
+      },
+      {
+        "source_id": "S014",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40672505/",
+        "content": {
+          "pmid": "40672505",
+          "doi": "10.1101/2025.07.07.25330013",
+          "pmcid": "PMC12265794",
+          "title": "Incremental diagnostic value of AI-derived coronary artery calcium in 18F-flurpiridaz PET Myocardial Perfusion Imaging.",
+          "abstract": "BACKGROUND: Positron Emission Tomography (PET) myocardial perfusion imaging (MPI) is a powerful tool for predicting coronary artery disease (CAD). Coronary artery calcium (CAC) provides incremental risk stratification to PET-MPI and enhances diagnostic accuracy. We assessed additive value of CAC score, derived from PET/CT attenuation maps to stress TPD results using the novel 18F-flurpiridaz tracer in detecting significant CAD.\n\nMETHODS AND RESULTS: Patients from 18F-flurpiridaz phase III clinical trial who underwent PET/CT MPI with 18F-flurpiridaz tracer, had available CT attenuation correction (CTAC) scans for CAC scoring, and underwent invasive coronary angiography (ICA) within a 6-month period between 2011 and 2013, were included. Total perfusion deficit (TPD) was quantified automatically, and CAC scores from CTAC scans were assessed using artificial intelligence (AI)-derived segmentation and manual scoring. Obstructive CAD was defined as ≥50% stenosis in Left Main (LM) artery, or 70% or more stenosis in any of the other major epicardial vessels. Prediction performance for CAD was assessed by comparing the area under receiver operating characteristic curve (AUC) for stress TPD alone and in combination with CAC score.Among 498 patients (72% males, median age 63 years) 30.1% had CAD. Incorporating CAC score resulted in a greater AUC: manual scoring (AUC=0.87, 95% Confidence Interval [CI] 0.34-0.90; p=0.015) and AI-based scoring (AUC=0.88, 95%CI 0.85-0.90; p=0.002) compared to stress TPD alone (AUC 0.84, 95% CI 0.80-0.92).\n\nCONCLUSIONS: Combining automatically derived TPD and CAC score enhances 18F-flurpiridaz PET MPI accuracy in detecting significant CAD, offering a method that can be routinely used with PET/CT scanners without additional scanning or technologist time.",
+          "has_abstract": true,
+          "publication_date": "2025 Jul 11",
+          "journal": "medRxiv : the preprint server for health sciences",
+          "publication_types": [
+            "Journal Article",
+            "Preprint"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40672505/"
+        }
+      },
+      {
+        "source_id": "S015",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/35484467/",
+        "content": {
+          "pmid": "35484467",
+          "doi": "10.1007/s12350-022-02968-9",
+          "pmcid": "PMC9984310",
+          "title": "Rest/stress myocardial perfusion imaging by positron emission tomography with 18F-Flurpiridaz: A feasibility study in mice.",
+          "abstract": "BACKGROUND: Myocardial perfusion imaging by positron emission tomography (PET-MPI) is the current gold standard for quantification of myocardial blood flow. 18F-flurpiridaz was recently introduced as a valid alternative to currently used PET-MPI probes. Nonetheless, optimum scan duration and time interval for image analysis are currently unknown. Further, it is unclear whether rest/stress PET-MPI with 18F-flurpiridaz is feasible in mice.\n\nMETHODS: Rest/stress PET-MPI was performed with 18F-flurpiridaz (0.6-3.0 MBq) in 27 mice aged 7-8 months. Regadenoson (0.1 µg/g) was used for induction of vasodilator stress. Kinetic modeling was performed using a metabolite-corrected arterial input function. Image-derived myocardial 18F-flurpiridaz uptake was assessed for different time intervals by placing a volume of interest in the left ventricular myocardium.\n\nRESULTS: Tracer kinetics were best described by a two-tissue compartment model. K1 ranged from 6.7 to 20.0 mL·cm-3·min-1, while myocardial volumes of distribution (VT) were between 34.6 and 83.6 mL·cm-3. Of note, myocardial 18F-flurpiridaz uptake (%ID/g) was significantly correlated with K1 at rest and following pharmacological vasodilation for all time intervals assessed. However, while Spearman's coefficients (rs) ranged between 0.478 and 0.681, R2 values were generally low. In contrast, an excellent correlation of myocardial 18F-flurpiridaz uptake with VT was obtained, particularly when employing the averaged myocardial uptake from 20 to 40 min post tracer injection (R2 ≥ 0.98). Notably, K1 and VT were similarly sensitive to pharmacological vasodilation induction. Further, mean stress-to-rest ratios of K1, VT, and %ID/g 18F-flurpiridaz were virtually identical, suggesting that %ID/g 18F-flurpiridaz can be used to estimate coronary flow reserve (CFR) in mice.\n\nCONCLUSION: Our findings suggest that a simplified assessment of relative myocardial perfusion and CFR, based on image-derived tracer uptake, is feasible with 18F-flurpiridaz in mice, enabling high-throughput mechanistic CFR studies in rodents.",
+          "has_abstract": true,
+          "publication_date": "2023 Feb",
+          "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35484467/"
+        }
+      },
+      {
+        "source_id": "S016",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40630596/",
+        "content": {
+          "pmid": "40630596",
+          "doi": "10.1101/2025.06.27.25330436",
+          "pmcid": "PMC12236872",
+          "title": "Dynamic frame-by-frame motion correction for 18F-flurpiridaz PET-MPI using convolution neural network.",
+          "abstract": "PURPOSE: Precise quantification of myocardial blood flow (MBF) and flow reserve (MFR) in 18F-flurpiridaz PET significantly relies on motion correction (MC). However, the manual frame-by-frame correction leads to significant inter-observer variability, time-consuming, and requires significant experience. We propose a deep learning (DL) framework for automatic MC of 18F-flurpiridaz PET.\n\nMETHODS: The method employs a 3D ResNet based architecture that takes 3D PET volumes and outputs motion vectors. It was validated using 5-fold cross-validation on data from 32 sites of a Phase III clinical trial (NCT01347710). Manual corrections from two experienced operators served as ground truth, and data augmentation using simulated vectors enhanced training robustness. The study compared the DL approach to both manual and standard non-AI automatic MC methods, assessing agreement and diagnostic accuracy using minimal segmental MBF and MFR.\n\nRESULTS: The area under the receiver operating characteristic curves (AUC) for significant CAD were comparable between DL-MC MBF, manual-MC MBF from Operators (AUC=0.897, 0.892 and 0.889, respectively; p>0.05), standard non-AI automatic MC (AUC=0.877; p>0.05) and significantly higher than No-MC (AUC=0.835; p<0.05). Similar findings were observed with MFR. The 95% confidence limits for agreement with the operator were ±0.49ml/g/min (mean difference = 0.00) for MFR and ±0.24ml/g/min (mean difference = 0.00) for MBF.\n\nCONCLUSION: DL-MC is significantly faster but diagnostically comparable to manual-MC. The quantitative results obtained with DL-MC for MBF and MFR are in excellent agreement with those manually corrected by experienced operators compared to standard non-AI automatic MC in patients undergoing 18F-flurpiridaz PET-MPI.",
+          "has_abstract": true,
+          "publication_date": "2025 Jul 01",
+          "journal": "medRxiv : the preprint server for health sciences",
+          "publication_types": [
+            "Journal Article",
+            "Preprint"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40630596/"
+        }
+      },
+      {
+        "source_id": "S017",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/40042636/",
+        "content": {
+          "pmid": "40042636",
+          "doi": "10.1007/s00259-025-07174-6",
+          "pmcid": "PMC12221820",
+          "title": "Subendocardial quantification enhances coronary artery disease detection in 18F-flurpiridaz PET.",
+          "abstract": "PURPOSE: The new high resolution positron emission tomography (PET) myocardial perfusion imaging tracer, 18F-flurpiridaz, is set to enter clinical use soon following its recent regulatory approval. We developed an approach for evaluating subendocardial analysis for stress total perfusion deficit (TPD) and ischemic TPD, assessed its performance for detection of coronary artery disease (CAD) and compared these measures to transmural analysis and expert physician assessments.\n\nMETHODS: Myocardial perfusion image data from the 18F-flurpiridaz phase III clinical trial (NCT01347710) were used. The subendocardial layer was automatically defined on the left ventricular contours and used for the derivation of polar maps. Areas under the receiver operating characteristic curve (AUC) for quantitative and visual measures were evaluated for detecting CAD, defined as ≥ 50% stenosis by invasive coronary angiography.\n\nRESULTS: In total, 753 cases were analyzed, with a median age of 63 (interquartile range 56,69) and 69% male. AUC for detecting ≥ 50% stenosis was higher for subendocardial than transmural analysis for stress (0.795 vs. 0.762, respectively; p = 0.013) and ischemic (0.795 vs. 0.767, respectively; p = 0.049) TPD. Subendocardial and transmural TPD achieved diagnostic performance greater than or comparable to that of the readers' assessments in the total population as well as across subgroups of interest.\n\nCONCLUSION: Subendocardial analysis of ischemic perfusion improves the detection of CAD compared to transmural quantitative analysis or expert visual reading. These measures can be derived automatically with minimal user interaction. Integrating TPD quantitative measures could standardize the diagnostic approach for this novel tracer.",
+          "has_abstract": true,
+          "publication_date": "2025 Jul",
+          "journal": "European journal of nuclear medicine and molecular imaging",
+          "publication_types": [
+            "Journal Article",
+            "Clinical Trial, Phase III"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40042636/",
+          "article_id": "40042636"
+        }
+      },
+      {
+        "source_id": "S018",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/41261210/",
+        "content": {
+          "pmid": "41261210",
+          "doi": "10.1007/s00259-025-07660-x",
+          "pmcid": "PMC12834570",
+          "title": "Dynamic frame-by-frame motion correction for 18F-flurpiridaz PET-MPI using convolution neural network.",
+          "abstract": "PURPOSE: Precise quantification of myocardial blood flow (MBF) and flow reserve (MFR) in 18F-flurpiridaz PET significantly relies on motion correction (MC). However, the manual frame-by-frame correction leads to significant inter-observer variability, time-consuming, and requires significant experience. We propose a deep learning (DL) framework for automatic MC of 18F-flurpiridaz PET.\n\nMETHODS: The method employs a 3D-ResNet based architecture that takes 3D PET volumes and outputs motion vectors. It was validated using 5-fold cross-validation on data from 32-sites of a Phase-III clinical trial (NCT01347710). Manual corrections from two experienced operators served as ground truth, and data augmentation using simulated vectors enhanced training robustness. The study compared the DL approach to both manual and standard non-AI automatic MC methods, assessing agreement and diagnostic accuracy using minimal segmental stress MBF and MFR.\n\nRESULTS: The area under the receiver operating characteristic curves (AUC) for significant CAD were comparable between DL-MC stress MBF, manual-MC stress MBF from Operators (AUC = 0.897, 0.892 and 0.889, respectively; p > 0.05), standard non-AI automatic MC (AUC = 0.877; p > 0.05) and significantly higher than No-MC (AUC = 0.835; p < 0.05). Similar findings were observed with MFR. The 95% confidence limits for agreement with the operator were ± 0.49 (mean difference = 0.00) for MFR and ± 0.24 ml/g/min (mean difference = 0.00) for stress MBF.\n\nCONCLUSION: DL-MC is significantly faster but diagnostically comparable to manual-MC. The quantitative results obtained with DL-MC for stress MBF and MFR are in excellent agreement with those manually corrected by experienced operators compared to standard non-AI automatic MC in patients undergoing 18F-flurpiridaz PET-MPI.",
+          "has_abstract": true,
+          "publication_date": "2026 Mar",
+          "journal": "European journal of nuclear medicine and molecular imaging",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41261210/",
+          "article_id": "41261210"
+        }
+      },
+      {
+        "source_id": "S019",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32758064/",
+        "content": {
+          "pmid": "32758064",
+          "doi": "10.1177/1536012120947506",
+          "pmcid": "PMC7543149",
+          "title": "Preliminary and Comparative Experiment Study Between 18F-Flurpiridaz and 13N-NH3·H2O Myocardial Perfusion Imaging With PET/CT in Miniature Pigs.",
+          "abstract": "OBJECTVES: To comparatively explore the differences between 18F-Flurpiridaz and 13N-NH3·H2O PET/CT myocardial perfusion imaging in miniature pigs.\n\nMETHODS: Ten Bama minipigs were divided into normal group and myocardial infarction group. The changes of the ratio of left ventricular myocardium to main organs with time were calculated and the best imaging time was confirmed for 18F-Flurpiridaz imaging in normal group. The image quality score, summed rest score(SRS), Extend, total perfusion deficit(TPD) and left ventricle ejection fraction(LVEF) were respectively compared for 18F-Flurpiridaz and 13N-NH3·H2O in infarction group.\n\nRESULTS: 18F-Flurpiridaz was rapid distributed in myocardium, and the background counts of cardiac cavity were very low, and no obvious interference extracardiac radioactivity was observed. The radioactive ratio of the left ventricular myocardium to cardiac blood pool and adjacent liver were high. Compared with 13N-NH3·H2O, there were no significant differences in functional parameters, including SRS, Extend, TPD and LVEF.\n\nCONCLUSION: The results preliminaryly show that 18F-FIurpiridaz is a promising positron MPI agent with good image quality, ability of accurately evaluating cardiac function, and also convenience for application.",
+          "has_abstract": true,
+          "publication_date": "2020",
+          "journal": "Molecular imaging",
+          "publication_types": [
+            "Comparative Study",
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32758064/"
+        }
+      },
+      {
+        "source_id": "S020",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32002847/",
+        "content": {
+          "pmid": "32002847",
+          "doi": "10.1007/s12350-020-02034-2",
+          "pmcid": null,
+          "title": "Added value of myocardial blood flow using 18F-flurpiridaz PET to diagnose coronary artery disease: The flurpiridaz 301 trial.",
+          "abstract": "BACKGROUND: 18F-Flurpiridaz is a promising investigational radiotracer for PET myocardial perfusion imaging with favorable properties for quantification of myocardial blood flow (MBF). We sought to validate the incremental diagnostic value of absolute MBF quantification in a large multicenter trial against quantitative coronary angiography.\n\nMETHODS: We retrospectively analyzed a subset of patients (N = 231) from the first phase 3 flurpiridaz trial (NCT01347710). Dynamic PET data at rest and pharmacologic stress were fit to a previously validated 2-tissue-compartment model. Absolute MBF and myocardial flow reserve (MFR) were compared with coronary artery disease severity quantified by invasive coronary angiography on a per-patient and per-vessel basis.\n\nRESULTS: Stress MBF per-vessel accurately identified obstructive disease (c-index 0.79) and progressively declined with increasing stenosis severity (2.35 ± 0.71 in patients without CAD; 1.92 ± 0.49 in non-obstructed territories of CAD patients; and 1.54 ± 0.50 in diseased territories, P < 0.05). MFR similarly declined with increasing stenosis severity (3.03 ± 0.94; 2.69 ± 0.95; and 2.33 ± 0.86, respectively, P < 0.05). In multivariable logistic regression modeling, stress MBF and MFR provided incremental diagnostic value beyond patient characteristics and relative perfusion analysis.\n\nCONCLUSIONS: Clinical myocardial blood flow measurement with 18F-flurpiridaz cardiac PET shows promise for routine application.",
+          "has_abstract": true,
+          "publication_date": "2021 Oct",
+          "journal": "Journal of nuclear cardiology : official publication of the American Society of Nuclear Cardiology",
+          "publication_types": [
+            "Clinical Trial, Phase III",
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32002847/"
+        }
+      },
+      {
+        "source_id": "S021",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/31939599/",
+        "content": {
+          "pmid": "31939599",
+          "doi": "10.1590/1414-431X20199136",
+          "pmcid": "PMC6967117",
+          "title": "Enhanced external counterpulsation improves cardiac function in Beagles after cardiopulmonary resuscitation.",
+          "abstract": "The aim of this study was to investigate the influence of enhanced external counterpulsation (EECP) on the cardiac function of beagle dogs after prolonged ventricular fibrillation. Twenty-four adult male beagles were randomly divided into control and EECP groups. Ventricular fibrillation was induced in the animals for 12 min, followed by 2 min of cardiopulmonary resuscitation. They then received EECP therapy for 4 h (EECP group) or not (control group). The hemodynamics was monitored using the PiCCO2 system. Blood gas and hemorheology were assessed at baseline and at 1, 2, and 4 h after return of spontaneous circulation (ROSC). The myocardial blood flow (MBF) was quantified by 18F-flurpiridaz PET myocardial perfusion imaging at baseline and 4 h after ROSC. Survival time of the animals was recorded within 24 h. Ventricular fibrillation was successfully induced in all animals, and they achieved ROSC after cardiopulmonary resuscitation. Survival time of the control group was shorter than that of the EECP group [median of 8 h (min 8 h, max 21 h) vs median of 24 h (min 16 h, max 24 h) (Kaplan Meyer plot analysis, P=0.0152). EECP improved blood gas analysis findings and increased the coronary perfusion pressure and MBF value. EECP also improved the cardiac function of Beagles after ROSC in multiple aspects, significantly increased blood flow velocity, and decreased plasma viscosity, erythrocyte aggregation index, and hematocrit levels. EECP improved the hemodynamics of beagle dogs and increased MBF, subsequently improving cardiac function and ultimately improving the survival time of animals after ROSC.",
+          "has_abstract": true,
+          "publication_date": "2020",
+          "journal": "Brazilian journal of medical and biological research = Revista brasileira de pesquisas medicas e biologicas",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31939599/"
+        }
+      },
+      {
+        "source_id": "S022",
+        "source_type": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/30334228/",
+        "content": {
+          "pmid": "30334228",
+          "doi": "10.1007/s10554-018-1469-z",
+          "pmcid": "PMC6454078",
+          "title": "Moving into the next era of PET myocardial perfusion imaging: introduction of novel 18F-labeled tracers.",
+          "abstract": "The heart failure epidemic continues to rise with coronary artery disease as one of its main causes. Novel concepts for risk stratification to guide the referring cardiologist towards revascularization procedures are of significant value. Myocardial perfusion imaging using single-photon emission computed tomography (SPECT) agents has demonstrated high accuracy for the detection of clinically relevant stenoses. With positron emission tomography (PET) becoming more widely available, mainly due to its diagnostic performance in oncology, perfusion imaging with that modality is more practical than in the past and overcomes existing limitations of SPECT MPI. Advantages of PET include more reliable quantification of absolute myocardial blood flow, the routine use of computed tomography for attenuation correction, a higher spatiotemporal resolution and a higher count sensitivity. Current PET radiotracers such as rubidium-82 (half-life, 76 s), oxygen-15 water (2 min) or nitrogen-13 ammonia (10 min) are labeled with radionuclides with very short half-lives, necessitating that stress imaging is performed under pharmacological vasodilator stress instead of exercise testing. However, with the introduction of novel 18F-labeled MPI PET radiotracers (half-life, 110 min), the intrinsic advantages of PET can be combined with exercise testing. Additional advantages of those radiotracers include, but are not limited to: potentially improved cost-effectiveness due to the use of pre-existing delivery systems and superior imaging qualities, mainly due to the shortest positron range among available PET MPI probes. In the present review, widely used PET MPI radiotracers will be reviewed and potential novel 18F-labeled perfusion radiotracers will be discussed.",
+          "has_abstract": true,
+          "publication_date": "2019 Mar",
+          "journal": "The international journal of cardiovascular imaging",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30334228/"
+        }
+      }
+    ]
+  }
+}

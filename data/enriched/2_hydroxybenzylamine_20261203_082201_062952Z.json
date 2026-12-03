@@ -1,0 +1,54 @@
+{
+  "molecule": "2-hydroxybenzylamine",
+  "retrieved_at": "2026-12-03T08:22:01.062120+00:00",
+  "modality": "unknown",
+  "chemistry": {
+    "pubchem": {
+      "source": "PubChem",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T08:20:03.607702+00:00",
+      "data": {
+        "pubchem_cid": 70267,
+        "formula": "C7H9NO",
+        "molecular_weight": "123.15",
+        "inchikey": "KPRZOPQOBJRYSW-UHFFFAOYSA-N",
+        "smiles": "C1=CC=C(C(=C1)CN)O",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/70267"
+      },
+      "error": null
+    },
+    "chembl": {
+      "source": "ChEMBL",
+      "status": "error",
+      "retrieved_at": "2026-12-03T08:20:15.140656+00:00",
+      "data": null,
+      "error": "500 Server Error: Internal Server Error for url: https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=2-hydroxybenzylamine&limit=20"
+    }
+  },
+  "regulatory": {
+    "fda": {
+      "source": "Drugs@FDA",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T08:20:20.666037+00:00",
+      "data": [],
+      "error": null
+    }
+  },
+  "literature": {
+    "pubmed": {
+      "source": "PubMed",
+      "status": "error",
+      "retrieved_at": "2026-12-03T08:21:29.670598+00:00",
+      "data": null,
+      "error": "HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Read timed out."
+    },
+    "europepmc": {
+      "source": "Europe PMC",
+      "status": "error",
+      "retrieved_at": "2026-12-03T08:22:01.062087+00:00",
+      "data": null,
+      "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+    }
+  },
+  "publications": []
+}

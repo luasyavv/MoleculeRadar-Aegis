@@ -1,0 +1,16 @@
+molecule,brand_name,indication,dosage,pack_size,price_rub,price_type,channel,year,source_url,verification
+
+molecule,brand_name,indication,dosage,pack_size,price_rub,price_type,channel,year,source_url,verification
+Spironolactone,Верошпирон,Hypertension,25 mg,20,132,retail_listed,Moscow retail,2026,https://apteka-econom.ru/drug/veroshpiron/,web_observed
+Spironolactone,Верошпирон,Hypertension,25 mg,60,323,retail_from,Moscow retail,2026,https://apteka-econom.ru/drug/veroshpiron/,web_observed
+Spironolactone,Верошпирон,Hypertension,50 mg,30,218,retail_listed,Moscow retail,2026,https://apteka-econom.ru/drug/veroshpiron/,web_observed
+Eplerenone,Эспиро,Heart Failure,25 mg,30,1042,retail_listed,Moscow retail,2026,https://apteka-econom.ru/drug/veroshpiron/,web_observed
+Eplerenone,Эспиро,Heart Failure,50 mg,30,1418,retail_from,Moscow retail,2026,https://apteka-econom.ru/drug/veroshpiron/,web_observed
+Eplerenone,Инспра,Heart Failure,50 mg,30,2135,retail_listed,Moscow retail,2026,https://ozerki.ru/catalog/product/spironolakton-kaps-50mg-30-1/,web_observed
+Ezetimibe,Эзетимиб,Dyslipidemia,10 mg,30,656,retail_listed,Moscow retail,2026,https://apteka.ru/product/ezetimib-10-mg-30-sht-tabletki-blister-696e04ed150618a2bbad70f8/,web_observed
+Evolocumab,Репата,Dyslipidemia,140 mg/ml 1 ml,1,11630,retail_from,Moscow retail,2026,https://gorzdrav.org/p/repata-rr-d-pk-vved-140mg-ml-shpric-1ml-69353/,web_observed
+Alirocumab,Пралуэнт,Dyslipidemia,150 mg/ml 1 ml,2,30071,retail_from,Moscow retail,2026,https://uteka.ru/product/praluent-356602/,web_observed
+Dapagliflozin,Форсига,Heart Failure,10 mg,30,2555,retail_listed,Moscow retail,2026,https://apteka.ru/product/forsiga-10-mg-30-sht-tabletki-pokrytye-plenochnoj-obolochkoj-60225e225951531e57b78e31/,web_observed
+Sacubitril + Valsartan,Юперио,Heart Failure,100 mg,56,3893,retail_from,Moscow retail,2026,https://uteka.ru/product/yuperio-369335/,web_observed
+Apixaban,Эликвис,Atrial Fibrillation,5 mg,60,2525,retail_from,Moscow retail,2026,https://apteka-econom.ru/catalog/product/elikvis-tab-p-p-o-5mg-60-5/,web_observed
+Sildenafil,Ревацио,Pulmonary Arterial Hypertension,20 mg,90,15999,retail_from,Moscow retail,2026,https://uteka.ru/product/revacio-304625/,web_observed

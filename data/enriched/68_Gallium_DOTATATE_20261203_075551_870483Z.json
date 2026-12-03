@@ -1,0 +1,1184 @@
+{
+  "molecule": "68-Gallium DOTATATE",
+  "retrieved_at": "2026-12-03T07:55:51.869471+00:00",
+  "modality": "unknown",
+  "chemistry": {
+    "pubchem": {
+      "source": "PubChem",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T07:55:32.173273+00:00",
+      "data": null,
+      "error": null
+    },
+    "chembl": {
+      "source": "ChEMBL",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T07:55:34.773439+00:00",
+      "data": null,
+      "error": null
+    }
+  },
+  "regulatory": {
+    "fda": {
+      "source": "Drugs@FDA",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T07:55:37.525758+00:00",
+      "data": [],
+      "error": null
+    }
+  },
+  "literature": {
+    "pubmed": {
+      "source": "PubMed",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T07:55:41.951280+00:00",
+      "data": [
+        {
+          "pmid": "32912771",
+          "doi": "10.1016/j.dld.2020.08.031",
+          "pmcid": null,
+          "title": "Update on gastroenteropancreatic neuroendocrine tumors.",
+          "abstract": "The incidence gastroenteropancreatic neuroendocrine neoplasms (GEP-NENs) has dramatically risen over the last three decades, probably due to the increased detection of asymptomatic lesions. The diagnostic work-up for patients with suspected GEP-NENs is based on conventional imaging, endoscopy, pathology, and functional imaging, including 68Gallium-DOTATATE PET and 18F-FDG PET. The choice of the best treatment strategy should be based on the evaluation of tumor-related features and patient's characteristics. A conservative management, consisting of active surveillance or endoscopic resection, has been advocated for patients with small, incidentally discovered, nonfunctioning tumors without features of aggressiveness. On the other hand, surgery with lymphadenectomy, also with a minimally invasive approach, represents the gold standard for the curative treatment of localized disease. Moreover, surgical resection plays an important role also in the context of a multimodal treatment strategy for patients with advanced GEP-NENs. Finally, a wide range of medical therapies, comprising somatostatin analogues, peptide receptor radionuclide therapy, target therapies and several chemotherapy regimens, can be offered to patients with advanced GEP-NENs not amenable of surgical resection, according to the biological and molecular features of their disease.",
+          "has_abstract": true,
+          "publication_date": "2021 Feb",
+          "journal": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32912771/"
+        },
+        {
+          "pmid": "33968277",
+          "doi": "10.1007/s13139-021-00682-x",
+          "pmcid": "PMC8053631",
+          "title": "False-Positive Gallium-68 DOTATATE PET/CT in Vertebral Hemangioma.",
+          "abstract": "A healthy 52-year-old man started to have few minutes spells of palpitation, tachycardia, hot flashes, and chest tightness. He had a lab work-up for carcinoid, including 5-hydroxyindoleacetic acid (5-HIAA), which was negative. Months later, his symptoms became worse which warranted further investigation to exclude carcinoid disease. Gallium-68 DOTATATE positron emission tomography combined with computed tomography (PET/CT) scanning was performed to assess the patient for carcinoid tumor. It showed foci of radiotracer avidity in the thoracic and lumber spine. Magnetic resonance imaging (MRI) for the vertebral lesions showed atypical hemangioma. Subsequently, follow-up serum chromogranin A testing was negative.",
+          "has_abstract": true,
+          "publication_date": "2021 Apr",
+          "journal": "Nuclear medicine and molecular imaging",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/33968277/"
+        },
+        {
+          "pmid": "31695546",
+          "doi": "10.1177/1179551419884058",
+          "pmcid": "PMC6820165",
+          "title": "Management of Gastrointestinal Neuroendocrine Tumors.",
+          "abstract": "Neuroendocrine neoplasms (NENs) are derived from neuroendocrine cell system and can have benign or malignant characteristics. They are rare tumors, but have been increasing in incidence over the past 40 years. Patients with NENs may develop symptoms due to primary tumor invasion, metastasis, or from secretion of hormonally active tumor substances. Multiple imaging modalities are used for diagnosis and staging, including specialty scans such as 111In pentetreotide (Octreoscan) and 68Gallium-DOTATATE, along with endoscopy, endoscopic ultrasound, and biochemical marker testing. Treatment involves both surgical approach, for both primary and metastatic lesions, as well as medical management for symptom management and disease progression. This article will review the current clinical knowledge regarding the diagnosis, treatment, and prognosis of these fascinating neoplasms and the associated hormonal syndromes.",
+          "has_abstract": true,
+          "publication_date": "2019",
+          "journal": "Clinical medicine insights. Endocrinology and diabetes",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31695546/"
+        },
+        {
+          "pmid": "36835815",
+          "doi": "10.3390/jcm12041280",
+          "pmcid": "PMC9962228",
+          "title": "Report of a Novel Molecular Profile in Malignant Insulinoma.",
+          "abstract": "Pancreatic neuroendocrine tumors, or pNETs, represent a rare and clinically heterogenous subset of pancreatic neoplasms. One such pNET, the insulinoma, is found to be malignant in just 4% of all insulinomas. Due to the exceedingly uncommon occurrence of these tumors, there is controversy regarding the optimal evidence-based management for these patients. We therefore report on a 70-year-old male patient admitted with 3 months of episodic confusion with concurrent hypoglycemia. The patient was found to have inappropriately elevated endogenous insulin levels during these episodes, and somatostatin-receptor subtype 2 selective imaging revealed a pancreatic mass metastatic to local lymph nodes, spleen, and the liver. Fine needle aspiration of pancreatic and liver lesions confirmed the diagnosis of a low grade pancreatic neuroendocrine tumor. Molecular analysis of tumor tissue revealed a novel mutational profile consistent with pNET. The patient was initiated on octreotide therapy. However, treatment with octreotide alone demonstrated limited efficacy in controlling the patient's symptoms, prompting consideration of other therapies.",
+          "has_abstract": true,
+          "publication_date": "2023 Feb 06",
+          "journal": "Journal of clinical medicine",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36835815/"
+        },
+        {
+          "pmid": "35626118",
+          "doi": "10.3390/cancers14102514",
+          "pmcid": "PMC9139608",
+          "title": "Diagnosis in Neuroendocrine Neoplasms: From Molecular Biology to Molecular Imaging.",
+          "abstract": "Neuroendocrine neoplasms (NENs) are a heterogeneous group of tumours with a diverse behaviour, biology and prognosis, whose incidence is gradually increasing. Their diagnosis is challenging and a multidisciplinary approach is often required. The combination of pathology, molecular biomarkers, and the use of novel imaging techniques leads to an accurate diagnosis and a better treatment approach. To determine the functionality of the tumour, somatostatin receptor expression, differentiation, and primary tumour origin are the main determining tumour-dependent factors to guide treatment, both in local and metastatic stages. Until recently, little was known about the biological behaviour of these tumours. However, in recent years, many advances have been achieved in the molecular characterization and diagnosis of NENs. The incorporation of novel radiotracer-based imaging techniques, such as 68Gallium-DOTATATE PET-CT, has significantly increased diagnostic sensitivity, while introducing the theragnosis concept, offering new treatment strategies. Here, we will review current knowledge and novelties in the diagnosis of NENs, including molecular biology, pathology, and new radiotracers.",
+          "has_abstract": true,
+          "publication_date": "2022 May 19",
+          "journal": "Cancers",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35626118/"
+        },
+        {
+          "pmid": "38915761",
+          "doi": "10.1210/jcemcr/luae094",
+          "pmcid": "PMC11194838",
+          "title": "A Rare Cyclic Cushing Syndrome Mystery Illustrates Diagnostic Principles.",
+          "abstract": "Pheochromocytomas predominantly produce catecholamines, and rarely also produce ACTH, causing Cushing syndrome (CS). Cyclic CS, an uncommon presentation of hypercortisolism, poses a diagnostic challenge. We report a 71-year-old woman who developed cyclic ectopic ACTH secretion from a pheochromocytoma. Previous evaluations showed intermittent elevations in cortisol and ACTH levels, normal pituitary magnetic resonance imaging, and an adrenal nodule. On admission, she was hypertensive and had cushingoid features. Bilateral inferior petrosal sinus sampling with desmopressin stimulation and an 8-mg dexamethasone suppression test suggested ectopic ACTH secretion, but ACTH increased during the peripheral desmopressin stimulation test. Plasma normetanephrines were about 2-fold above the upper reference limit. 18F-fluoro-dopa and 68Gallium-DOTATATE positron emission tomography/computed tomography scans, computed tomography, and magnetic resonance imaging identified an adrenal mass. After doxazosin adrenoceptor blockade, she underwent right adrenalectomy; histopathology and immunohistochemistry confirmed an ACTH-secreting pheochromocytoma. Postoperative blood pressure normalized and serum cortisol and plasma ACTH levels were suppressed, requiring physiologic hydrocortisone replacement. This case underscores the importance of considering pheochromocytoma in ACTH-dependent hypercortisolism with elevated metanephrines and an adrenal mass. Timely diagnosis and treatment can reduce morbidity and improve quality of life.",
+          "has_abstract": true,
+          "publication_date": "2024 Jun",
+          "journal": "JCEM case reports",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38915761/"
+        },
+        {
+          "pmid": "38638140",
+          "doi": "10.3389/fsurg.2024.1323468",
+          "pmcid": "PMC11024421",
+          "title": "Two synchronous primary mesenteric neuroendocrine tumors in a patient: a case report.",
+          "abstract": "Primary mesenteric neuroendocrine tumors represent a rare clinical entity, challenging to manage, while a combination of imaging is demanded in order to differentiate it from metastatic disease, and set the diagnosis. If the tumor is resectable, surgery is the fundament of the therapeutic approach. The appearance of a second primary mesenteric tumor suggests an unacquainted scenario. The current article presents a case of a 40-year-old woman, who underwent laparoscopic excision of a mesenteric tumor located close to the left pararenal space. Pathology with immunohistochemistry examination reported neuroendocrine tumor grade 2. No further treatment was necessary. Seven months later, 68-Gallium DOTATATE detected another primary neuroendocrine tumor located at the right retroperitoneal space without other lesions. The second tumor was also resected laparoscopically, and the pathology confirmed the diagnosis of another neuroendocrine tumor G2. The postoperative course was uneventful, and six months later the patient is disease-free. The adequacy of 68-Gallium DOTATATE for the preoperative diagnosis of primary mesenteric tumors, the role of the laparoscopic approach, and the extent of lymph node resection are matters addressed in this article.",
+          "has_abstract": true,
+          "publication_date": "2024",
+          "journal": "Frontiers in surgery",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38638140/"
+        },
+        {
+          "pmid": "31556004",
+          "doi": "10.1007/s12020-019-02086-6",
+          "pmcid": "PMC6968981",
+          "title": "Predictors of antiproliferative effect of lanreotide autogel in advanced gastroenteropancreatic neuroendocrine neoplasms.",
+          "abstract": "PURPOSE: The antiproliferative properties of lanreotide autogel (LAN) in gastroenteropancreatic neuroendocrine neoplasms (GEP NENs) were demonstrated in the CLARINET study. However, there is limited literature regarding factors that affect progression-free survival (PFS) in patients with GEP NENs treated with LAN.\n\nMETHODS: We identified a total of 191 treatment-naive patients with advanced GEP NENs and positive SSTR uptake on imaging (Octreoscan or 68Gallium DOTATATE Positron Emission Tomography [68GaPET]) who received first-line LAN monotherapy, albeit at various starting doses (60, 90 or 120 mg/month). A group of 102 patients who initiated treatment at the standard dose of 120 mg/month were included in the study and further evaluated by univariate and multivariate analyses to identify predictors of PFS.\n\nRESULTS: The location of tumour primary was in the small bowel in 63 (62%), pancreas in 31 (30%) and colon/rectum in 8 patients (8%). The tumours were well-differentiated, and the majority were grade 1 (52%), or 2 (38%). About 60% of cases had progressive disease at the time of treatment initiation. Most patients with available pretreatment nuclear medicine imaging (Octreoscan or 68Ga PET) had a Krenning score of 3 (44%) or 4 (50%). The median PFS for the entire cohort was 19 months (95% CI 12, 26 months). The univariate analysis demonstrated that grade 2 tumours, progressive disease at baseline and metastatic liver disease were associated with a significantly shorter PFS, while other evaluated variables did not affect PFS at a statistically significant level. However, at multivariate analysis only the tumour grade remained statistically significant.\n\nCONCLUSIONS: The current study showed that, of many evaluated variables, only the tumour grade was predictive of PFS duration and this should be considered during patient selection for treatment.",
+          "has_abstract": true,
+          "publication_date": "2020 Jan",
+          "journal": "Endocrine",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31556004/"
+        },
+        {
+          "pmid": "30777201",
+          "doi": "10.1016/j.ejrad.2018.11.023",
+          "pmcid": "PMC8290514",
+          "title": "The utility of 68Gallium-DOTATATE PET/CT in the detection of von Hippel-Lindau disease associated tumors.",
+          "abstract": "PURPOSE: Patients with von Hippel-Lindau (VHL) disease may develop various tumors, including neuroendocrine tumors of the pancreas (PNETs) and adrenal, central nervous system and retinal hemangioblastomas, kidney tumors and more. 68Ga-DOTATATE positron emission tomography (PET)/computerized tomography (CT) has been shown to be highly accurate for tumors with cells expressing somatostatin receptors. We aimed to assess the performance of 68Ga-DOTATATE PET/CT in patients with VHL disease.\n\nMETHODS: Patients with a diagnosis of VHL were enrolled in a prospective study and underwent surveillance imaging for pancreatic lesions (n = 301). The current analysis includes 73 evaluations with multiple imaging modalities of 36 patients (2.1 ± 0.8 evaluations/patient, range 1-4) for a head-to-head comparison of 68Ga-DOTATATE PET/CT, CT and/or MRI. In this post-hoc analysis we compared the detection rates of various imaging modalities for PNETs and for any extrapancreatic tumors located within the scan field of CT/MRI of the abdomen.\n\nRESULTS: 68Ga-DOTATATE PET/CT detected a total of 206 lesions, CT detected 208 lesions and MRI detected 94 lesions in 61, 66 and 33 scans, respectively. 68Ga-DOTATATE PET/CT (3.4 ± 0.1 per scan) was superior than CT (3.2 ± 0.1 per scan, p = 0.02) with a similar trend when comparing with MRI (2.8 ± 0.1 per scan, p = 0.03) in detecting lesions in any anatomic locations.\n\nCONCLUSIONS: 68Ga-DOTATATE PET/CT had a significantly higher detection rate when compared with anatomic imaging for all lesions, and comparable detection rate for pancreatic lesions in VHL patients. Hence, given the higher accuracy and lower radiation exposure associated with 68Ga-DOTATATE PET/CT, its potential role in the surveillance of VHL-associated lesions should be further studied.",
+          "has_abstract": true,
+          "publication_date": "2019 Mar",
+          "journal": "European journal of radiology",
+          "publication_types": [
+            "Comparative Study",
+            "Evaluation Study",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30777201/"
+        },
+        {
+          "pmid": "33754388",
+          "doi": "10.1111/jne.12964",
+          "pmcid": null,
+          "title": "Misleading 68 GALLIUM-dotatate PET scan in a patient with a history of a phaeochromocytoma: Unsuspected uptake in papillary thyroid carcinoma metastases.",
+          "abstract": "Scanning for somatostatin receptors using 68 Ga-dotatate positron emission tomography with co-registration with computed tomography or magnetic resonance imaging is now in widespread use for the identification of neuroendocrine tumours, phaeochromocytomas, and paragangliomas and their metastases. We present a case where a patient with a phaeochromocytoma showed uptake in her neck considered diagnostic of a head-and-neck paraganglioma, which was subsequently confirmed to be a metastatic papillary thyroid carcinoma. We alert clinicians to such falsely-identified tumours using this extensively used imaging technique.",
+          "has_abstract": true,
+          "publication_date": "2021 May",
+          "journal": "Journal of neuroendocrinology",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/33754388/"
+        },
+        {
+          "pmid": "37736317",
+          "doi": "10.1016/j.aace.2023.05.003",
+          "pmcid": "PMC10509379",
+          "title": "Hypertensive Crisis in a Patient With a Functioning Mesenteric Paraganglioma: Dramatic Response to Octreotide Treatment.",
+          "abstract": "BACKGROUND/OBJECTIVE: To report a dramatic and immediate clinical and biochemical response during treatment with octreotide in a patient with a functioning mesenteric paraganglioma (PGL).\n\nCASE REPORT: A 44-year-old woman was admitted with a severe hypertensive crisis and a blood pressure reaching 260/150 mm Hg. She was 2 months postpartum and had been previously diagnosed with pre-eclampsia. Secondary hypertension was suspected. This was confirmed by finding a 6 × 5-cm2 retroperitoneal mass located using 68-Gallium DOTA-octreotate positron emission tomography/computed tomography and a grossly elevated plasma catecholamine level of 93 000 pmol/L (normal reference range: 650-2433 pmol/L). Treatment was immediately started with high doses of long- and short-acting octreotide. After 6 weeks and before surgery, the patient was normotensive, with a blood pressure of 120/70 mm Hg and a norepinephrine level of 6000 pmol/L. The tumor resection was uneventful, and histology confirmed the diagnosis. Following the surgery, the patient remained normotensive without any medications.\n\nDISCUSSION: PGLs and pheochromocytomas are neuroendocrine tumors, and most have receptors for octreotide. This case and another patient previously reported responded dramatically to treatment with a high dose of octreotide. Earlier reports of patients failing to respond are likely to have been the result of using a smaller octreotide dose.\n\nCONCLUSION: We conclude that high doses of short- and long-acting octreotide are valuable in severely hypertensive patients. Our experience suggests that octreotide is of value in other patients with PGLs and pheochromocytomas. The response is rapid, sustained, effective, and with minimal reported side effects. To the best of our knowledge, this is the first report of a hypertensive crisis in a functional mesenteric PGL.",
+          "has_abstract": true,
+          "publication_date": "2023",
+          "journal": "AACE clinical case reports",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/37736317/"
+        },
+        {
+          "pmid": "30112163",
+          "doi": "10.2217/ije-2017-0005",
+          "pmcid": "PMC6085594",
+          "title": "68-Gallium DOTATATE scanning in symptomatic patients with negative anatomic imaging but suspected neuroendocrine tumor.",
+          "abstract": "AIM: The study's aim was to determine the utility of 68-Gallium DOTATATE positron emission tomography (PET)-CT scanning in patients with carcinoid-like symptoms and negative anatomical imaging.\n\nMETHODS: Retrospective analysis of 22 of 196 patients with carcinoid-like symptoms and no evidence of primary neuroendocrine tumor (NET) based on anatomical imaging and endoscopy who underwent 68-Gallium DOTATATE PET-CT as part of a prospective clinical trial.\n\nRESULTS: Of the biochemically positive patients (n = 11), 18% (n = 2) had additional evidence of NETs based on 68-Gallium DOTATATE PET-CT. Of the patients identified by 68-Gallium DOTATATE PET-CT, 50% (n = 1) had a treatment change and 100% showed symptom improvement. Of the biochemically negative patients (n = 11), 68-Gallium DOTATATE PET-CT identified NETs in 64% (n = 7). Change in management occurred in 71% patients, and 57% of patients showed symptom improvement.\n\nCONCLUSION: 68-Gallium DOTATATE PET-CT imaging is useful in detecting NETs in symptomatic patients with negative anatomical imaging and changes the treatments in these patients.",
+          "has_abstract": true,
+          "publication_date": "2018 Feb",
+          "journal": "International journal of endocrine oncology",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30112163/"
+        },
+        {
+          "pmid": "32473071",
+          "doi": "10.1111/ans.16015",
+          "pmcid": null,
+          "title": "Jumping the gun: traumatic splenosis mimicking 68-gallium-dotatate avid neuroendocrine tumour.",
+          "abstract": "",
+          "has_abstract": false,
+          "publication_date": "2020 Dec",
+          "journal": "ANZ journal of surgery",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32473071/"
+        },
+        {
+          "pmid": "32671219",
+          "doi": "10.4158/ACCR-2019-0437",
+          "pmcid": "PMC7357609",
+          "title": "A SERIES OF TWO PATIENTS WITH CARDIAC PARAGANGLIOMAS.",
+          "abstract": "OBJECTIVE: The objective of this report is to present 2 cases of cardiac paragangliomas (PGLs), and to outline the presentation, management, and associated genetic mutations.\n\nMETHODS: Case 1, a 38-year-old female, presented with a 12-month history of paroxysmal palpitations, headaches, and weight loss. Her investigations included plasma free metanephrines and urinary metanephrines, 68-gallium DOTATATE positron emission tomography/computed tomography, and cardiac imaging. Case 2, a 28-year-old male, presented with a hypertensive crisis and abdominal pain on a background of hypertension. Given his abdominal pain, he was investigated with an abdominal computed tomography (CT) scan, followed by plasma free meta-nephrines and urinary metanephrines, echocardiogram, and 123-iodine meta-iodobenzylguanidine single-photon emission CT.\n\nRESULTS: Case 1 had an elevated plasma normetadrenaline of 6,750 pmol/L (reference range is <900 pmol/L) and 3-methoxytyramine of 1,845 pmol/L (reference range is <110 pmol/L). 68-gallium DOTATATE positron emission tomography/computed tomography showed an avid cardiac lesion. The lesion was resected, and histopathology confirmed PGL. Genetic studies revealed an SDHC gene mutation. For case 2, abdominal CT revealed a para-spinal mass. Workup for this lesion revealed elevated normetadrenaline of 56,000 pmol/L (reference range is <900 pmol/L). An echocardiogram, arranged for investigation of hypertension, showed an additional cardiac mass. A 123-iodine meta-iodobenzylguanidine single-photon emission CT scan confirmed that both masses were functioning. The lesions were successfully excised. He was found to have an SDHB gene mutation.\n\nCONCLUSION: Both patients had long-standing symptoms secondary to catecholamine excess, thus it is important to promptly screen patients with unexplained hypertension or paroxysmal symptoms of palpitations, headaches, and diaphoresis with plasma free metanephrines or urinary metanephrines. All patients with PGLs should be offered genetic testing due to the high incidence of genetic mutations.",
+          "has_abstract": true,
+          "publication_date": "2020",
+          "journal": "AACE clinical case reports",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32671219/"
+        },
+        {
+          "pmid": "39342969",
+          "doi": "10.1530/EDM-24-0004",
+          "pmcid": "PMC11466265",
+          "title": "First reported case of multiple endocrine neoplasia type 1 in an Australian Aboriginal.",
+          "abstract": "SUMMARY: Multiple endocrine neoplasia type 1 (MEN1) requires a high level of suspicion, and late diagnosis can lead to dire outcomes. Genetic counselling is an important part of management, with a lack of evidence surrounding an optimal approach in Aboriginal Australian populations. Our case surrounds a remote-dwelling 48-year-old Aboriginal Australian female who was reviewed by an inpatient endocrine team in 2020 for persistent hypercalcaemia on a background of a parathyroidectomy in 2011 for primary hyperparathyroidism (PHPT), while she was admitted to a local hospital for acute chronic abdominal pain. Relevant medical history included multiple pulmonary embolisms/deep vein thrombosis, myocardial infarction, atrial fibrillation, chronic thromboembolic pulmonary hypertension, right heart failure, human T-lymphotropic virus 1, recurrent abdominal pain, and gastro-oesophageal reflux disorder. Gastroscopies from 2013 and 2015 demonstrated chronic gastritis with hundreds of gastric polyps. Subsequent laboratory studies, neuroendocrine tumour (NET) screening, and CT imaging demonstrated a recurrence of PHPT and a new diagnosis of Zollinger-Ellison syndrome. A 68-gallium-DOTATATE PET/CT was in keeping with metastatic NET. Pituitary studies were normal. Genetic testing confirmed a rare heterozygous variant of c.207dupC in exon 2 of the MEN1 gene. Treatment was symptom based due to terminal comorbidities. Genetic counselling was attempted; however, cultural and logistical barriers were identified and the family declined further testing. Unfortunately, she died in 2021 from multifactorial respiratory failure. This case highlights the need for better approaches to genetic counselling systems for remote Aboriginal Australians and emphasizes the importance of early recognition and the challenges faced in remote areas in making such rare diagnoses.\n\nLEARNING POINTS: Remote healthcare systems often lack access to adequate specialist care, resulting in delayed diagnosis of rare conditions and leading to morbidity and mortality. Further research and work need to be done to provide culturally appropriate genetic counselling systems in remote Aboriginal Australians. A high index of suspicion is required to diagnose MEN1. Consider MEN1 in any patient diagnosed with primary hyperparathyroidism, with age <40, and/or with the presence of multiglandular disease or with the presence of Zollinger-Ellison syndrome. MEN1 may be under-recognized in Aboriginal Australians.",
+          "has_abstract": true,
+          "publication_date": "2024 Jul 01",
+          "journal": "Endocrinology, diabetes & metabolism case reports",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39342969/"
+        },
+        {
+          "pmid": "33786927",
+          "doi": "10.1002/hed.26695",
+          "pmcid": null,
+          "title": "The value of 68 Gallium-DOTATATE PET/CT in sinonasal neuroendocrine tumor management: A case series.",
+          "abstract": "BACKGROUND: 68 Gallium-DOTATATE (68 Ga-DOTATATE) is a somatostatin analog used as a PET tracer to successfully identify neuroendocrine tumors (NETs). Due to the rarity of sinonasal NETs, there are few recommendations for 68 Ga-DOTATATE imaging in these patients.\n\nMETHODS: We discussed the impact of 68 Ga-DOTATATE imaging on the management of six sinonasal NET cases and reviewed existing literature.\n\nRESULTS: 68 Ga-DOTATATE PET/CT revealed an unknown primary in one case and identified metastatic disease in a primary sinonasal small cell neuroendocrine carcinoma (SNEC) patient missed on conventional imaging. In two esthesioneuroblastoma (ENB) patients, 68 Ga-DOTATATE detected abnormal radiotracer uptake not present on 18F-FDG PET/CT and identified a patient for treatment with 177 Lu-DOTATATE.\n\nCONCLUSIONS: This is the one of the first few reports, and the largest series to our knowledge, demonstrating the utility of 68 Ga-DOTATATE imaging for primary sinonasal SNEC and ENB. Further study is required to determine its role in sinonasal NET management.",
+          "has_abstract": true,
+          "publication_date": "2021 Jun",
+          "journal": "Head & neck",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/33786927/"
+        },
+        {
+          "pmid": "36873236",
+          "doi": "10.1259/bjrcr.20220094",
+          "pmcid": "PMC9976727",
+          "title": "Imaging and treatment with 68Gallium and 177Lutetium-DOTATATE in a rare SSTR2 and ESWR1-CREM fusion positive undifferentiated round cell tumour of the lung.",
+          "abstract": "The authors present a 45-year-old lady with a rare undifferentiated round cell tumour of the lung with a ESWR1-CREM fusion gene that progressed despite multiple lines of therapy. The tumour was Somatostatin Receptors Type 2 (SSTR2) positive and avid on 68Gallium-DOTATATE imaging. This allowed for novel treatment with Peptide Receptor Radionuclide Therapy (PRRT) using 177Lutetium-DOTATATE after all other standard of care options were exhausted.",
+          "has_abstract": true,
+          "publication_date": "2023 Feb",
+          "journal": "BJR case reports",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36873236/"
+        },
+        {
+          "pmid": "36101727",
+          "doi": "10.1259/bjrcr.20210222",
+          "pmcid": "PMC9461727",
+          "title": "Intracranial neuroendocrine tumour simulating meningioma for several years: an overview of diagnosis and treatment.",
+          "abstract": "Metastatic neuroendocrine tumour (NET) to brain has been reported in 1.5-5% of patients with NETs. Differentiation between intracranial NET metastasis and meningiomas can cause a diagnostic dilemma. We present a symptomatic case of a 66-year-old male with a history of left-sided skull base mass. The diagnosis of a meningioma was made based on the MRI findings and clinical presentation. The patient received radiation and the mass remained stable on serial MRI images at follow-up visits. Five years after his initial presentation, the patient's mass showed further growth. He also complained of worsening of his recent diagnosis of irritable bowel syndrome and fluctuations in his blood pressure. Surgical resection was performed, and histopathological features were consistent with moderately differentiated neuroendocrine tumour. Further evaluation with 68 Gallium-DOTATATE positron emission-computed tomography (Ga-68 PET/CT) showed metastatic disease involving the bones, lymph nodes, and liver without convincing evidence of the location of primary malignancy within the bowel loops or the pancreas. The patient was started on combination of capecitabine and temozolomide with partial response and significant improvement of his symptoms. This case highlights the clinical and radiological behaviour of intracranial NET that can mimic the diagnosis of meningioma.",
+          "has_abstract": true,
+          "publication_date": "2022 Sep",
+          "journal": "BJR case reports",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/36101727/"
+        },
+        {
+          "pmid": "26206648",
+          "doi": "10.1016/j.jamcollsurg.2015.04.005",
+          "pmcid": "PMC4515773",
+          "title": "Results of (68)Gallium-DOTATATE PET/CT Scanning in Patients with Multiple Endocrine Neoplasia Type 1.",
+          "abstract": "BACKGROUND: Screening for neuroendocrine tumors (NETs) in patients with multiple endocrine neoplasia type 1 (MEN1) is recommended to detect primary and metastatic tumors, which can result in significant morbidity and mortality. The utility of somatostatin receptor imaging (68)Gallium-DOTATATE PET/CT in patients with MEN1 is not known. The aim of this study was to prospectively determine the accuracy of (68)Gallium-DOTATATE PET/CT vs (111)In- pentetreotide single-photon emission CT (SPECT)/CT and anatomic imaging in patients with MEN1.\n\nSTUDY DESIGN: We performed a prospective study comparing (68)Gallium-DOTATATE PET/CT, (111)In-pentetreotide SPECT/CT, and triphasic CT scan to clinical, biochemical, and pathologic data in 26 patients with MEN1.\n\nRESULTS: (68)Gallium-DOTATATE PET/CT detected 107 lesions; (111)In-pentetreotide SPECT/CT detected 33 lesions; and CT scan detected 48 lesions. Lesions detected on (68)Gallium-DOTATATE PET/CT had high standard uptake value (SUV)(max) (median SUV(max) = 72.8 [range 19 to 191]). In 7 of the 26 patients (27%), (68)Gallium-DOTATATE PET/CT was positive, with a negative (111)In-pentetreotide SPECT/CT, and in 10 patients (38.5%), additional metastases were detected (range 0.3 cm to 1.5 cm). In 8 of the 26 patients (31%), there was a change in management recommendations as a result of the findings on (68)Gallium-DOTATATE PET/CT that were not seen on (111)In-pentetreotide SPECT/CT and CT scan.\n\nCONCLUSIONS: (68)Gallium-DOTATATE PET/CT is more sensitive for detecting NETs than (111)In-pentetreotide SPECT/CT and CT scan in patients with MEN1. This imaging technique should be integrated into radiologic screening and surveillance of patients with MEN1 because it can significantly alter management recommendations.",
+          "has_abstract": true,
+          "publication_date": "2015 Aug",
+          "journal": "Journal of the American College of Surgeons",
+          "publication_types": [
+            "Clinical Trial",
+            "Comparative Study",
+            "Journal Article",
+            "Research Support, N.I.H., Intramural"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/26206648/"
+        },
+        {
+          "pmid": "32228502",
+          "doi": "10.1186/s12885-020-06723-6",
+          "pmcid": "PMC7106707",
+          "title": "The first pancreatic neuroendocrine tumor in Li-Fraumeni syndrome: a case report.",
+          "abstract": "BACKGROUND: Li-Fraumeni syndrome is a cancer predisposition syndrome caused by germline TP53 tumor suppressor gene mutations, with no previous association with pancreatic neuroendocrine tumors (PNETs). Here we present the first case of PNET associated with Li-Fraumeni syndrome.\n\nCASE PRESENTATION: This is a 43-year-old female who underwent laparoscopic distal pancreatectomy at age 39 for a well-differentiated grade 2 cystic PNET. When the patient was 41 years old, her seven-year-old daughter was found to have an astrocytoma and a germline TP53 mutation. While undergoing surveillance with 68Gallium-DOTATATE positron emission tomography/computed tomography for her PNET, the patient was found to have a large choroid plexus papilloma in her right temporal lobe. She underwent genetic counseling and testing that identified a germline pathogenic variant in TP53, leading to the diagnosis of Li-Fraumeni syndrome. Her PNET had a hemizygous pathogenic TP53 mutation with loss of the wild-type alternate allele, consistent with loss of heterozygosity and the two-hit hypothesis. She was enrolled in a Li-Fraumeni syndrome protocol and continues surveillance screening with our service.\n\nCONCLUSIONS: This is the first PNET reported in association with Li-Fraumeni syndrome. Pancreatic cancer risk is elevated in this syndrome, and our case highlights the need for vigilance in screening for pancreatic neoplasms in these patients.",
+          "has_abstract": true,
+          "publication_date": "2020 Mar 30",
+          "journal": "BMC cancer",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32228502/"
+        },
+        {
+          "pmid": "32535614",
+          "doi": "10.12659/AJCR.923356",
+          "pmcid": "PMC7310576",
+          "title": "Changing Insulinoma Management Due to Incidentally Discovered Metastasis: A Case Report.",
+          "abstract": "BACKGROUND Hypoglycemia is rare in individuals without drug-treated diabetes mellitus. In a seemingly well individual, the differential diagnosis of hypoglycemia narrows to 2 major categories: 1) accidental, surreptitious, or intentional hypoglycemia, or 2) endogenous hyperinsulinism (EHH). Insulinomas are the most common cause of EHH. Localization of insulinomas can be challenging, as most tumors are less than 2 cm in size and may be present in any part of the pancreas. In fact, almost 30% of neuroendocrine tumors (NET) cannot be located preoperatively by traditional imaging techniques such as computerized tomography (CT) or magnetic resonance imaging (MRI). CASE REPORT This report describes a case of metastatic insulinoma in a patient with a complex medical history. CT with contrast of the abdomen identified 1 lesion located in the pancreas body. Endoscopic ultrasound (EUS) identified an additional 3 to 4 hypoechoic lesions in the pancreatic neck and body. 68-Gallium Dotatate scanning identified 3 distinct lesions within the pancreas and a right posterior rib sclerotic lesion. CONCLUSIONS Reliance upon traditional imaging techniques (CT/MRI) for tumor localization would not have identified the multifocal pancreatic lesions and the metastatic bone lesion. Accurate identification of multifocal, metastatic insulinomas requires multiple imaging modalities, including first-line non-invasive imaging (CT or MRI) followed by second-line imaging (EUS or nuclear imaging).",
+          "has_abstract": true,
+          "publication_date": "2020 Jun 14",
+          "journal": "The American journal of case reports",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/32535614/"
+        },
+        {
+          "pmid": "30415869",
+          "doi": "10.1016/j.surg.2018.03.030",
+          "pmcid": null,
+          "title": "68Gallium-DOTATATE positron emission tomography-computed tomography (PET CT) changes management in a majority of patients with neuroendocrine tumors.",
+          "abstract": "BACKGROUND: 68Gallium-DOTATATE positron emission tomography-computed tomography (PET CT) has shown superior accuracy in detecting grade 1 and 2 neuroendocrine tumors over previous imaging modalities and was recently included in National Comprehensive Cancer Network guidelines. It remains unclear which patients benefit most from this imaging modality. We therefore reviewed our initial experience with 68Gallium-DOTATATE PET CT to evaluate its usefulness in diagnosing, staging, and surveilling neuroendocrine tumors.\n\nMETHODS: Records of patients who underwent 68Gallium-DOTATATE PET CT from March to December 2017 were prospectively evaluated. The primary endpoint was whether 68Gallium-DOTATATE PET CT changes treatment in patients with neuroendocrine tumors. Descriptive statistics, Fisher exact tests, and nested logistic regressions were conducted.\n\nRESULTS: A total of 50 consecutive patients were included. Of these, 41 patients (82%) had a biopsy-proven neuroendocrine tumor at the time of imaging. The remaining 9 patients (18%) had symptoms or biochemistry suggestive of a neuroendocrine tumor with negative cross-sectional imaging. 68Gallium-DOTATATE PET CT changed management in 33 patients (66%). There were 24 patients with intermodality changes in management and 9 patients with intramodality changes in management. Patients with scans performed for staging had a higher likelihood of a change in management (P = .006).\n\nCONCLUSION: Performing 68Gallium-DOTATATE PET CT should be considered for staging and surveillance of neuroendocrine tumors because it is frequently associated with changes in management.",
+          "has_abstract": true,
+          "publication_date": "2019 Jan",
+          "journal": "Surgery",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30415869/"
+        },
+        {
+          "pmid": "29072093",
+          "doi": "10.2217/fon-2017-0393",
+          "pmcid": "PMC5967363",
+          "title": "The utility of 68Ga-DOTATATE positron-emission tomography/computed tomography in the diagnosis, management, follow-up and prognosis of neuroendocrine tumors.",
+          "abstract": "Neuroendocrine tumors (NETs) are rare neoplasms that emerge mainly from the GI tract, pancreas and respiratory tract. The incidence of NETs has increased more than sixfold in the last decades. NETs typically express somatostatin receptors on their cell surface, which can be targeted by 'cold' somatostatin analogs for therapy or by 'hot' radiolabeled somatostatin analogs for tumor localization and treatment. 68-Gallium-DOTA peptides (DOTATATE, DOTATOC, DOTANOC) positron emission tomography/computed tomography is a highly accurate imaging modality for NETs that has been found to be more sensitive for NET detection than other imaging modalities. In the current review, we will discuss the clinical utility of 68-Gallium-DOTATATE positron emission tomography/computed tomography for the diagnosis and management of patients with NETs.",
+          "has_abstract": true,
+          "publication_date": "2018 Jan",
+          "journal": "Future oncology (London, England)",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/29072093/"
+        },
+        {
+          "pmid": "25493261",
+          "doi": "10.3978/j.issn.2227-684X.2014.10.02",
+          "pmcid": "PMC4244512",
+          "title": "Detection of insulinoma using (68)Gallium-DOTATATE PET/CT: a case report.",
+          "abstract": "Insulinomas are the most common cause of endogenous hyperinsulinemic hypoglycemia in non-diabetic adults. They are most often benign, small and difficult to localize with current imaging techniques. This is of high importance, as complete surgical resection is the only curative treatment. Anatomic imaging, (111)In-pentetreotide scan and (68)Gallium-DOTATATE positron emission tomography/computed tomography (PET/CT) were compared in a patient with insulinoma. (68)Gallium-DOTATATE PET/CT and selective arterial calcium stimulation localized the insulinoma. At surgery, a tumor in the anterior aspect of the pancreatic body was found which confirmed the preoperative localization, and a 2.1 cm tumor was enucleated, World Health Organization (WHO) grade I insulinoma. The patient remains euglycemic and free of symptoms at last follow up. In conclusion, (68)Gallium-DOTATATE PET/CT imaging may be a useful adjunct localizing study for insulinomas. It is a non-invasive preoperative localization study that could guide surgical exploration for successful therapy.",
+          "has_abstract": true,
+          "publication_date": "2014 Nov",
+          "journal": "Gland surgery",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/25493261/"
+        },
+        {
+          "pmid": "40416485",
+          "doi": "10.15605/jafes.040.01.16",
+          "pmcid": "PMC12097967",
+          "title": "Bilateral Pheochromocytoma with a Novel Pathogenic Variant in the MAX gene: A Case Report.",
+          "abstract": "Pheochromocytomas and paragangliomas syndrome are grouped into three specific disease clusters based on their underlying genetic alterations. Pathogenic variants affecting the myelocytomatosis-associated factor X (MAX) gene predispose pheochromocytomas and paragangliomas syndrome to occur at younger ages, with more than half having bilateral pheochromocytomas. We report a case of bilateral pheochromocytomas with a novel pathogenic variant identified in the MAX gene (c.234_235dup). This young male was found to have a huge left suprarenal mass after he presented with severe hypertension and myocardial infarction. His endocrine workup confirmed a diagnosis of pheochromocytoma as evidenced by elevated levels of normetanephrine, metanephrine, and 3-methoxytyramine in the urine. CT of the adrenal glands revealed bilateral adrenal masses; the widest diameter for the left adrenal mass was almost 8 cm whereas for the right one was 2 cm. 68Gallium-DOTATATE functional imaging showed significant uptake in the left adrenal mass, but indeterminate on the right, and no significant uptake was seen elsewhere to suggest metastatic lesions. He did not have syndromic features associated with multiple endocrine neoplasia, neurofibromatosis or von Hippel Lindau disease. The collective findings raised the clinical dilemma of whether unilateral or bilateral adrenalectomy should be pursued. The detection of pathogenic MAX gene was therefore crucial in guiding personalized treatment strategy. Following the bilateral adrenalectomy, his hypertension was cured. Annual biochemical screening and 2-yearly MRI imaging to look for recurrence of pheochromocytomas were planned according to international consensus.",
+          "has_abstract": true,
+          "publication_date": "2025 May",
+          "journal": "Journal of the ASEAN Federation of Endocrine Societies",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40416485/"
+        },
+        {
+          "pmid": "42375237",
+          "doi": "10.1080/01658107.2026.2639108",
+          "pmcid": "PMC13313225",
+          "title": "Role of DOTATATE PET Imaging in Meningiomas with Neuro-Ophthalmic Implications.",
+          "abstract": "Meningiomas are the most frequent primary intracranial tumors. Neuroimaging remains a pillar for the diagnosis and the clinical decisions that follow. Magnetic Resonance Imaging (MRI) has been the gold standard tool for evaluating meningiomas, alongside CT scans. However, many obstacles persist, hence the need for new technologies providing functional and molecular information on these tumors. This literature review aims to evaluate the role of 68Gallium DOTATATE PET scan in the diagnosis and management of meningiomas, specifically optic nerve sheath meningiomas (ONSM). Studies on this imaging technique found that the 68Ga-DOTATATE PET scan was more efficient than MRI in differentiating meningiomas from normal tissues, with a sensitivity of 90.1% compared to 79%. The scan was superior in distinguishing scar tissues from tumoral tissues and could detect a disease recurrence with a better sensitivity than the MRI. The addition of 68Ga-DOTATATE to the clinical management of meningiomas with neuro-ophthalmic implications turned out to be beneficial for the diagnosis, surgical planning, post-surgical radiation, and surveillance. This technology could allow to overcome certain limitations found with MRIs and CT scans, such as delineating tumor spread in anatomically challenging areas as well as attributing smaller and more precise radiation volumes.",
+          "has_abstract": true,
+          "publication_date": "2026",
+          "journal": "Neuro-ophthalmology (Aeolus Press)",
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42375237/"
+        },
+        {
+          "pmid": "31967062",
+          "doi": "10.4158/ACCR-2019-0251",
+          "pmcid": "PMC6876950",
+          "title": "A RETROPERITONEAL SEMINOMA WITH ENTRAPPED NERVE GANGLION MASQUERADING AS A PARAGANGLIOMA.",
+          "abstract": "OBJECTIVE: The differential diagnosis of retroperito-neal tumors includes lymphoid, germ cell, and neurogenic tumors such as paraganglioma. Paragangliomas are rare neuroendocrine tumors of the autonomic nervous system, which may secrete catecholamines and their metabolites. Clinical features include sustained or paroxysmal hypertension, headaches, sweating, and palpitations. Here we present an unusual case of a retroperitoneal tumor entrapping a sympathetic nerve ganglion and mimicking paraganglioma.\n\nMETHODS: A 57-year-old man with a history of controlled hypertension presented with paroxysms of tachycardia, flushing, high blood pressure, and headache. Ambulatory blood pressure monitoring showed uncontrolled labile hypertension with a normal nocturnal dip. Abdominal computed tomography (CT) demonstrated a 6.1 cm mass in the right retroperitoneum with adjacent lymphadenopathy. Paraganglioma was suspected and 24-hour urine demonstrated elevated normetanephrines (575 mcg/24 hours; normal, 5 to 290 mcg/24 hours) and vanillylmandelic acid (8.3 mg/24 hours; normal, 0.5 to 6.6 mg/24 hours). 68-Gallium DOTATATE positron emission tomography/CT showed weak uptake in the retroperitoneal mass and no other mass lesions.\n\nRESULTS: Following preparation with alpha-adrenergic blockers, surgical excision was performed with diagnostic and curative intent. Postoperatively, hypertension and paroxysmal symptoms resolved completely. The histopathology report described seminoma with an entrapped large ganglion within the tumor.\n\nCONCLUSION: We describe a retroperitoneal seminoma with an entrapped ganglion causing hypertension and paroxysmal symptoms, with laboratory and imaging features compatible with paraganglioma. Awareness of the rare possibility of mechanical pressure on a ganglion, within the differential diagnosis of retroperitoneal mass and sympathetic symptoms may aid in clinical decision making in atypical cases.",
+          "has_abstract": true,
+          "publication_date": "2019",
+          "journal": "AACE clinical case reports",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31967062/"
+        },
+        {
+          "pmid": "28044110",
+          "doi": "10.1155/2016/6308058",
+          "pmcid": "PMC5156792",
+          "title": "Unusual Cushing's Syndrome and Hypercalcitoninaemia due to a Small Cell Prostate Carcinoma.",
+          "abstract": "A 75-year-old man was hospitalized because of severe hypokalaemia due to ACTH dependent Cushing's syndrome. Total body computed tomography (TBCT) and 68 Gallium DOTATATE PET/CT localized a voluminous prostate tumour. A subsequent transurethral prostate biopsy documented a small cell carcinoma positive for ACTH and calcitonin and negative for prostatic specific antigen (PSA) at immunocytochemical study; serum prostatic specific antigen (PSA) was normal. Despite medical treatments, Cushing's syndrome was not controlled and the patient's clinical condition progressively worsened. Surgical resection was excluded; the patient underwent a cycle of chemotherapy followed by febrile neutropenia and fatal intestinal perforation. This case report describes a rare case of Cushing's syndrome and hypercalcitoninaemia due to a small cell carcinoma of the prostate, a rare tumour with very few therapeutic options and negative prognosis.",
+          "has_abstract": true,
+          "publication_date": "2016",
+          "journal": "Case reports in endocrinology",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/28044110/"
+        },
+        {
+          "pmid": "33442175",
+          "doi": "10.15605/jafes.035.01.16",
+          "pmcid": "PMC7784227",
+          "title": "A Case of Appendiceal Goblet Cell Carcinoid Tumor: Getting it right under the Microscope.",
+          "abstract": "Goblet cell carcinoid (GCC) is a rare neoplasm of the vermiform appendix and can be mistaken as a typical neuroendocrine tumour (TNET). The natural history of this disease is more aggressive compared to TNETs and requires a more aggressive approach. We report a case of a 37-year-old male who was initially diagnosed with TNET, but subsequently revised as Tang's A GCC. He underwent appendectomy and right hemicolectomy. Aside from a persistently elevated carcinoembyrogenic antigen (CEA) result, his 18F-fluorodeoxyglucose (FDG) PET/CT and a 68-Gallium DOTATATE PET/CT scan showed no FDG or DOTATATE avid lesions.",
+          "has_abstract": true,
+          "publication_date": "2020",
+          "journal": "Journal of the ASEAN Federation of Endocrine Societies",
+          "publication_types": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/33442175/"
+        },
+        {
+          "pmid": "25291050",
+          "doi": "10.1210/jc.2014-2945",
+          "pmcid": "PMC4283025",
+          "title": "Ectopic adrenocorticotropic hormone and corticotropin-releasing hormone co-secreting tumors in children and adolescents causing cushing syndrome: a diagnostic dilemma and how to solve it.",
+          "abstract": "CONTEXT: Ectopic ACTH/CRH syndrome is a rare cause of Cushing syndrome (CS), especially in children. The localization, work-up, and management of ACTH/CRH-secreting tumors are discussed.\n\nSETTING: A retrospective study was conducted of patients under 21 years of age evaluated at the National Institutes of Health (NIH) for CS and diagnosed with ectopic ACTH/CRH-secreting tumors during the period 2009-2014.\n\nPATIENTS: Seven patients with ectopic ACTH/CRH CS are included in this study with a median age 13.6 years (range 1-21), and 3 are female.\n\nMEASUREMENTS: Clinical, biochemical, radiological features, treatment, and histological findings are described.\n\nRESULTS: Seven patients were found to have ACTH/CRH-secreting tumors, all with neuroendocrine features. The site of the primary lesion varied: pancreas (3), thymus (2), liver (1), right lower pulmonary lobe (1). PATIENTS underwent biochemical evaluation for CS, including diurnal serum cortisol and ACTH levels, urinary free cortisol levels (UFC), and CRH stimulation tests. All patients underwent radiological investigations including MRI, CT, and PET scan; imaging with octreotide and 68 gallium DOTATATE scans were performed in individual cases. Five patients underwent inferior petrosal sinus sampling; 4 patients had sampling for ACTH and CRH levels from additional sites. Three patients underwent trans-sphenoidal surgery (TSS), and 3 patients required bilateral adrenalectomy. Three patients (43%) died due to metastatic disease, demonstrating the high mortality rate. One of the unique findings in these seven patients is that in each case, their neuroendocrine tumors were ultimately proven to be co-secreting ACTH and CRH. This explains the enigmatic presentation, in which 3 patients initially thought to have Cushing's disease (CD) with corresponding pituitary hyperplasia underwent TSS prior to the correct localization of the causative tumor.\n\nCONCLUSIONS: Ectopic ACTH/CRH co-secreting tumors are extremely rare in children and adolescents. The diagnosis of this condition is frequently missed and is sometimes confused with CD due to the effect of CRH on the pituitary.",
+          "has_abstract": true,
+          "publication_date": "2015 Jan",
+          "journal": "The Journal of clinical endocrinology and metabolism",
+          "publication_types": [
+            "Journal Article",
+            "Research Support, N.I.H., Intramural"
+          ],
+          "source": "PubMed",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/25291050/"
+        }
+      ],
+      "error": null
+    },
+    "europepmc": {
+      "source": "Europe PMC",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T07:55:51.869430+00:00",
+      "data": [
+        {
+          "article_id": "38638140",
+          "pmid": "38638140",
+          "pmcid": "PMC11024421",
+          "doi": "10.3389/fsurg.2024.1323468",
+          "title": "Two synchronous primary mesenteric neuroendocrine tumors in a patient: a case report.",
+          "abstract": "Primary mesenteric neuroendocrine tumors represent a rare clinical entity, challenging to manage, while a combination of imaging is demanded in order to differentiate it from metastatic disease, and set the diagnosis. If the tumor is resectable, surgery is the fundament of the therapeutic approach. The appearance of a second primary mesenteric tumor suggests an unacquainted scenario. The current article presents a case of a 40-year-old woman, who underwent laparoscopic excision of a mesenteric tumor located close to the left pararenal space. Pathology with immunohistochemistry examination reported neuroendocrine tumor grade 2. No further treatment was necessary. Seven months later, 68-Gallium DOTATATE detected another primary neuroendocrine tumor located at the right retroperitoneal space without other lesions. The second tumor was also resected laparoscopically, and the pathology confirmed the diagnosis of another neuroendocrine tumor G2. The postoperative course was uneventful, and six months later the patient is disease-free. The adequacy of 68-Gallium DOTATATE for the preoperative diagnosis of primary mesenteric tumors, the role of the laparoscopic approach, and the extent of lymph node resection are matters addressed in this article.",
+          "journal": null,
+          "publication_date": "2024-04-04",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/38638140"
+        },
+        {
+          "article_id": "32473071",
+          "pmid": "32473071",
+          "pmcid": null,
+          "doi": "10.1111/ans.16015",
+          "title": "Jumping the gun: traumatic splenosis mimicking 68-gallium-dotatate avid neuroendocrine tumour.",
+          "abstract": null,
+          "journal": null,
+          "publication_date": "2020-05-30",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/32473071"
+        },
+        {
+          "article_id": "30112163",
+          "pmid": "30112163",
+          "pmcid": "PMC6085594",
+          "doi": "10.2217/ije-2017-0005",
+          "title": "68-Gallium DOTATATE scanning in symptomatic patients with negative anatomic imaging but suspected neuroendocrine tumor.",
+          "abstract": "<h4>Aim</h4>The study's aim was to determine the utility of 68-Gallium DOTATATE positron emission tomography (PET)-CT scanning in patients with carcinoid-like symptoms and negative anatomical imaging.<h4>Methods</h4>Retrospective analysis of 22 of 196 patients with carcinoid-like symptoms and no evidence of primary neuroendocrine tumor (NET) based on anatomical imaging and endoscopy who underwent 68-Gallium DOTATATE PET-CT as part of a prospective clinical trial.<h4>Results</h4>Of the biochemically positive patients (n = 11), 18% (n = 2) had additional evidence of NETs based on 68-Gallium DOTATATE PET-CT. Of the patients identified by 68-Gallium DOTATATE PET-CT, 50% (n = 1) had a treatment change and 100% showed symptom improvement. Of the biochemically negative patients (n = 11), 68-Gallium DOTATATE PET-CT identified NETs in 64% (n = 7). Change in management occurred in 71% patients, and 57% of patients showed symptom improvement.<h4>Conclusion</h4>68-Gallium DOTATATE PET-CT imaging is useful in detecting NETs in symptomatic patients with negative anatomical imaging and changes the treatments in these patients.",
+          "journal": null,
+          "publication_date": "2018-02-02",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/30112163"
+        },
+        {
+          "article_id": "39342969",
+          "pmid": "39342969",
+          "pmcid": "PMC11466265",
+          "doi": "10.1530/edm-24-0004",
+          "title": "First reported case of multiple endocrine neoplasia type 1 in an Australian Aboriginal.",
+          "abstract": "<h4>Summary</h4>Multiple endocrine neoplasia type 1 (MEN1) requires a high level of suspicion, and late diagnosis can lead to dire outcomes. Genetic counselling is an important part of management, with a lack of evidence surrounding an optimal approach in Aboriginal Australian populations. Our case surrounds a remote-dwelling 48-year-old Aboriginal Australian female who was reviewed by an inpatient endocrine team in 2020 for persistent hypercalcaemia on a background of a parathyroidectomy in 2011 for primary hyperparathyroidism (PHPT), while she was admitted to a local hospital for acute chronic abdominal pain. Relevant medical history included multiple pulmonary embolisms/deep vein thrombosis, myocardial infarction, atrial fibrillation, chronic thromboembolic pulmonary hypertension, right heart failure, human T-lymphotropic virus 1, recurrent abdominal pain, and gastro-oesophageal reflux disorder. Gastroscopies from 2013 and 2015 demonstrated chronic gastritis with hundreds of gastric polyps. Subsequent laboratory studies, neuroendocrine tumour (NET) screening, and CT imaging demonstrated a recurrence of PHPT and a new diagnosis of Zollinger-Ellison syndrome. A 68-gallium-DOTATATE PET/CT was in keeping with metastatic NET. Pituitary studies were normal. Genetic testing confirmed a rare heterozygous variant of c.207dupC in exon 2 of the MEN1 gene. Treatment was symptom based due to terminal comorbidities. Genetic counselling was attempted; however, cultural and logistical barriers were identified and the family declined further testing. Unfortunately, she died in 2021 from multifactorial respiratory failure. This case highlights the need for better approaches to genetic counselling systems for remote Aboriginal Australians and emphasizes the importance of early recognition and the challenges faced in remote areas in making such rare diagnoses.<h4>Learning points</h4>Remote healthcare systems often lack access to adequate specialist care, resulting in delayed diagnosis of rare conditions and leading to morbidity and mortality. Further research and work need to be done to provide culturally appropriate genetic counselling systems in remote Aboriginal Australians. A high index of suspicion is required to diagnose MEN1. Consider MEN1 in any patient diagnosed with primary hyperparathyroidism, with age <40, and/or with the presence of multiglandular disease or with the presence of Zollinger-Ellison syndrome. MEN1 may be under-recognized in Aboriginal Australians.",
+          "journal": null,
+          "publication_date": "2024-07-01",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/39342969"
+        },
+        {
+          "article_id": "33442175",
+          "pmid": "33442175",
+          "pmcid": "PMC7784227",
+          "doi": "10.15605/jafes.035.01.16",
+          "title": "A Case of Appendiceal Goblet Cell Carcinoid Tumor: Getting it right under the Microscope.",
+          "abstract": "Goblet cell carcinoid (GCC) is a rare neoplasm of the vermiform appendix and can be mistaken as a typical neuroendocrine tumour (TNET). The natural history of this disease is more aggressive compared to TNETs and requires a more aggressive approach. We report a case of a 37-year-old male who was initially diagnosed with TNET, but subsequently revised as Tang's A GCC. He underwent appendectomy and right hemicolectomy. Aside from a persistently elevated carcinoembyrogenic antigen (CEA) result, his <sup>18</sup>F-fluorodeoxyglucose (FDG) PET/CT and a 68-Gallium DOTATATE PET/CT scan showed no FDG or DOTATATE avid lesions.",
+          "journal": null,
+          "publication_date": "2020-04-19",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/33442175"
+        },
+        {
+          "article_id": "26206648",
+          "pmid": "26206648",
+          "pmcid": "PMC4515773",
+          "doi": "10.1016/j.jamcollsurg.2015.04.005",
+          "title": "Results of (68)Gallium-DOTATATE PET/CT Scanning in Patients with Multiple Endocrine Neoplasia Type 1.",
+          "abstract": "<h4>Background</h4>Screening for neuroendocrine tumors (NETs) in patients with multiple endocrine neoplasia type 1 (MEN1) is recommended to detect primary and metastatic tumors, which can result in significant morbidity and mortality. The utility of somatostatin receptor imaging (68)Gallium-DOTATATE PET/CT in patients with MEN1 is not known. The aim of this study was to prospectively determine the accuracy of (68)Gallium-DOTATATE PET/CT vs (111)In- pentetreotide single-photon emission CT (SPECT)/CT and anatomic imaging in patients with MEN1.<h4>Study design</h4>We performed a prospective study comparing (68)Gallium-DOTATATE PET/CT, (111)In-pentetreotide SPECT/CT, and triphasic CT scan to clinical, biochemical, and pathologic data in 26 patients with MEN1.<h4>Results</h4>(68)Gallium-DOTATATE PET/CT detected 107 lesions; (111)In-pentetreotide SPECT/CT detected 33 lesions; and CT scan detected 48 lesions. Lesions detected on (68)Gallium-DOTATATE PET/CT had high standard uptake value (SUV)(max) (median SUV(max) = 72.8 [range 19 to 191]). In 7 of the 26 patients (27%), (68)Gallium-DOTATATE PET/CT was positive, with a negative (111)In-pentetreotide SPECT/CT, and in 10 patients (38.5%), additional metastases were detected (range 0.3 cm to 1.5 cm). In 8 of the 26 patients (31%), there was a change in management recommendations as a result of the findings on (68)Gallium-DOTATATE PET/CT that were not seen on (111)In-pentetreotide SPECT/CT and CT scan.<h4>Conclusions</h4>(68)Gallium-DOTATATE PET/CT is more sensitive for detecting NETs than (111)In-pentetreotide SPECT/CT and CT scan in patients with MEN1. This imaging technique should be integrated into radiologic screening and surveillance of patients with MEN1 because it can significantly alter management recommendations.",
+          "journal": null,
+          "publication_date": "2015-04-20",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/26206648"
+        },
+        {
+          "article_id": "36101727",
+          "pmid": "36101727",
+          "pmcid": "PMC9461727",
+          "doi": "10.1259/bjrcr.20210222",
+          "title": "Intracranial neuroendocrine tumour simulating meningioma for several years: an overview of diagnosis and treatment.",
+          "abstract": "Metastatic neuroendocrine tumour (NET) to brain has been reported in 1.5-5% of patients with NETs. Differentiation between intracranial NET metastasis and meningiomas can cause a diagnostic dilemma. We present a symptomatic case of a 66-year-old male with a history of left-sided skull base mass. The diagnosis of a meningioma was made based on the MRI findings and clinical presentation. The patient received radiation and the mass remained stable on serial MRI images at follow-up visits. Five years after his initial presentation, the patient's mass showed further growth. He also complained of worsening of his recent diagnosis of irritable bowel syndrome and fluctuations in his blood pressure. Surgical resection was performed, and histopathological features were consistent with moderately differentiated neuroendocrine tumour. Further evaluation with 68 Gallium-DOTATATE positron emission-computed tomography (Ga-68 PET/CT) showed metastatic disease involving the bones, lymph nodes, and liver without convincing evidence of the location of primary malignancy within the bowel loops or the pancreas. The patient was started on combination of capecitabine and temozolomide with partial response and significant improvement of his symptoms. This case highlights the clinical and radiological behaviour of intracranial NET that can mimic the diagnosis of meningioma.",
+          "journal": null,
+          "publication_date": "2022-01-27",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/36101727"
+        },
+        {
+          "article_id": "32671219",
+          "pmid": "32671219",
+          "pmcid": "PMC7357609",
+          "doi": "10.4158/accr-2019-0437",
+          "title": "A SERIES OF TWO PATIENTS WITH CARDIAC PARAGANGLIOMAS.",
+          "abstract": "<h4>Objective</h4>The objective of this report is to present 2 cases of cardiac paragangliomas (PGLs), and to outline the presentation, management, and associated genetic mutations.<h4>Methods</h4>Case 1, a 38-year-old female, presented with a 12-month history of paroxysmal palpitations, headaches, and weight loss. Her investigations included plasma free metanephrines and urinary metanephrines, 68-gallium DOTATATE positron emission tomography/computed tomography, and cardiac imaging. Case 2, a 28-year-old male, presented with a hypertensive crisis and abdominal pain on a background of hypertension. Given his abdominal pain, he was investigated with an abdominal computed tomography (CT) scan, followed by plasma free meta-nephrines and urinary metanephrines, echocardiogram, and 123-iodine meta-iodobenzylguanidine single-photon emission CT.<h4>Results</h4>Case 1 had an elevated plasma normetadrenaline of 6,750 pmol/L (reference range is <900 pmol/L) and 3-methoxytyramine of 1,845 pmol/L (reference range is <110 pmol/L). 68-gallium DOTATATE positron emission tomography/computed tomography showed an avid cardiac lesion. The lesion was resected, and histopathology confirmed PGL. Genetic studies revealed an <i>SDHC</i> gene mutation. For case 2, abdominal CT revealed a para-spinal mass. Workup for this lesion revealed elevated normetadrenaline of 56,000 pmol/L (reference range is <900 pmol/L). An echocardiogram, arranged for investigation of hypertension, showed an additional cardiac mass. A 123-iodine meta-iodobenzylguanidine single-photon emission CT scan confirmed that both masses were functioning. The lesions were successfully excised. He was found to have an <i>SDHB</i> gene mutation.<h4>Conclusion</h4>Both patients had long-standing symptoms secondary to catecholamine excess, thus it is important to promptly screen patients with unexplained hypertension or paroxysmal symptoms of palpitations, headaches, and diaphoresis with plasma free metanephrines or urinary metanephrines. All patients with PGLs should be offered genetic testing due to the high incidence of genetic mutations.",
+          "journal": null,
+          "publication_date": "2020-07-10",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/32671219"
+        },
+        {
+          "article_id": "25493261",
+          "pmid": "25493261",
+          "pmcid": "PMC4244512",
+          "doi": "10.3978/j.issn.2227-684x.2014.10.02",
+          "title": "Detection of insulinoma using (68)Gallium-DOTATATE PET/CT: a case report.",
+          "abstract": "Insulinomas are the most common cause of endogenous hyperinsulinemic hypoglycemia in non-diabetic adults. They are most often benign, small and difficult to localize with current imaging techniques. This is of high importance, as complete surgical resection is the only curative treatment. Anatomic imaging, (111)In-pentetreotide scan and (68)Gallium-DOTATATE positron emission tomography/computed tomography (PET/CT) were compared in a patient with insulinoma. (68)Gallium-DOTATATE PET/CT and selective arterial calcium stimulation localized the insulinoma. At surgery, a tumor in the anterior aspect of the pancreatic body was found which confirmed the preoperative localization, and a 2.1 cm tumor was enucleated, World Health Organization (WHO) grade I insulinoma. The patient remains euglycemic and free of symptoms at last follow up. In conclusion, (68)Gallium-DOTATATE PET/CT imaging may be a useful adjunct localizing study for insulinomas. It is a non-invasive preoperative localization study that could guide surgical exploration for successful therapy.",
+          "journal": null,
+          "publication_date": "2014-11-01",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/25493261"
+        },
+        {
+          "article_id": "32535614",
+          "pmid": "32535614",
+          "pmcid": "PMC7310576",
+          "doi": "10.12659/ajcr.923356",
+          "title": "Changing Insulinoma Management Due to Incidentally Discovered Metastasis: A Case Report.",
+          "abstract": "BACKGROUND Hypoglycemia is rare in individuals without drug-treated diabetes mellitus. In a seemingly well individual, the differential diagnosis of hypoglycemia narrows to 2 major categories: 1) accidental, surreptitious, or intentional hypoglycemia, or 2) endogenous hyperinsulinism (EHH). Insulinomas are the most common cause of EHH. Localization of insulinomas can be challenging, as most tumors are less than 2 cm in size and may be present in any part of the pancreas. In fact, almost 30% of neuroendocrine tumors (NET) cannot be located preoperatively by traditional imaging techniques such as computerized tomography (CT) or magnetic resonance imaging (MRI). CASE REPORT This report describes a case of metastatic insulinoma in a patient with a complex medical history. CT with contrast of the abdomen identified 1 lesion located in the pancreas body. Endoscopic ultrasound (EUS) identified an additional 3 to 4 hypoechoic lesions in the pancreatic neck and body. 68-Gallium Dotatate scanning identified 3 distinct lesions within the pancreas and a right posterior rib sclerotic lesion. CONCLUSIONS Reliance upon traditional imaging techniques (CT/MRI) for tumor localization would not have identified the multifocal pancreatic lesions and the metastatic bone lesion. Accurate identification of multifocal, metastatic insulinomas requires multiple imaging modalities, including first-line non-invasive imaging (CT or MRI) followed by second-line imaging (EUS or nuclear imaging).",
+          "journal": null,
+          "publication_date": "2020-06-14",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/32535614"
+        },
+        {
+          "article_id": "29072093",
+          "pmid": "29072093",
+          "pmcid": "PMC5967363",
+          "doi": "10.2217/fon-2017-0393",
+          "title": "The utility of &lt;sup&gt;68&lt;/sup&gt;Ga-DOTATATE positron-emission tomography/computed tomography in the diagnosis, management, follow-up and prognosis of neuroendocrine tumors.",
+          "abstract": "Neuroendocrine tumors (NETs) are rare neoplasms that emerge mainly from the GI tract, pancreas and respiratory tract. The incidence of NETs has increased more than sixfold in the last decades. NETs typically express somatostatin receptors on their cell surface, which can be targeted by 'cold' somatostatin analogs for therapy or by 'hot' radiolabeled somatostatin analogs for tumor localization and treatment. 68-Gallium-DOTA peptides (DOTATATE, DOTATOC, DOTANOC) positron emission tomography/computed tomography is a highly accurate imaging modality for NETs that has been found to be more sensitive for NET detection than other imaging modalities. In the current review, we will discuss the clinical utility of 68-Gallium-DOTATATE positron emission tomography/computed tomography for the diagnosis and management of patients with NETs.",
+          "journal": null,
+          "publication_date": "2017-10-26",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/29072093"
+        },
+        {
+          "article_id": "28044110",
+          "pmid": "28044110",
+          "pmcid": "PMC5156792",
+          "doi": "10.1155/2016/6308058",
+          "title": "Unusual Cushing's Syndrome and Hypercalcitoninaemia due to a Small Cell Prostate Carcinoma.",
+          "abstract": "A 75-year-old man was hospitalized because of severe hypokalaemia due to ACTH dependent Cushing's syndrome. Total body computed tomography (TBCT) and 68 Gallium DOTATATE PET/CT localized a voluminous prostate tumour. A subsequent transurethral prostate biopsy documented a small cell carcinoma positive for ACTH and calcitonin and negative for prostatic specific antigen (PSA) at immunocytochemical study; serum prostatic specific antigen (PSA) was normal. Despite medical treatments, Cushing's syndrome was not controlled and the patient's clinical condition progressively worsened. Surgical resection was excluded; the patient underwent a cycle of chemotherapy followed by febrile neutropenia and fatal intestinal perforation. This case report describes a rare case of Cushing's syndrome and hypercalcitoninaemia due to a small cell carcinoma of the prostate, a rare tumour with very few therapeutic options and negative prognosis.",
+          "journal": null,
+          "publication_date": "2016-12-01",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/28044110"
+        },
+        {
+          "article_id": "31967062",
+          "pmid": "31967062",
+          "pmcid": "PMC6876950",
+          "doi": "10.4158/accr-2019-0251",
+          "title": "A RETROPERITONEAL SEMINOMA WITH ENTRAPPED NERVE GANGLION MASQUERADING AS A PARAGANGLIOMA.",
+          "abstract": "<h4>Objective</h4>The differential diagnosis of retroperito-neal tumors includes lymphoid, germ cell, and neurogenic tumors such as paraganglioma. Paragangliomas are rare neuroendocrine tumors of the autonomic nervous system, which may secrete catecholamines and their metabolites. Clinical features include sustained or paroxysmal hypertension, headaches, sweating, and palpitations. Here we present an unusual case of a retroperitoneal tumor entrapping a sympathetic nerve ganglion and mimicking paraganglioma.<h4>Methods</h4>A 57-year-old man with a history of controlled hypertension presented with paroxysms of tachycardia, flushing, high blood pressure, and headache. Ambulatory blood pressure monitoring showed uncontrolled labile hypertension with a normal nocturnal dip. Abdominal computed tomography (CT) demonstrated a 6.1 cm mass in the right retroperitoneum with adjacent lymphadenopathy. Paraganglioma was suspected and 24-hour urine demonstrated elevated normetanephrines (575 mcg/24 hours; normal, 5 to 290 mcg/24 hours) and vanillylmandelic acid (8.3 mg/24 hours; normal, 0.5 to 6.6 mg/24 hours). 68-Gallium DOTATATE positron emission tomography/CT showed weak uptake in the retroperitoneal mass and no other mass lesions.<h4>Results</h4>Following preparation with alpha-adrenergic blockers, surgical excision was performed with diagnostic and curative intent. Postoperatively, hypertension and paroxysmal symptoms resolved completely. The histopathology report described seminoma with an entrapped large ganglion within the tumor.<h4>Conclusion</h4>We describe a retroperitoneal seminoma with an entrapped ganglion causing hypertension and paroxysmal symptoms, with laboratory and imaging features compatible with paraganglioma. Awareness of the rare possibility of mechanical pressure on a ganglion, within the differential diagnosis of retroperitoneal mass and sympathetic symptoms may aid in clinical decision making in atypical cases.",
+          "journal": null,
+          "publication_date": "2019-06-26",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/31967062"
+        },
+        {
+          "article_id": "25291050",
+          "pmid": "25291050",
+          "pmcid": "PMC4283025",
+          "doi": "10.1210/jc.2014-2945",
+          "title": "Ectopic adrenocorticotropic hormone and corticotropin-releasing hormone co-secreting tumors in children and adolescents causing cushing syndrome: a diagnostic dilemma and how to solve it.",
+          "abstract": "<h4>Context</h4>Ectopic ACTH/CRH syndrome is a rare cause of Cushing syndrome (CS), especially in children. The localization, work-up, and management of ACTH/CRH-secreting tumors are discussed.<h4>Setting</h4>A retrospective study was conducted of patients under 21 years of age evaluated at the National Institutes of Health (NIH) for CS and diagnosed with ectopic ACTH/CRH-secreting tumors during the period 2009-2014.<h4>Patients</h4>Seven patients with ectopic ACTH/CRH CS are included in this study with a median age 13.6 years (range 1-21), and 3 are female.<h4>Measurements</h4>Clinical, biochemical, radiological features, treatment, and histological findings are described.<h4>Results</h4>Seven patients were found to have ACTH/CRH-secreting tumors, all with neuroendocrine features. The site of the primary lesion varied: pancreas (3), thymus (2), liver (1), right lower pulmonary lobe (1). PATIENTS underwent biochemical evaluation for CS, including diurnal serum cortisol and ACTH levels, urinary free cortisol levels (UFC), and CRH stimulation tests. All patients underwent radiological investigations including MRI, CT, and PET scan; imaging with octreotide and 68 gallium DOTATATE scans were performed in individual cases. Five patients underwent inferior petrosal sinus sampling; 4 patients had sampling for ACTH and CRH levels from additional sites. Three patients underwent trans-sphenoidal surgery (TSS), and 3 patients required bilateral adrenalectomy. Three patients (43%) died due to metastatic disease, demonstrating the high mortality rate. One of the unique findings in these seven patients is that in each case, their neuroendocrine tumors were ultimately proven to be co-secreting ACTH and CRH. This explains the enigmatic presentation, in which 3 patients initially thought to have Cushing's disease (CD) with corresponding pituitary hyperplasia underwent TSS prior to the correct localization of the causative tumor.<h4>Conclusions</h4>Ectopic ACTH/CRH co-secreting tumors are extremely rare in children and adolescents. The diagnosis of this condition is frequently missed and is sometimes confused with CD due to the effect of CRH on the pituitary.",
+          "journal": null,
+          "publication_date": "2015-01-01",
+          "source": "Europe PMC",
+          "source_url": "https://europepmc.org/article/MED/25291050"
+        }
+      ],
+      "error": null
+    }
+  },
+  "publications": [
+    {
+      "pmid": "32912771",
+      "doi": "10.1016/j.dld.2020.08.031",
+      "pmcid": null,
+      "title": "Update on gastroenteropancreatic neuroendocrine tumors.",
+      "abstract": "The incidence gastroenteropancreatic neuroendocrine neoplasms (GEP-NENs) has dramatically risen over the last three decades, probably due to the increased detection of asymptomatic lesions. The diagnostic work-up for patients with suspected GEP-NENs is based on conventional imaging, endoscopy, pathology, and functional imaging, including 68Gallium-DOTATATE PET and 18F-FDG PET. The choice of the best treatment strategy should be based on the evaluation of tumor-related features and patient's characteristics. A conservative management, consisting of active surveillance or endoscopic resection, has been advocated for patients with small, incidentally discovered, nonfunctioning tumors without features of aggressiveness. On the other hand, surgery with lymphadenectomy, also with a minimally invasive approach, represents the gold standard for the curative treatment of localized disease. Moreover, surgical resection plays an important role also in the context of a multimodal treatment strategy for patients with advanced GEP-NENs. Finally, a wide range of medical therapies, comprising somatostatin analogues, peptide receptor radionuclide therapy, target therapies and several chemotherapy regimens, can be offered to patients with advanced GEP-NENs not amenable of surgical resection, according to the biological and molecular features of their disease.",
+      "has_abstract": true,
+      "publication_date": "2021 Feb",
+      "journal": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32912771/"
+    },
+    {
+      "pmid": "33968277",
+      "doi": "10.1007/s13139-021-00682-x",
+      "pmcid": "PMC8053631",
+      "title": "False-Positive Gallium-68 DOTATATE PET/CT in Vertebral Hemangioma.",
+      "abstract": "A healthy 52-year-old man started to have few minutes spells of palpitation, tachycardia, hot flashes, and chest tightness. He had a lab work-up for carcinoid, including 5-hydroxyindoleacetic acid (5-HIAA), which was negative. Months later, his symptoms became worse which warranted further investigation to exclude carcinoid disease. Gallium-68 DOTATATE positron emission tomography combined with computed tomography (PET/CT) scanning was performed to assess the patient for carcinoid tumor. It showed foci of radiotracer avidity in the thoracic and lumber spine. Magnetic resonance imaging (MRI) for the vertebral lesions showed atypical hemangioma. Subsequently, follow-up serum chromogranin A testing was negative.",
+      "has_abstract": true,
+      "publication_date": "2021 Apr",
+      "journal": "Nuclear medicine and molecular imaging",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33968277/"
+    },
+    {
+      "pmid": "31695546",
+      "doi": "10.1177/1179551419884058",
+      "pmcid": "PMC6820165",
+      "title": "Management of Gastrointestinal Neuroendocrine Tumors.",
+      "abstract": "Neuroendocrine neoplasms (NENs) are derived from neuroendocrine cell system and can have benign or malignant characteristics. They are rare tumors, but have been increasing in incidence over the past 40 years. Patients with NENs may develop symptoms due to primary tumor invasion, metastasis, or from secretion of hormonally active tumor substances. Multiple imaging modalities are used for diagnosis and staging, including specialty scans such as 111In pentetreotide (Octreoscan) and 68Gallium-DOTATATE, along with endoscopy, endoscopic ultrasound, and biochemical marker testing. Treatment involves both surgical approach, for both primary and metastatic lesions, as well as medical management for symptom management and disease progression. This article will review the current clinical knowledge regarding the diagnosis, treatment, and prognosis of these fascinating neoplasms and the associated hormonal syndromes.",
+      "has_abstract": true,
+      "publication_date": "2019",
+      "journal": "Clinical medicine insights. Endocrinology and diabetes",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31695546/"
+    },
+    {
+      "pmid": "36835815",
+      "doi": "10.3390/jcm12041280",
+      "pmcid": "PMC9962228",
+      "title": "Report of a Novel Molecular Profile in Malignant Insulinoma.",
+      "abstract": "Pancreatic neuroendocrine tumors, or pNETs, represent a rare and clinically heterogenous subset of pancreatic neoplasms. One such pNET, the insulinoma, is found to be malignant in just 4% of all insulinomas. Due to the exceedingly uncommon occurrence of these tumors, there is controversy regarding the optimal evidence-based management for these patients. We therefore report on a 70-year-old male patient admitted with 3 months of episodic confusion with concurrent hypoglycemia. The patient was found to have inappropriately elevated endogenous insulin levels during these episodes, and somatostatin-receptor subtype 2 selective imaging revealed a pancreatic mass metastatic to local lymph nodes, spleen, and the liver. Fine needle aspiration of pancreatic and liver lesions confirmed the diagnosis of a low grade pancreatic neuroendocrine tumor. Molecular analysis of tumor tissue revealed a novel mutational profile consistent with pNET. The patient was initiated on octreotide therapy. However, treatment with octreotide alone demonstrated limited efficacy in controlling the patient's symptoms, prompting consideration of other therapies.",
+      "has_abstract": true,
+      "publication_date": "2023 Feb 06",
+      "journal": "Journal of clinical medicine",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36835815/"
+    },
+    {
+      "pmid": "35626118",
+      "doi": "10.3390/cancers14102514",
+      "pmcid": "PMC9139608",
+      "title": "Diagnosis in Neuroendocrine Neoplasms: From Molecular Biology to Molecular Imaging.",
+      "abstract": "Neuroendocrine neoplasms (NENs) are a heterogeneous group of tumours with a diverse behaviour, biology and prognosis, whose incidence is gradually increasing. Their diagnosis is challenging and a multidisciplinary approach is often required. The combination of pathology, molecular biomarkers, and the use of novel imaging techniques leads to an accurate diagnosis and a better treatment approach. To determine the functionality of the tumour, somatostatin receptor expression, differentiation, and primary tumour origin are the main determining tumour-dependent factors to guide treatment, both in local and metastatic stages. Until recently, little was known about the biological behaviour of these tumours. However, in recent years, many advances have been achieved in the molecular characterization and diagnosis of NENs. The incorporation of novel radiotracer-based imaging techniques, such as 68Gallium-DOTATATE PET-CT, has significantly increased diagnostic sensitivity, while introducing the theragnosis concept, offering new treatment strategies. Here, we will review current knowledge and novelties in the diagnosis of NENs, including molecular biology, pathology, and new radiotracers.",
+      "has_abstract": true,
+      "publication_date": "2022 May 19",
+      "journal": "Cancers",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35626118/"
+    },
+    {
+      "pmid": "38915761",
+      "doi": "10.1210/jcemcr/luae094",
+      "pmcid": "PMC11194838",
+      "title": "A Rare Cyclic Cushing Syndrome Mystery Illustrates Diagnostic Principles.",
+      "abstract": "Pheochromocytomas predominantly produce catecholamines, and rarely also produce ACTH, causing Cushing syndrome (CS). Cyclic CS, an uncommon presentation of hypercortisolism, poses a diagnostic challenge. We report a 71-year-old woman who developed cyclic ectopic ACTH secretion from a pheochromocytoma. Previous evaluations showed intermittent elevations in cortisol and ACTH levels, normal pituitary magnetic resonance imaging, and an adrenal nodule. On admission, she was hypertensive and had cushingoid features. Bilateral inferior petrosal sinus sampling with desmopressin stimulation and an 8-mg dexamethasone suppression test suggested ectopic ACTH secretion, but ACTH increased during the peripheral desmopressin stimulation test. Plasma normetanephrines were about 2-fold above the upper reference limit. 18F-fluoro-dopa and 68Gallium-DOTATATE positron emission tomography/computed tomography scans, computed tomography, and magnetic resonance imaging identified an adrenal mass. After doxazosin adrenoceptor blockade, she underwent right adrenalectomy; histopathology and immunohistochemistry confirmed an ACTH-secreting pheochromocytoma. Postoperative blood pressure normalized and serum cortisol and plasma ACTH levels were suppressed, requiring physiologic hydrocortisone replacement. This case underscores the importance of considering pheochromocytoma in ACTH-dependent hypercortisolism with elevated metanephrines and an adrenal mass. Timely diagnosis and treatment can reduce morbidity and improve quality of life.",
+      "has_abstract": true,
+      "publication_date": "2024 Jun",
+      "journal": "JCEM case reports",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38915761/"
+    },
+    {
+      "pmid": "38638140",
+      "doi": "10.3389/fsurg.2024.1323468",
+      "pmcid": "PMC11024421",
+      "title": "Two synchronous primary mesenteric neuroendocrine tumors in a patient: a case report.",
+      "abstract": "Primary mesenteric neuroendocrine tumors represent a rare clinical entity, challenging to manage, while a combination of imaging is demanded in order to differentiate it from metastatic disease, and set the diagnosis. If the tumor is resectable, surgery is the fundament of the therapeutic approach. The appearance of a second primary mesenteric tumor suggests an unacquainted scenario. The current article presents a case of a 40-year-old woman, who underwent laparoscopic excision of a mesenteric tumor located close to the left pararenal space. Pathology with immunohistochemistry examination reported neuroendocrine tumor grade 2. No further treatment was necessary. Seven months later, 68-Gallium DOTATATE detected another primary neuroendocrine tumor located at the right retroperitoneal space without other lesions. The second tumor was also resected laparoscopically, and the pathology confirmed the diagnosis of another neuroendocrine tumor G2. The postoperative course was uneventful, and six months later the patient is disease-free. The adequacy of 68-Gallium DOTATATE for the preoperative diagnosis of primary mesenteric tumors, the role of the laparoscopic approach, and the extent of lymph node resection are matters addressed in this article.",
+      "has_abstract": true,
+      "publication_date": "2024",
+      "journal": "Frontiers in surgery",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38638140/",
+      "article_id": "38638140"
+    },
+    {
+      "pmid": "31556004",
+      "doi": "10.1007/s12020-019-02086-6",
+      "pmcid": "PMC6968981",
+      "title": "Predictors of antiproliferative effect of lanreotide autogel in advanced gastroenteropancreatic neuroendocrine neoplasms.",
+      "abstract": "PURPOSE: The antiproliferative properties of lanreotide autogel (LAN) in gastroenteropancreatic neuroendocrine neoplasms (GEP NENs) were demonstrated in the CLARINET study. However, there is limited literature regarding factors that affect progression-free survival (PFS) in patients with GEP NENs treated with LAN.\n\nMETHODS: We identified a total of 191 treatment-naive patients with advanced GEP NENs and positive SSTR uptake on imaging (Octreoscan or 68Gallium DOTATATE Positron Emission Tomography [68GaPET]) who received first-line LAN monotherapy, albeit at various starting doses (60, 90 or 120 mg/month). A group of 102 patients who initiated treatment at the standard dose of 120 mg/month were included in the study and further evaluated by univariate and multivariate analyses to identify predictors of PFS.\n\nRESULTS: The location of tumour primary was in the small bowel in 63 (62%), pancreas in 31 (30%) and colon/rectum in 8 patients (8%). The tumours were well-differentiated, and the majority were grade 1 (52%), or 2 (38%). About 60% of cases had progressive disease at the time of treatment initiation. Most patients with available pretreatment nuclear medicine imaging (Octreoscan or 68Ga PET) had a Krenning score of 3 (44%) or 4 (50%). The median PFS for the entire cohort was 19 months (95% CI 12, 26 months). The univariate analysis demonstrated that grade 2 tumours, progressive disease at baseline and metastatic liver disease were associated with a significantly shorter PFS, while other evaluated variables did not affect PFS at a statistically significant level. However, at multivariate analysis only the tumour grade remained statistically significant.\n\nCONCLUSIONS: The current study showed that, of many evaluated variables, only the tumour grade was predictive of PFS duration and this should be considered during patient selection for treatment.",
+      "has_abstract": true,
+      "publication_date": "2020 Jan",
+      "journal": "Endocrine",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31556004/"
+    },
+    {
+      "pmid": "30777201",
+      "doi": "10.1016/j.ejrad.2018.11.023",
+      "pmcid": "PMC8290514",
+      "title": "The utility of 68Gallium-DOTATATE PET/CT in the detection of von Hippel-Lindau disease associated tumors.",
+      "abstract": "PURPOSE: Patients with von Hippel-Lindau (VHL) disease may develop various tumors, including neuroendocrine tumors of the pancreas (PNETs) and adrenal, central nervous system and retinal hemangioblastomas, kidney tumors and more. 68Ga-DOTATATE positron emission tomography (PET)/computerized tomography (CT) has been shown to be highly accurate for tumors with cells expressing somatostatin receptors. We aimed to assess the performance of 68Ga-DOTATATE PET/CT in patients with VHL disease.\n\nMETHODS: Patients with a diagnosis of VHL were enrolled in a prospective study and underwent surveillance imaging for pancreatic lesions (n = 301). The current analysis includes 73 evaluations with multiple imaging modalities of 36 patients (2.1 ± 0.8 evaluations/patient, range 1-4) for a head-to-head comparison of 68Ga-DOTATATE PET/CT, CT and/or MRI. In this post-hoc analysis we compared the detection rates of various imaging modalities for PNETs and for any extrapancreatic tumors located within the scan field of CT/MRI of the abdomen.\n\nRESULTS: 68Ga-DOTATATE PET/CT detected a total of 206 lesions, CT detected 208 lesions and MRI detected 94 lesions in 61, 66 and 33 scans, respectively. 68Ga-DOTATATE PET/CT (3.4 ± 0.1 per scan) was superior than CT (3.2 ± 0.1 per scan, p = 0.02) with a similar trend when comparing with MRI (2.8 ± 0.1 per scan, p = 0.03) in detecting lesions in any anatomic locations.\n\nCONCLUSIONS: 68Ga-DOTATATE PET/CT had a significantly higher detection rate when compared with anatomic imaging for all lesions, and comparable detection rate for pancreatic lesions in VHL patients. Hence, given the higher accuracy and lower radiation exposure associated with 68Ga-DOTATATE PET/CT, its potential role in the surveillance of VHL-associated lesions should be further studied.",
+      "has_abstract": true,
+      "publication_date": "2019 Mar",
+      "journal": "European journal of radiology",
+      "publication_types": [
+        "Comparative Study",
+        "Evaluation Study",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30777201/"
+    },
+    {
+      "pmid": "33754388",
+      "doi": "10.1111/jne.12964",
+      "pmcid": null,
+      "title": "Misleading 68 GALLIUM-dotatate PET scan in a patient with a history of a phaeochromocytoma: Unsuspected uptake in papillary thyroid carcinoma metastases.",
+      "abstract": "Scanning for somatostatin receptors using 68 Ga-dotatate positron emission tomography with co-registration with computed tomography or magnetic resonance imaging is now in widespread use for the identification of neuroendocrine tumours, phaeochromocytomas, and paragangliomas and their metastases. We present a case where a patient with a phaeochromocytoma showed uptake in her neck considered diagnostic of a head-and-neck paraganglioma, which was subsequently confirmed to be a metastatic papillary thyroid carcinoma. We alert clinicians to such falsely-identified tumours using this extensively used imaging technique.",
+      "has_abstract": true,
+      "publication_date": "2021 May",
+      "journal": "Journal of neuroendocrinology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33754388/"
+    },
+    {
+      "pmid": "37736317",
+      "doi": "10.1016/j.aace.2023.05.003",
+      "pmcid": "PMC10509379",
+      "title": "Hypertensive Crisis in a Patient With a Functioning Mesenteric Paraganglioma: Dramatic Response to Octreotide Treatment.",
+      "abstract": "BACKGROUND/OBJECTIVE: To report a dramatic and immediate clinical and biochemical response during treatment with octreotide in a patient with a functioning mesenteric paraganglioma (PGL).\n\nCASE REPORT: A 44-year-old woman was admitted with a severe hypertensive crisis and a blood pressure reaching 260/150 mm Hg. She was 2 months postpartum and had been previously diagnosed with pre-eclampsia. Secondary hypertension was suspected. This was confirmed by finding a 6 × 5-cm2 retroperitoneal mass located using 68-Gallium DOTA-octreotate positron emission tomography/computed tomography and a grossly elevated plasma catecholamine level of 93 000 pmol/L (normal reference range: 650-2433 pmol/L). Treatment was immediately started with high doses of long- and short-acting octreotide. After 6 weeks and before surgery, the patient was normotensive, with a blood pressure of 120/70 mm Hg and a norepinephrine level of 6000 pmol/L. The tumor resection was uneventful, and histology confirmed the diagnosis. Following the surgery, the patient remained normotensive without any medications.\n\nDISCUSSION: PGLs and pheochromocytomas are neuroendocrine tumors, and most have receptors for octreotide. This case and another patient previously reported responded dramatically to treatment with a high dose of octreotide. Earlier reports of patients failing to respond are likely to have been the result of using a smaller octreotide dose.\n\nCONCLUSION: We conclude that high doses of short- and long-acting octreotide are valuable in severely hypertensive patients. Our experience suggests that octreotide is of value in other patients with PGLs and pheochromocytomas. The response is rapid, sustained, effective, and with minimal reported side effects. To the best of our knowledge, this is the first report of a hypertensive crisis in a functional mesenteric PGL.",
+      "has_abstract": true,
+      "publication_date": "2023",
+      "journal": "AACE clinical case reports",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37736317/"
+    },
+    {
+      "pmid": "30112163",
+      "doi": "10.2217/ije-2017-0005",
+      "pmcid": "PMC6085594",
+      "title": "68-Gallium DOTATATE scanning in symptomatic patients with negative anatomic imaging but suspected neuroendocrine tumor.",
+      "abstract": "AIM: The study's aim was to determine the utility of 68-Gallium DOTATATE positron emission tomography (PET)-CT scanning in patients with carcinoid-like symptoms and negative anatomical imaging.\n\nMETHODS: Retrospective analysis of 22 of 196 patients with carcinoid-like symptoms and no evidence of primary neuroendocrine tumor (NET) based on anatomical imaging and endoscopy who underwent 68-Gallium DOTATATE PET-CT as part of a prospective clinical trial.\n\nRESULTS: Of the biochemically positive patients (n = 11), 18% (n = 2) had additional evidence of NETs based on 68-Gallium DOTATATE PET-CT. Of the patients identified by 68-Gallium DOTATATE PET-CT, 50% (n = 1) had a treatment change and 100% showed symptom improvement. Of the biochemically negative patients (n = 11), 68-Gallium DOTATATE PET-CT identified NETs in 64% (n = 7). Change in management occurred in 71% patients, and 57% of patients showed symptom improvement.\n\nCONCLUSION: 68-Gallium DOTATATE PET-CT imaging is useful in detecting NETs in symptomatic patients with negative anatomical imaging and changes the treatments in these patients.",
+      "has_abstract": true,
+      "publication_date": "2018 Feb",
+      "journal": "International journal of endocrine oncology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30112163/",
+      "article_id": "30112163"
+    },
+    {
+      "pmid": "32473071",
+      "doi": "10.1111/ans.16015",
+      "pmcid": null,
+      "title": "Jumping the gun: traumatic splenosis mimicking 68-gallium-dotatate avid neuroendocrine tumour.",
+      "abstract": "",
+      "has_abstract": false,
+      "publication_date": "2020 Dec",
+      "journal": "ANZ journal of surgery",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32473071/",
+      "article_id": "32473071"
+    },
+    {
+      "pmid": "32671219",
+      "doi": "10.4158/ACCR-2019-0437",
+      "pmcid": "PMC7357609",
+      "title": "A SERIES OF TWO PATIENTS WITH CARDIAC PARAGANGLIOMAS.",
+      "abstract": "OBJECTIVE: The objective of this report is to present 2 cases of cardiac paragangliomas (PGLs), and to outline the presentation, management, and associated genetic mutations.\n\nMETHODS: Case 1, a 38-year-old female, presented with a 12-month history of paroxysmal palpitations, headaches, and weight loss. Her investigations included plasma free metanephrines and urinary metanephrines, 68-gallium DOTATATE positron emission tomography/computed tomography, and cardiac imaging. Case 2, a 28-year-old male, presented with a hypertensive crisis and abdominal pain on a background of hypertension. Given his abdominal pain, he was investigated with an abdominal computed tomography (CT) scan, followed by plasma free meta-nephrines and urinary metanephrines, echocardiogram, and 123-iodine meta-iodobenzylguanidine single-photon emission CT.\n\nRESULTS: Case 1 had an elevated plasma normetadrenaline of 6,750 pmol/L (reference range is <900 pmol/L) and 3-methoxytyramine of 1,845 pmol/L (reference range is <110 pmol/L). 68-gallium DOTATATE positron emission tomography/computed tomography showed an avid cardiac lesion. The lesion was resected, and histopathology confirmed PGL. Genetic studies revealed an SDHC gene mutation. For case 2, abdominal CT revealed a para-spinal mass. Workup for this lesion revealed elevated normetadrenaline of 56,000 pmol/L (reference range is <900 pmol/L). An echocardiogram, arranged for investigation of hypertension, showed an additional cardiac mass. A 123-iodine meta-iodobenzylguanidine single-photon emission CT scan confirmed that both masses were functioning. The lesions were successfully excised. He was found to have an SDHB gene mutation.\n\nCONCLUSION: Both patients had long-standing symptoms secondary to catecholamine excess, thus it is important to promptly screen patients with unexplained hypertension or paroxysmal symptoms of palpitations, headaches, and diaphoresis with plasma free metanephrines or urinary metanephrines. All patients with PGLs should be offered genetic testing due to the high incidence of genetic mutations.",
+      "has_abstract": true,
+      "publication_date": "2020",
+      "journal": "AACE clinical case reports",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32671219/",
+      "article_id": "32671219"
+    },
+    {
+      "pmid": "39342969",
+      "doi": "10.1530/EDM-24-0004",
+      "pmcid": "PMC11466265",
+      "title": "First reported case of multiple endocrine neoplasia type 1 in an Australian Aboriginal.",
+      "abstract": "SUMMARY: Multiple endocrine neoplasia type 1 (MEN1) requires a high level of suspicion, and late diagnosis can lead to dire outcomes. Genetic counselling is an important part of management, with a lack of evidence surrounding an optimal approach in Aboriginal Australian populations. Our case surrounds a remote-dwelling 48-year-old Aboriginal Australian female who was reviewed by an inpatient endocrine team in 2020 for persistent hypercalcaemia on a background of a parathyroidectomy in 2011 for primary hyperparathyroidism (PHPT), while she was admitted to a local hospital for acute chronic abdominal pain. Relevant medical history included multiple pulmonary embolisms/deep vein thrombosis, myocardial infarction, atrial fibrillation, chronic thromboembolic pulmonary hypertension, right heart failure, human T-lymphotropic virus 1, recurrent abdominal pain, and gastro-oesophageal reflux disorder. Gastroscopies from 2013 and 2015 demonstrated chronic gastritis with hundreds of gastric polyps. Subsequent laboratory studies, neuroendocrine tumour (NET) screening, and CT imaging demonstrated a recurrence of PHPT and a new diagnosis of Zollinger-Ellison syndrome. A 68-gallium-DOTATATE PET/CT was in keeping with metastatic NET. Pituitary studies were normal. Genetic testing confirmed a rare heterozygous variant of c.207dupC in exon 2 of the MEN1 gene. Treatment was symptom based due to terminal comorbidities. Genetic counselling was attempted; however, cultural and logistical barriers were identified and the family declined further testing. Unfortunately, she died in 2021 from multifactorial respiratory failure. This case highlights the need for better approaches to genetic counselling systems for remote Aboriginal Australians and emphasizes the importance of early recognition and the challenges faced in remote areas in making such rare diagnoses.\n\nLEARNING POINTS: Remote healthcare systems often lack access to adequate specialist care, resulting in delayed diagnosis of rare conditions and leading to morbidity and mortality. Further research and work need to be done to provide culturally appropriate genetic counselling systems in remote Aboriginal Australians. A high index of suspicion is required to diagnose MEN1. Consider MEN1 in any patient diagnosed with primary hyperparathyroidism, with age <40, and/or with the presence of multiglandular disease or with the presence of Zollinger-Ellison syndrome. MEN1 may be under-recognized in Aboriginal Australians.",
+      "has_abstract": true,
+      "publication_date": "2024 Jul 01",
+      "journal": "Endocrinology, diabetes & metabolism case reports",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39342969/",
+      "article_id": "39342969"
+    },
+    {
+      "pmid": "33786927",
+      "doi": "10.1002/hed.26695",
+      "pmcid": null,
+      "title": "The value of 68 Gallium-DOTATATE PET/CT in sinonasal neuroendocrine tumor management: A case series.",
+      "abstract": "BACKGROUND: 68 Gallium-DOTATATE (68 Ga-DOTATATE) is a somatostatin analog used as a PET tracer to successfully identify neuroendocrine tumors (NETs). Due to the rarity of sinonasal NETs, there are few recommendations for 68 Ga-DOTATATE imaging in these patients.\n\nMETHODS: We discussed the impact of 68 Ga-DOTATATE imaging on the management of six sinonasal NET cases and reviewed existing literature.\n\nRESULTS: 68 Ga-DOTATATE PET/CT revealed an unknown primary in one case and identified metastatic disease in a primary sinonasal small cell neuroendocrine carcinoma (SNEC) patient missed on conventional imaging. In two esthesioneuroblastoma (ENB) patients, 68 Ga-DOTATATE detected abnormal radiotracer uptake not present on 18F-FDG PET/CT and identified a patient for treatment with 177 Lu-DOTATATE.\n\nCONCLUSIONS: This is the one of the first few reports, and the largest series to our knowledge, demonstrating the utility of 68 Ga-DOTATATE imaging for primary sinonasal SNEC and ENB. Further study is required to determine its role in sinonasal NET management.",
+      "has_abstract": true,
+      "publication_date": "2021 Jun",
+      "journal": "Head & neck",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33786927/"
+    },
+    {
+      "pmid": "36873236",
+      "doi": "10.1259/bjrcr.20220094",
+      "pmcid": "PMC9976727",
+      "title": "Imaging and treatment with 68Gallium and 177Lutetium-DOTATATE in a rare SSTR2 and ESWR1-CREM fusion positive undifferentiated round cell tumour of the lung.",
+      "abstract": "The authors present a 45-year-old lady with a rare undifferentiated round cell tumour of the lung with a ESWR1-CREM fusion gene that progressed despite multiple lines of therapy. The tumour was Somatostatin Receptors Type 2 (SSTR2) positive and avid on 68Gallium-DOTATATE imaging. This allowed for novel treatment with Peptide Receptor Radionuclide Therapy (PRRT) using 177Lutetium-DOTATATE after all other standard of care options were exhausted.",
+      "has_abstract": true,
+      "publication_date": "2023 Feb",
+      "journal": "BJR case reports",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36873236/"
+    },
+    {
+      "pmid": "36101727",
+      "doi": "10.1259/bjrcr.20210222",
+      "pmcid": "PMC9461727",
+      "title": "Intracranial neuroendocrine tumour simulating meningioma for several years: an overview of diagnosis and treatment.",
+      "abstract": "Metastatic neuroendocrine tumour (NET) to brain has been reported in 1.5-5% of patients with NETs. Differentiation between intracranial NET metastasis and meningiomas can cause a diagnostic dilemma. We present a symptomatic case of a 66-year-old male with a history of left-sided skull base mass. The diagnosis of a meningioma was made based on the MRI findings and clinical presentation. The patient received radiation and the mass remained stable on serial MRI images at follow-up visits. Five years after his initial presentation, the patient's mass showed further growth. He also complained of worsening of his recent diagnosis of irritable bowel syndrome and fluctuations in his blood pressure. Surgical resection was performed, and histopathological features were consistent with moderately differentiated neuroendocrine tumour. Further evaluation with 68 Gallium-DOTATATE positron emission-computed tomography (Ga-68 PET/CT) showed metastatic disease involving the bones, lymph nodes, and liver without convincing evidence of the location of primary malignancy within the bowel loops or the pancreas. The patient was started on combination of capecitabine and temozolomide with partial response and significant improvement of his symptoms. This case highlights the clinical and radiological behaviour of intracranial NET that can mimic the diagnosis of meningioma.",
+      "has_abstract": true,
+      "publication_date": "2022 Sep",
+      "journal": "BJR case reports",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36101727/",
+      "article_id": "36101727"
+    },
+    {
+      "pmid": "26206648",
+      "doi": "10.1016/j.jamcollsurg.2015.04.005",
+      "pmcid": "PMC4515773",
+      "title": "Results of (68)Gallium-DOTATATE PET/CT Scanning in Patients with Multiple Endocrine Neoplasia Type 1.",
+      "abstract": "BACKGROUND: Screening for neuroendocrine tumors (NETs) in patients with multiple endocrine neoplasia type 1 (MEN1) is recommended to detect primary and metastatic tumors, which can result in significant morbidity and mortality. The utility of somatostatin receptor imaging (68)Gallium-DOTATATE PET/CT in patients with MEN1 is not known. The aim of this study was to prospectively determine the accuracy of (68)Gallium-DOTATATE PET/CT vs (111)In- pentetreotide single-photon emission CT (SPECT)/CT and anatomic imaging in patients with MEN1.\n\nSTUDY DESIGN: We performed a prospective study comparing (68)Gallium-DOTATATE PET/CT, (111)In-pentetreotide SPECT/CT, and triphasic CT scan to clinical, biochemical, and pathologic data in 26 patients with MEN1.\n\nRESULTS: (68)Gallium-DOTATATE PET/CT detected 107 lesions; (111)In-pentetreotide SPECT/CT detected 33 lesions; and CT scan detected 48 lesions. Lesions detected on (68)Gallium-DOTATATE PET/CT had high standard uptake value (SUV)(max) (median SUV(max) = 72.8 [range 19 to 191]). In 7 of the 26 patients (27%), (68)Gallium-DOTATATE PET/CT was positive, with a negative (111)In-pentetreotide SPECT/CT, and in 10 patients (38.5%), additional metastases were detected (range 0.3 cm to 1.5 cm). In 8 of the 26 patients (31%), there was a change in management recommendations as a result of the findings on (68)Gallium-DOTATATE PET/CT that were not seen on (111)In-pentetreotide SPECT/CT and CT scan.\n\nCONCLUSIONS: (68)Gallium-DOTATATE PET/CT is more sensitive for detecting NETs than (111)In-pentetreotide SPECT/CT and CT scan in patients with MEN1. This imaging technique should be integrated into radiologic screening and surveillance of patients with MEN1 because it can significantly alter management recommendations.",
+      "has_abstract": true,
+      "publication_date": "2015 Aug",
+      "journal": "Journal of the American College of Surgeons",
+      "publication_types": [
+        "Clinical Trial",
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, N.I.H., Intramural"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26206648/",
+      "article_id": "26206648"
+    },
+    {
+      "pmid": "32228502",
+      "doi": "10.1186/s12885-020-06723-6",
+      "pmcid": "PMC7106707",
+      "title": "The first pancreatic neuroendocrine tumor in Li-Fraumeni syndrome: a case report.",
+      "abstract": "BACKGROUND: Li-Fraumeni syndrome is a cancer predisposition syndrome caused by germline TP53 tumor suppressor gene mutations, with no previous association with pancreatic neuroendocrine tumors (PNETs). Here we present the first case of PNET associated with Li-Fraumeni syndrome.\n\nCASE PRESENTATION: This is a 43-year-old female who underwent laparoscopic distal pancreatectomy at age 39 for a well-differentiated grade 2 cystic PNET. When the patient was 41 years old, her seven-year-old daughter was found to have an astrocytoma and a germline TP53 mutation. While undergoing surveillance with 68Gallium-DOTATATE positron emission tomography/computed tomography for her PNET, the patient was found to have a large choroid plexus papilloma in her right temporal lobe. She underwent genetic counseling and testing that identified a germline pathogenic variant in TP53, leading to the diagnosis of Li-Fraumeni syndrome. Her PNET had a hemizygous pathogenic TP53 mutation with loss of the wild-type alternate allele, consistent with loss of heterozygosity and the two-hit hypothesis. She was enrolled in a Li-Fraumeni syndrome protocol and continues surveillance screening with our service.\n\nCONCLUSIONS: This is the first PNET reported in association with Li-Fraumeni syndrome. Pancreatic cancer risk is elevated in this syndrome, and our case highlights the need for vigilance in screening for pancreatic neoplasms in these patients.",
+      "has_abstract": true,
+      "publication_date": "2020 Mar 30",
+      "journal": "BMC cancer",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32228502/"
+    },
+    {
+      "pmid": "32535614",
+      "doi": "10.12659/AJCR.923356",
+      "pmcid": "PMC7310576",
+      "title": "Changing Insulinoma Management Due to Incidentally Discovered Metastasis: A Case Report.",
+      "abstract": "BACKGROUND Hypoglycemia is rare in individuals without drug-treated diabetes mellitus. In a seemingly well individual, the differential diagnosis of hypoglycemia narrows to 2 major categories: 1) accidental, surreptitious, or intentional hypoglycemia, or 2) endogenous hyperinsulinism (EHH). Insulinomas are the most common cause of EHH. Localization of insulinomas can be challenging, as most tumors are less than 2 cm in size and may be present in any part of the pancreas. In fact, almost 30% of neuroendocrine tumors (NET) cannot be located preoperatively by traditional imaging techniques such as computerized tomography (CT) or magnetic resonance imaging (MRI). CASE REPORT This report describes a case of metastatic insulinoma in a patient with a complex medical history. CT with contrast of the abdomen identified 1 lesion located in the pancreas body. Endoscopic ultrasound (EUS) identified an additional 3 to 4 hypoechoic lesions in the pancreatic neck and body. 68-Gallium Dotatate scanning identified 3 distinct lesions within the pancreas and a right posterior rib sclerotic lesion. CONCLUSIONS Reliance upon traditional imaging techniques (CT/MRI) for tumor localization would not have identified the multifocal pancreatic lesions and the metastatic bone lesion. Accurate identification of multifocal, metastatic insulinomas requires multiple imaging modalities, including first-line non-invasive imaging (CT or MRI) followed by second-line imaging (EUS or nuclear imaging).",
+      "has_abstract": true,
+      "publication_date": "2020 Jun 14",
+      "journal": "The American journal of case reports",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32535614/",
+      "article_id": "32535614"
+    },
+    {
+      "pmid": "30415869",
+      "doi": "10.1016/j.surg.2018.03.030",
+      "pmcid": null,
+      "title": "68Gallium-DOTATATE positron emission tomography-computed tomography (PET CT) changes management in a majority of patients with neuroendocrine tumors.",
+      "abstract": "BACKGROUND: 68Gallium-DOTATATE positron emission tomography-computed tomography (PET CT) has shown superior accuracy in detecting grade 1 and 2 neuroendocrine tumors over previous imaging modalities and was recently included in National Comprehensive Cancer Network guidelines. It remains unclear which patients benefit most from this imaging modality. We therefore reviewed our initial experience with 68Gallium-DOTATATE PET CT to evaluate its usefulness in diagnosing, staging, and surveilling neuroendocrine tumors.\n\nMETHODS: Records of patients who underwent 68Gallium-DOTATATE PET CT from March to December 2017 were prospectively evaluated. The primary endpoint was whether 68Gallium-DOTATATE PET CT changes treatment in patients with neuroendocrine tumors. Descriptive statistics, Fisher exact tests, and nested logistic regressions were conducted.\n\nRESULTS: A total of 50 consecutive patients were included. Of these, 41 patients (82%) had a biopsy-proven neuroendocrine tumor at the time of imaging. The remaining 9 patients (18%) had symptoms or biochemistry suggestive of a neuroendocrine tumor with negative cross-sectional imaging. 68Gallium-DOTATATE PET CT changed management in 33 patients (66%). There were 24 patients with intermodality changes in management and 9 patients with intramodality changes in management. Patients with scans performed for staging had a higher likelihood of a change in management (P = .006).\n\nCONCLUSION: Performing 68Gallium-DOTATATE PET CT should be considered for staging and surveillance of neuroendocrine tumors because it is frequently associated with changes in management.",
+      "has_abstract": true,
+      "publication_date": "2019 Jan",
+      "journal": "Surgery",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30415869/"
+    },
+    {
+      "pmid": "29072093",
+      "doi": "10.2217/fon-2017-0393",
+      "pmcid": "PMC5967363",
+      "title": "The utility of 68Ga-DOTATATE positron-emission tomography/computed tomography in the diagnosis, management, follow-up and prognosis of neuroendocrine tumors.",
+      "abstract": "Neuroendocrine tumors (NETs) are rare neoplasms that emerge mainly from the GI tract, pancreas and respiratory tract. The incidence of NETs has increased more than sixfold in the last decades. NETs typically express somatostatin receptors on their cell surface, which can be targeted by 'cold' somatostatin analogs for therapy or by 'hot' radiolabeled somatostatin analogs for tumor localization and treatment. 68-Gallium-DOTA peptides (DOTATATE, DOTATOC, DOTANOC) positron emission tomography/computed tomography is a highly accurate imaging modality for NETs that has been found to be more sensitive for NET detection than other imaging modalities. In the current review, we will discuss the clinical utility of 68-Gallium-DOTATATE positron emission tomography/computed tomography for the diagnosis and management of patients with NETs.",
+      "has_abstract": true,
+      "publication_date": "2018 Jan",
+      "journal": "Future oncology (London, England)",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/29072093/",
+      "article_id": "29072093"
+    },
+    {
+      "pmid": "25493261",
+      "doi": "10.3978/j.issn.2227-684X.2014.10.02",
+      "pmcid": "PMC4244512",
+      "title": "Detection of insulinoma using (68)Gallium-DOTATATE PET/CT: a case report.",
+      "abstract": "Insulinomas are the most common cause of endogenous hyperinsulinemic hypoglycemia in non-diabetic adults. They are most often benign, small and difficult to localize with current imaging techniques. This is of high importance, as complete surgical resection is the only curative treatment. Anatomic imaging, (111)In-pentetreotide scan and (68)Gallium-DOTATATE positron emission tomography/computed tomography (PET/CT) were compared in a patient with insulinoma. (68)Gallium-DOTATATE PET/CT and selective arterial calcium stimulation localized the insulinoma. At surgery, a tumor in the anterior aspect of the pancreatic body was found which confirmed the preoperative localization, and a 2.1 cm tumor was enucleated, World Health Organization (WHO) grade I insulinoma. The patient remains euglycemic and free of symptoms at last follow up. In conclusion, (68)Gallium-DOTATATE PET/CT imaging may be a useful adjunct localizing study for insulinomas. It is a non-invasive preoperative localization study that could guide surgical exploration for successful therapy.",
+      "has_abstract": true,
+      "publication_date": "2014 Nov",
+      "journal": "Gland surgery",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25493261/",
+      "article_id": "25493261"
+    },
+    {
+      "pmid": "40416485",
+      "doi": "10.15605/jafes.040.01.16",
+      "pmcid": "PMC12097967",
+      "title": "Bilateral Pheochromocytoma with a Novel Pathogenic Variant in the MAX gene: A Case Report.",
+      "abstract": "Pheochromocytomas and paragangliomas syndrome are grouped into three specific disease clusters based on their underlying genetic alterations. Pathogenic variants affecting the myelocytomatosis-associated factor X (MAX) gene predispose pheochromocytomas and paragangliomas syndrome to occur at younger ages, with more than half having bilateral pheochromocytomas. We report a case of bilateral pheochromocytomas with a novel pathogenic variant identified in the MAX gene (c.234_235dup). This young male was found to have a huge left suprarenal mass after he presented with severe hypertension and myocardial infarction. His endocrine workup confirmed a diagnosis of pheochromocytoma as evidenced by elevated levels of normetanephrine, metanephrine, and 3-methoxytyramine in the urine. CT of the adrenal glands revealed bilateral adrenal masses; the widest diameter for the left adrenal mass was almost 8 cm whereas for the right one was 2 cm. 68Gallium-DOTATATE functional imaging showed significant uptake in the left adrenal mass, but indeterminate on the right, and no significant uptake was seen elsewhere to suggest metastatic lesions. He did not have syndromic features associated with multiple endocrine neoplasia, neurofibromatosis or von Hippel Lindau disease. The collective findings raised the clinical dilemma of whether unilateral or bilateral adrenalectomy should be pursued. The detection of pathogenic MAX gene was therefore crucial in guiding personalized treatment strategy. Following the bilateral adrenalectomy, his hypertension was cured. Annual biochemical screening and 2-yearly MRI imaging to look for recurrence of pheochromocytomas were planned according to international consensus.",
+      "has_abstract": true,
+      "publication_date": "2025 May",
+      "journal": "Journal of the ASEAN Federation of Endocrine Societies",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40416485/"
+    },
+    {
+      "pmid": "42375237",
+      "doi": "10.1080/01658107.2026.2639108",
+      "pmcid": "PMC13313225",
+      "title": "Role of DOTATATE PET Imaging in Meningiomas with Neuro-Ophthalmic Implications.",
+      "abstract": "Meningiomas are the most frequent primary intracranial tumors. Neuroimaging remains a pillar for the diagnosis and the clinical decisions that follow. Magnetic Resonance Imaging (MRI) has been the gold standard tool for evaluating meningiomas, alongside CT scans. However, many obstacles persist, hence the need for new technologies providing functional and molecular information on these tumors. This literature review aims to evaluate the role of 68Gallium DOTATATE PET scan in the diagnosis and management of meningiomas, specifically optic nerve sheath meningiomas (ONSM). Studies on this imaging technique found that the 68Ga-DOTATATE PET scan was more efficient than MRI in differentiating meningiomas from normal tissues, with a sensitivity of 90.1% compared to 79%. The scan was superior in distinguishing scar tissues from tumoral tissues and could detect a disease recurrence with a better sensitivity than the MRI. The addition of 68Ga-DOTATATE to the clinical management of meningiomas with neuro-ophthalmic implications turned out to be beneficial for the diagnosis, surgical planning, post-surgical radiation, and surveillance. This technology could allow to overcome certain limitations found with MRIs and CT scans, such as delineating tumor spread in anatomically challenging areas as well as attributing smaller and more precise radiation volumes.",
+      "has_abstract": true,
+      "publication_date": "2026",
+      "journal": "Neuro-ophthalmology (Aeolus Press)",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42375237/"
+    },
+    {
+      "pmid": "31967062",
+      "doi": "10.4158/ACCR-2019-0251",
+      "pmcid": "PMC6876950",
+      "title": "A RETROPERITONEAL SEMINOMA WITH ENTRAPPED NERVE GANGLION MASQUERADING AS A PARAGANGLIOMA.",
+      "abstract": "OBJECTIVE: The differential diagnosis of retroperito-neal tumors includes lymphoid, germ cell, and neurogenic tumors such as paraganglioma. Paragangliomas are rare neuroendocrine tumors of the autonomic nervous system, which may secrete catecholamines and their metabolites. Clinical features include sustained or paroxysmal hypertension, headaches, sweating, and palpitations. Here we present an unusual case of a retroperitoneal tumor entrapping a sympathetic nerve ganglion and mimicking paraganglioma.\n\nMETHODS: A 57-year-old man with a history of controlled hypertension presented with paroxysms of tachycardia, flushing, high blood pressure, and headache. Ambulatory blood pressure monitoring showed uncontrolled labile hypertension with a normal nocturnal dip. Abdominal computed tomography (CT) demonstrated a 6.1 cm mass in the right retroperitoneum with adjacent lymphadenopathy. Paraganglioma was suspected and 24-hour urine demonstrated elevated normetanephrines (575 mcg/24 hours; normal, 5 to 290 mcg/24 hours) and vanillylmandelic acid (8.3 mg/24 hours; normal, 0.5 to 6.6 mg/24 hours). 68-Gallium DOTATATE positron emission tomography/CT showed weak uptake in the retroperitoneal mass and no other mass lesions.\n\nRESULTS: Following preparation with alpha-adrenergic blockers, surgical excision was performed with diagnostic and curative intent. Postoperatively, hypertension and paroxysmal symptoms resolved completely. The histopathology report described seminoma with an entrapped large ganglion within the tumor.\n\nCONCLUSION: We describe a retroperitoneal seminoma with an entrapped ganglion causing hypertension and paroxysmal symptoms, with laboratory and imaging features compatible with paraganglioma. Awareness of the rare possibility of mechanical pressure on a ganglion, within the differential diagnosis of retroperitoneal mass and sympathetic symptoms may aid in clinical decision making in atypical cases.",
+      "has_abstract": true,
+      "publication_date": "2019",
+      "journal": "AACE clinical case reports",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31967062/",
+      "article_id": "31967062"
+    },
+    {
+      "pmid": "28044110",
+      "doi": "10.1155/2016/6308058",
+      "pmcid": "PMC5156792",
+      "title": "Unusual Cushing's Syndrome and Hypercalcitoninaemia due to a Small Cell Prostate Carcinoma.",
+      "abstract": "A 75-year-old man was hospitalized because of severe hypokalaemia due to ACTH dependent Cushing's syndrome. Total body computed tomography (TBCT) and 68 Gallium DOTATATE PET/CT localized a voluminous prostate tumour. A subsequent transurethral prostate biopsy documented a small cell carcinoma positive for ACTH and calcitonin and negative for prostatic specific antigen (PSA) at immunocytochemical study; serum prostatic specific antigen (PSA) was normal. Despite medical treatments, Cushing's syndrome was not controlled and the patient's clinical condition progressively worsened. Surgical resection was excluded; the patient underwent a cycle of chemotherapy followed by febrile neutropenia and fatal intestinal perforation. This case report describes a rare case of Cushing's syndrome and hypercalcitoninaemia due to a small cell carcinoma of the prostate, a rare tumour with very few therapeutic options and negative prognosis.",
+      "has_abstract": true,
+      "publication_date": "2016",
+      "journal": "Case reports in endocrinology",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/28044110/",
+      "article_id": "28044110"
+    },
+    {
+      "pmid": "33442175",
+      "doi": "10.15605/jafes.035.01.16",
+      "pmcid": "PMC7784227",
+      "title": "A Case of Appendiceal Goblet Cell Carcinoid Tumor: Getting it right under the Microscope.",
+      "abstract": "Goblet cell carcinoid (GCC) is a rare neoplasm of the vermiform appendix and can be mistaken as a typical neuroendocrine tumour (TNET). The natural history of this disease is more aggressive compared to TNETs and requires a more aggressive approach. We report a case of a 37-year-old male who was initially diagnosed with TNET, but subsequently revised as Tang's A GCC. He underwent appendectomy and right hemicolectomy. Aside from a persistently elevated carcinoembyrogenic antigen (CEA) result, his 18F-fluorodeoxyglucose (FDG) PET/CT and a 68-Gallium DOTATATE PET/CT scan showed no FDG or DOTATATE avid lesions.",
+      "has_abstract": true,
+      "publication_date": "2020",
+      "journal": "Journal of the ASEAN Federation of Endocrine Societies",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33442175/",
+      "article_id": "33442175"
+    },
+    {
+      "pmid": "25291050",
+      "doi": "10.1210/jc.2014-2945",
+      "pmcid": "PMC4283025",
+      "title": "Ectopic adrenocorticotropic hormone and corticotropin-releasing hormone co-secreting tumors in children and adolescents causing cushing syndrome: a diagnostic dilemma and how to solve it.",
+      "abstract": "CONTEXT: Ectopic ACTH/CRH syndrome is a rare cause of Cushing syndrome (CS), especially in children. The localization, work-up, and management of ACTH/CRH-secreting tumors are discussed.\n\nSETTING: A retrospective study was conducted of patients under 21 years of age evaluated at the National Institutes of Health (NIH) for CS and diagnosed with ectopic ACTH/CRH-secreting tumors during the period 2009-2014.\n\nPATIENTS: Seven patients with ectopic ACTH/CRH CS are included in this study with a median age 13.6 years (range 1-21), and 3 are female.\n\nMEASUREMENTS: Clinical, biochemical, radiological features, treatment, and histological findings are described.\n\nRESULTS: Seven patients were found to have ACTH/CRH-secreting tumors, all with neuroendocrine features. The site of the primary lesion varied: pancreas (3), thymus (2), liver (1), right lower pulmonary lobe (1). PATIENTS underwent biochemical evaluation for CS, including diurnal serum cortisol and ACTH levels, urinary free cortisol levels (UFC), and CRH stimulation tests. All patients underwent radiological investigations including MRI, CT, and PET scan; imaging with octreotide and 68 gallium DOTATATE scans were performed in individual cases. Five patients underwent inferior petrosal sinus sampling; 4 patients had sampling for ACTH and CRH levels from additional sites. Three patients underwent trans-sphenoidal surgery (TSS), and 3 patients required bilateral adrenalectomy. Three patients (43%) died due to metastatic disease, demonstrating the high mortality rate. One of the unique findings in these seven patients is that in each case, their neuroendocrine tumors were ultimately proven to be co-secreting ACTH and CRH. This explains the enigmatic presentation, in which 3 patients initially thought to have Cushing's disease (CD) with corresponding pituitary hyperplasia underwent TSS prior to the correct localization of the causative tumor.\n\nCONCLUSIONS: Ectopic ACTH/CRH co-secreting tumors are extremely rare in children and adolescents. The diagnosis of this condition is frequently missed and is sometimes confused with CD due to the effect of CRH on the pituitary.",
+      "has_abstract": true,
+      "publication_date": "2015 Jan",
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Intramural"
+      ],
+      "source": "PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25291050/",
+      "article_id": "25291050"
+    }
+  ]
+}

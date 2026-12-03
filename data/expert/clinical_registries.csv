@@ -1,0 +1,26 @@
+
+registry,country,condition,category,search_term
+OPTIMIZE-HF,United States,Heart Failure,Patient registry,OPTIMIZE-HF
+IMPROVE-HF,United States,Heart Failure,Quality improvement,IMPROVE-HF
+CHAMP-HF,United States,Heart Failure,Patient registry,CHAMP-HF registry
+CathPCI,United States,Coronary Artery Disease,Procedure registry,NCDR CathPCI Registry
+PINNACLE,United States,Cardiovascular Diseases,Outpatient registry,NCDR PINNACLE Registry
+AFib Ablation,United States,Atrial Fibrillation,Procedure registry,NCDR AFib Ablation Registry
+ICD Registry,United States,Arrhythmia,Device registry,NCDR ICD Registry
+IMPACT,United States,Congenital Heart Disease,Procedure registry,NCDR IMPACT Registry
+China PEACE,China,Coronary Artery Disease,Research program,China PEACE
+CAMI,China,Myocardial Infarction,Patient registry,China Acute Myocardial Infarction Registry
+CCC Project,China,Cardiovascular Diseases,Quality improvement,Improving Care for Cardiovascular Disease in China
+China-AF,China,Atrial Fibrillation,Patient registry,China-AF Registry
+CAR,China,Arrhythmia,Procedure registry,Complex Arrhythmia Registry China
+CCA Heart Failure,China,Heart Failure,Patient registry,China Heart Failure Center Registry
+Chinese TAVR Registry,China,Aortic Valve Disease,Procedure registry,Chinese National Transcatheter Valve Therapeutics Registry
+China Hypertension Survey,China,Hypertension,Population survey,China Hypertension Survey
+CCSR,China,Cardiovascular Diseases,Surgical registry,Chinese Cardiovascular Surgery Registry
+JROAD-DPC,Japan,Cardiovascular Diseases,Administrative registry,JROAD-DPC
+J-PCI,Japan,Coronary Artery Disease,Procedure registry,J-PCI Registry
+J-MACS,Japan,Heart Failure,Device registry,J-MACS
+APHRS-AF,Japan,Atrial Fibrillation,Patient registry,APHRS-AF Japan
+All-Japan Utstein,Japan,Cardiac Arrest,Population registry,All-Japan Utstein Registry
+JAMIR,Japan,Myocardial Infarction,Patient registry,Japanese Acute Myocardial Infarction Registry
+JCARE-CARD,Japan,Heart Failure,Patient registry,JCARE-CARD

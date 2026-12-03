@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.streamlit/secrets.toml
+
+# Large raw API snapshots
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/radar_snapshot_*.json

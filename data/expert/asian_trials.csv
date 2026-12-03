@@ -1,0 +1,10 @@
+
+molecule,registry,registry_id,country,indication,phase,modality,verification,source_url
+SAL0140,China Drug Trials,CTR20254681,China,Uncontrolled hypertension,II,small_molecule,secondary_source,https://www.changbaicao.cn/hospitaldetail-id-968.html
+SAL0140,China Drug Trials,CTR20262073,China,Primary aldosteronism,II,small_molecule,secondary_source,https://www.pharnexcloud.com/data/lcsy_6ea7d02a60f7389c01b222552868fa0e.html
+SAL0140,China Drug Trials,CTR20251967,China,Hypertension,I,small_molecule,secondary_source,https://trials.fuzhi.life/trials/CTR20251967/
+SYH2072,China Drug Trials,CTR20255249,China,Uncontrolled hypertension,I,small_molecule,secondary_source,https://www.pharnexcloud.com/data/lcsy_e77b82afd1524bb5d7ee0c4989b60b61.html
+HJB647,jRCT,jRCT2071260050,Japan,Hypertension,Ib,unknown,indexed_registry,https://jrct.mhlw.go.jp/latest-detail/jRCT2071260050
+Baxdrostat,jRCT,jRCT2031230748,Japan,Uncontrolled hypertension,III,small_molecule,indexed_registry,https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031230748
+AZD0780,jRCT,jRCT2031250173,Japan,Dyslipidemia,III,small_molecule,indexed_registry,https://jrct.mhlw.go.jp/latest-detail/jRCT2031250173
+AZD0780,jRCT,jRCT2031250182,Japan,Familial hypercholesterolemia,III,small_molecule,indexed_registry,https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250182

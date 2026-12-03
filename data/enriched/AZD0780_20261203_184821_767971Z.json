@@ -1,0 +1,54 @@
+{
+  "molecule": "AZD0780",
+  "retrieved_at": "2026-12-03T18:48:21.766477+00:00",
+  "modality": "unknown",
+  "chemistry": {
+    "pubchem": {
+      "source": "PubChem",
+      "status": "ok",
+      "retrieved_at": "2026-12-03T18:46:09.009956+00:00",
+      "data": {
+        "pubchem_cid": 154653847,
+        "formula": "C20H20F2N6O2",
+        "molecular_weight": "414.4",
+        "inchikey": "NCHUWRLOTSAFFN-KBPBESRZSA-N",
+        "smiles": "C1C[C@@H](C[C@H]1NC2=NC=C(C=C2)N3C=CC=CC3=O)NC4=NC=C(C=N4)OC(F)F",
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/154653847"
+      },
+      "error": null
+    },
+    "chembl": {
+      "source": "ChEMBL",
+      "status": "error",
+      "retrieved_at": "2026-12-03T18:46:39.959381+00:00",
+      "data": null,
+      "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+    }
+  },
+  "regulatory": {
+    "fda": {
+      "source": "Drugs@FDA",
+      "status": "not_found",
+      "retrieved_at": "2026-12-03T18:46:42.988246+00:00",
+      "data": [],
+      "error": null
+    }
+  },
+  "literature": {
+    "pubmed": {
+      "source": "PubMed",
+      "status": "error",
+      "retrieved_at": "2026-12-03T18:47:51.083440+00:00",
+      "data": null,
+      "error": "HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Read timed out. (read timeout=60)"
+    },
+    "europepmc": {
+      "source": "Europe PMC",
+      "status": "error",
+      "retrieved_at": "2026-12-03T18:48:21.766376+00:00",
+      "data": null,
+      "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)"
+    }
+  },
+  "publications": []
+}

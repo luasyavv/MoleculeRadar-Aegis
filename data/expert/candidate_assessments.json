@@ -1,0 +1,54 @@
+
+{
+    "baxdrostat": {
+        "patents": {
+            "international_families": [],
+            "compound_patents": [],
+            "formulation_patents": [],
+            "indication_patents": [],
+            "russia": {
+                "patent_numbers": [],
+                "legal_status": null,
+                "expiry_date": null
+            },
+            "eapv": {
+                "patent_numbers": [],
+                "legal_status": null,
+                "expiry_date": null
+            },
+            "fto_assessment": null,
+            "conclusion": null
+        },
+        "manufacturing": {
+            "modality": null,
+            "api_production": null,
+            "synthesis_complexity": null,
+            "purification": null,
+            "dosage_form": null,
+            "quality_control": null,
+            "technology_transfer": null,
+            "contract_manufacturing": null,
+            "company_compatibility": null,
+            "risks": [],
+            "conclusion": null
+        },
+        "economics": {
+            "target_market": "Russia",
+            "population": null,
+            "eligible_population": null,
+            "accessible_population": null,
+            "net_price_rub": null,
+            "market_share": null,
+            "monthly_packs": null,
+            "annual_revenue_rub": null,
+            "investment_rub": null,
+            "npv_rub": null,
+            "roi": null,
+            "payback_months": null,
+            "assumptions": [],
+            "scenarios": {}
+        },
+        "recommendation": null,
+        "sources": []
+    }
+}
